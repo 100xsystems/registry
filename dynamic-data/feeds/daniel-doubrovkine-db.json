@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-27T20:43:30.516Z",
+  "updatedAt": "2026-11-29T23:34:31.181Z",
   "items": [
     {
       "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/05/05/coding-with-ai-agents-is-now-a-baseline-expectation-for-managers.html",
@@ -263,7 +263,15 @@
       "summary": "I run a lot of Claude Code and GitHub Copilot CLI sessions in parallel, and both tools title a session with a summary of its first prompt. That’s fine until you have three sessions called something like “improve test sharding performance” and can’t tell which project any of them is about.\nSo I made…",
       "author": "Daniel Doubrovkine",
       "publishedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/11/29/starting-claude-code-sessions-on-my-mac-from-my-phone.html",
+      "title": "Starting Claude Code Sessions on My Mac from My Phone",
+      "link": "https://code.dblock.org/2026/11/29/starting-claude-code-sessions-on-my-mac-from-my-phone.html",
+      "summary": "I already set remoteControlAtStartup: true in my Claude Code settings, so every session I start in a terminal shows up in the Claude mobile app, and I can poke at it from the subway. However, to start a new session requires Remote Control server mode.\n\ncd ~/source\nclaude remote-control --name…",
+      "author": "Daniel Doubrovkine",
+      "publishedAt": "2026-11-29T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 32
+  "totalIndexed": 33
 }

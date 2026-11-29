@@ -4,146 +4,56 @@
 - Current total: 6408
 - Added: 0
 - Removed: 0
-- Updated: 33
+- Updated: 11
 
 
 ## Updated Companies
 
 ### [Sculpt](https://www.ycombinator.com/companies/sculpt)
 
-- `one_liner`: World Models for Aviation MROs → World Models for Manufacturing
+- `one_liner`: World Models for Manufacturing → World Models for Precision Manufacturing
 
-### [Tire Swing](https://www.ycombinator.com/companies/tire-swing)
+### [Hickory & Company](https://www.ycombinator.com/companies/hickory-and-company)
 
-- `one_liner`: Autonomous leasing and eligibility starting with affordable housing → AI Property Management starting with Affordable Housing
+- `one_liner`: Hickory is agentic compliance and BSA for banks and fintechs → AI workspace for bank financial crime and compliance teams.
 
-### [TrainLoop](https://www.ycombinator.com/companies/trainloop)
+### [Marengo](https://www.ycombinator.com/companies/marengo)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/4fad47355d59021d6d855bc4b2dc95cbc0ef2f1a.png → https://bookface-images.s3.amazonaws.com/small_logos/060cff5cebe209d71d2f60746874470c05c2fbea.png
+- `team_size`: 2 → 3
 
-### [Prox](https://www.ycombinator.com/companies/prox)
+### [CarSignal](https://www.ycombinator.com/companies/carsignal)
 
-- `one_liner`: Air-breathing hypersonics for scale. → defense robotics
-- `tags`: Defense → Robotics,Defense
+- `all_locations`: San Francisco, CA, USA → Los Angeles, CA, USA
 
-### [Kalinda](https://www.ycombinator.com/companies/kalinda)
+### [Autoresearch, Inc.](https://www.ycombinator.com/companies/autoresearch-inc)
 
-- `isHiring`: true → false
+- `one_liner`: Autoresearch as a service: we solve your hardest measurable problems → Scaling autoformalization to the entire world
+- `team_size`: 3 → 5
+- `tags`: Developer Tools,Machine Learning,Reinforcement Learning,Infrastructure,AI → Machine Learning,Reinforcement Learning,Infrastructure,AI
 
-### [GodHands](https://www.ycombinator.com/companies/godhands)
+### [Forward](https://www.ycombinator.com/companies/useforward)
 
-- `one_liner`: Agents that automate operations by watching employees  → Agents that automate financial operations by watching how your people
+- `one_liner`: AI-native brokerage for private credit. → AI-native lender for private credit. 
 
-### [ClaimKit](https://www.ycombinator.com/companies/claimkit)
+### [Armorer Labs](https://www.ycombinator.com/companies/armorer-labs)
 
-- `one_liner`: AI-native tax firm → AI-native R&D tax firm
-
-### [Gravy](https://www.ycombinator.com/companies/gravy)
-
-- `all_locations`: San Francisco, CA, USA → London, England, United Kingdom
-- `regions`: United States of America,America / Canada → United Kingdom,Europe
-
-### [Roma](https://www.ycombinator.com/companies/roma)
-
-- `all_locations`:  → San Francisco, CA, USA
-- `regions`: Unspecified → United States of America,America / Canada
-
-### [Evident Machines](https://www.ycombinator.com/companies/evident-machines)
-
-- `one_liner`: Real-world benchmarks and RL environments for electrical engineering → Autonomous labs for electrical engineering
-
-### [isoquant](https://www.ycombinator.com/companies/isoquant)
-
-- `one_liner`: Recursive self-improvement for 100x more efficient AI inference → Recursive self-improvement for 1000x more efficient AI
-
-### [Capveon](https://www.ycombinator.com/companies/capveon)
-
-- `one_liner`: AI to find, understand, and win government work. → AI that makes winning government contracts and grants painless.
-
-### [Rhem Labs](https://www.ycombinator.com/companies/rhem-labs)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/36cbf39bb5d034d7765e7ee595b7fac4dc2358e5.png → https://bookface-images.s3.amazonaws.com/small_logos/131cd8bfc2db350da5db79a097a1c2f4e53fa284.png
+- `one_liner`: Continuous security verification for AI in regulated industries → AI agent security for regulated industries
 
 ### [Nitroduck](https://www.ycombinator.com/companies/nitroduck)
 
-- `one_liner`: Nitroduck designs new colors, flavors and disease resistance into… → Making CRISPR + AI works for all crops
-
-### [horizontal.](https://www.ycombinator.com/companies/horizontal)
-
-- `one_liner`: AI agents that run factory operations end-to-end. → AI agents that run autonomous factory operations end-to-end.
-
-### [Hopper](https://www.ycombinator.com/companies/hopper)
-
-- `website`: https://withhopper.com/code → https://withhopper.com/
-
-### [Raven](https://www.ycombinator.com/companies/ravenphone)
-
-- `one_liner`: AI phone rebuilt around agents → AI phone built around agents
-
-### [Repovive](https://www.ycombinator.com/companies/repovive)
-
-- `one_liner`: Scaling AI formal verification for chips and critical software → Scaling formal verification for chips and critical software
-
-### [Deploy](https://www.ycombinator.com/companies/deploy)
-
-- `one_liner`: The generalist robot deployment company. → Deploying AI powered robots to automate complex tasks
-
-### [ORO AI](https://www.ycombinator.com/companies/oro-ai)
-
-- `one_liner`: The simulation layer for autonomous businesses → Simulations where AI learns to run businesses
-
-### [Covera](https://www.ycombinator.com/companies/covera)
-
-- `website`: https://www.covera-agents.com/?utm_source=ycombinator&utm_medium=company_profile&utm_campaign=yc_f26 → https://covera-agents.com
-- `one_liner`: Covera gets insurance brokers to quote first and win more business. → The AI quoting system for insurance brokers
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/7e416670a0235f0c59a215dc6e113e1bf72a82f5.png → https://bookface-images.s3.amazonaws.com/small_logos/722f6da255169035a9e142d182ae5c0e9b0e5928.png
+- `one_liner`: Making CRISPR + AI works for all crops → Designs new flavors and pest resistance with CRISPR & AI for all crops
+- `tags`: CRISPR,Sustainable Agriculture,Biotechnology → CRISPR,Marketing,Sustainable Agriculture,Biotechnology
 
 ### [OpEra](https://www.ycombinator.com/companies/opera)
 
-- `one_liner`: AI optimization for logistics and supply chain operations → 
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/31457ec77d0c307cc8c7986a68fd9d81c50a99ce.png → https://bookface-images.s3.amazonaws.com/small_logos/84a0a1eb9c26003a3f2e5cafda28865016dd8b95.png
+- `one_liner`:  → Algorithmifying Daily Operational Decisions for the Physical Economy
 
-### [Melty](https://www.ycombinator.com/companies/melty-gg)
+### [Volaren](https://www.ycombinator.com/companies/volaren)
 
-- `one_liner`: Programmable games for RL and evals → Programmable games for RL and Evals
-
-### [Epsilab](https://www.ycombinator.com/companies/epsilab-com)
-
-- `one_liner`: Long horizon RL environments from real-life data → Long horizon reinforcement learning environments from real-life data
-
-### [Clean](https://www.ycombinator.com/companies/clean)
-
-- `one_liner`: Revenue intelligence for agents and sales teams. → Predict when an agent is about to buy
-
-### [Terse](https://www.ycombinator.com/companies/useterse)
-
-- `one_liner`: Durable state for AI agents → Open Source Infrastructure for Multiplayer AI
-
-### [GrayPass](https://www.ycombinator.com/companies/graypass)
-
-- `all_locations`: Toronto, ON, Canada → San Francisco, CA, USA
-- `regions`: Canada,America / Canada → United States of America,America / Canada
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/be43cf0580fc71ee690f3408420f4280b5e3665f.png → https://bookface-images.s3.amazonaws.com/small_logos/0c26b23f13ac476851e47d174fee73ffad833321.png
 
 ### [HABU](https://www.ycombinator.com/companies/habu)
 
-- `one_liner`: Like Crosby, but for real estate development → AI-native real estate development 
-
-### [RATLOG](https://www.ycombinator.com/companies/ratlog)
-
-- `one_liner`: Reusable heavy-lift rockets → Reusable heavy-lift rockets with $3.8B in reservations
-
-### [Boxes.dev](https://www.ycombinator.com/companies/boxesdev)
-
-- `one_liner`: A better place to run your coding agents. → Team development environments for coding with AI
-
-### [Cesara](https://www.ycombinator.com/companies/cesara)
-
-- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
-- `one_liner`: Faster & accurate transactions for health systems → The world’s first agentic revenue cycle firm for health systems.
-- `team_size`: 0 → 2
-
-### [Keres](https://www.ycombinator.com/companies/keres)
-
-- `one_liner`: Kill the drone, keep the jet. Reusable, unmanned, jet interceptors. → Kill the drone, keep the jet. Reusable, unmanned, jet fighters.
-
-### [Spacesheep](https://www.ycombinator.com/companies/spacesheep)
-
-- `one_liner`: Documents of the future: the collaboration surface for people and… → The workspace for agents and teams
+- `one_liner`: AI-native real estate development  → AI-native real estate developer

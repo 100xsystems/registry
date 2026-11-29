@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-11-29T15:20:32.193Z",
+  "updatedAt": "2026-11-29T23:34:30.371Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -3913,7 +3913,15 @@
       "summary": "Twenty-one small measurements this week, mostly about writing rows and matching text. Two of them went the other way from what I expected.\nSetup\nPostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB). The database collation is C. MacBook Air M5, 24 GB RAM. Same…",
       "author": null,
       "publishedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9EH",
+      "title": "Chris van Eijk: Peer authentication failed for user \"postgres\": fixes",
+      "link": "https://postgr.es/p/9EH",
+      "summary": "PostgreSQL's Peer authentication failed, measured on the Debian and Ubuntu packages: why sudo -u postgres works, -h localhost, pg_ident.conf and psycopg2.",
+      "author": null,
+      "publishedAt": "2026-11-29T22:30:11.000Z"
     }
   ],
-  "totalIndexed": 488
+  "totalIndexed": 489
 }

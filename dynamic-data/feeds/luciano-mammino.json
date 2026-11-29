@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-09-30T12:15:30.109Z",
+  "updatedAt": "2026-11-29T23:34:34.648Z",
   "items": [
     {
       "guid": "https://loige.co/2016-a-year-in-review/",
@@ -415,7 +415,15 @@
       "summary": "How Docker and OCI image layers represent filesystem changes, why deleting a file needs special whiteout entries, and what happens if you create a file called .wh.foo.",
       "author": "Luciano Mammino",
       "publishedAt": "2026-09-30T08:17:55.000Z"
+    },
+    {
+      "guid": "https://loige.co/orchestrating-bedrock-batch-inference-with-lambda-durable-functions/",
+      "title": "Orchestrating Bedrock batch inference with Lambda durable functions",
+      "link": "https://loige.co/orchestrating-bedrock-batch-inference-with-lambda-durable-functions/",
+      "summary": "How to run large LLM workloads on Amazon Bedrock batch inference at half the on-demand price, orchestrated with AWS Lambda durable functions in plain TypeScript.",
+      "author": "Luciano Mammino",
+      "publishedAt": "2026-11-29T20:20:00.000Z"
     }
   ],
-  "totalIndexed": 51
+  "totalIndexed": 52
 }
