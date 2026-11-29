@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-27T16:25:21.478Z",
+  "updatedAt": "2026-11-29T15:20:32.450Z",
   "items": [
     {
       "guid": "amit-merchant::https://www.amitmerchant.com/webmcp-in-chrome-101/",
@@ -215,7 +215,15 @@
       "summary": "Imagine opening a dashboard that generates a fairly detailed analytics report. You click a button, the application starts fetching data from a couple of APIs, and then you realise you don’t need the report anymore. So, you close the tab and move on.\nFrom your (user’s) perspective, the operation is…",
       "author": "Amit Merchant",
       "publishedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "guid": "amit-merchant::https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans/",
+      "title": "APIs for Systems That Make Their Own Plans",
+      "link": "https://www.amitmerchant.com/apis-for-systems-that-make-their-own-plans/",
+      "summary": "APIs have traditionally had a fairly predictable audience. There is an application on one side, a developer who wrote it, and an endpoint on the other side that does exactly what the developer asked it to do.\n\nconst response = await fetch('/api/products/123');\nconst product = await response.json();…",
+      "author": "Amit Merchant",
+      "publishedAt": "2026-11-29T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 26
+  "totalIndexed": 27
 }

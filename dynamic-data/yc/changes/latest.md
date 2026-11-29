@@ -4,124 +4,129 @@
 - Current total: 6408
 - Added: 0
 - Removed: 0
-- Updated: 26
+- Updated: 29
 
 
 ## Updated Companies
 
-### [Million](https://www.ycombinator.com/companies/million)
+### [PaletteHQ](https://www.ycombinator.com/companies/palettehq)
 
-- `isHiring`: false → true
+- `all_locations`: Paris, Île-de-France, France; Remote → GE, Switzerland; Paris, Île-de-France, France; Remote
+- `regions`: France,Europe,Remote,Fully Remote → Switzerland,France,Europe,Remote,Fully Remote
 
-### [Loombotic](https://www.ycombinator.com/companies/loombotic)
+### [Punchcard](https://www.ycombinator.com/companies/punchcard)
 
-- `one_liner`: Wire Harnesses in as little as 7 days → Automating Wire Harness Manufacturing
-- `team_size`: 25 → 10
+- `all_locations`: Provo, UT, USA → Salt Lake City, UT, USA
 
-### [Everest](https://www.ycombinator.com/companies/everest)
+### [Retrofit](https://www.ycombinator.com/companies/retrofit)
 
-- `one_liner`:  → AI for IT consulting firms 
+- `all_locations`: New York City, NY, USA → Los Angeles, CA, USA
+
+### [Ryhla](https://www.ycombinator.com/companies/ryhla)
+
+- `one_liner`: Faster power grid connection for your projects → The Waze of the power grid for data centers and energy projects
 
 ### [ProjectX](https://www.ycombinator.com/companies/projectx)
 
-- `all_locations`: Kolkata, WB, India → San Francisco, CA, USA
-- `regions`: India,South Asia,Remote,Partly Remote → United States of America,America / Canada,Remote,Partly Remote
+- `app_video_public`: false → true
+- `demo_day_video_public`: false → true
 
-### [Neomatter](https://www.ycombinator.com/companies/neomatter)
+### [RightNow](https://www.ycombinator.com/companies/rightnow)
 
-- `one_liner`: AI harness that does all corporate legal work → Operating system that completes all of a company's legal work
+- `one_liner`: The kernel lab behind instant AI → Automated GPU kernel tuning and hosting for any AI model
 
-### [Theo](https://www.ycombinator.com/companies/theo)
+### [tash](https://www.ycombinator.com/companies/tash)
 
-- `one_liner`: The site-builder and engine that gets your business found.  → AI agent that gets small businesses found on Google and ChatGPT
-- `tags`: SMB,SEO,AI → SaaS,Marketing,SMB,SEO,AI
+- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
 
-### [Topos](https://www.ycombinator.com/companies/topos)
+### [Gradon](https://www.ycombinator.com/companies/gradon)
 
-- `one_liner`: Agent swarms → Unleashing Swarms
+- `team_size`: 2 → 3
 
-### [OpenScaffold](https://www.ycombinator.com/companies/openscaffold)
+### [Hue](https://www.ycombinator.com/companies/hue)
 
-- `one_liner`: First AI Forward-Deployed Engineer → AI Forward-Deployed Engineer
+- `one_liner`: Realistic worlds for agent evaluation → Simulated environments for agent evaluation
 
-### [Faraday](https://www.ycombinator.com/companies/faraday)
+### [Agent 37](https://www.ycombinator.com/companies/agent-37)
 
-- `one_liner`: Industrial aOS coordinating humans, agents, and machines  → Autonomous Industrial Companies
+- `website`: https://www.agent37.com/cloud → https://www.agent37.com
 
-### [Letter](https://www.ycombinator.com/companies/letter-dev)
+### [SE3 Labs](https://www.ycombinator.com/companies/se3-labs)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/52ab0840253398a6b68d120c27e1324adecaa262.png → https://bookface-images.s3.amazonaws.com/small_logos/985a805d4eb99117d692168d6f76176f317eafbd.png
-- `all_locations`: New York City, NY, USA → San Francisco, CA, USA
-- `one_liner`: The coding agent and IDE for the agentic internet → Websites for agents 
+- `stage`: Growth → Early
 
-### [Boat](https://www.ycombinator.com/companies/boat)
+### [Lantern AI](https://www.ycombinator.com/companies/lantern-ai)
 
-- `one_liner`: Most powerful & affordable cloud VMs for agents → Clusters of high-performance cloud computers for agents
+- `one_liner`: Agentic Recruiting Platform for Enterprise  → Agent-native ATS for enterprise
 
-### [Ample Computer](https://www.ycombinator.com/companies/ample-computer)
+### [Praxis](https://www.ycombinator.com/companies/praxis)
 
-- `one_liner`: The one-stop cloud for agents to ship complex web apps → The one-shot cloud with everything a web app needs
+- `one_liner`: AI agents that run law firm operations. → Praxis agents run law firm operations, from first inquiry to billing.
+- `tags`: Legal,LegalTech,AI → SaaS,Legal,LegalTech,AI
 
-### [Altair Health](https://www.ycombinator.com/companies/altair-health)
+### [Vorelios](https://www.ycombinator.com/companies/vorelios)
 
-- `one_liner`: Stripe for medical billing → Building the largest network of AI-native clinics
+- `one_liner`: AI that can engineer anything → AI that can engineer anything in the physical world
 
-### [Micora](https://www.ycombinator.com/companies/micora)
+### [Archgen Labs](https://www.ycombinator.com/companies/archgen-labs)
 
-- `one_liner`: Micro-grids in a box deploying industrial power autonomously in weeks → Terrestrial scale energy developer
+- `one_liner`: AI-powered EDA tools for faster, cooler 3D chips → Chips went 3D, EDA should too
 
-### [Elimentary](https://www.ycombinator.com/companies/elimentary)
+### [Hesper AI](https://www.ycombinator.com/companies/hesper-ai)
 
-- `one_liner`: AI agents that run middle and back office for private credit funds → Agents that run fund operations for private credit
+- `one_liner`: AI Claims Investigator for Insurance → AI agents for Insurance Claims Investigation
 
-### [Evardi](https://www.ycombinator.com/companies/evardi)
+### [Yam](https://www.ycombinator.com/companies/yam)
 
-- `one_liner`: Agents that engineer the grid edge → Automating outage engineering for the electric grid
+- `subindustry`: Consumer → Consumer -> Gaming
+- `tags`: Generative AI,Gaming,Creator Economy → Generative AI,Consumer,Gaming,Creator Economy
+- `industries`: Consumer → Consumer,Gaming
 
-### [Dreamscale Labs](https://www.ycombinator.com/companies/dreamscale-labs)
+### [Synara](https://www.ycombinator.com/companies/synara)
 
-- `industry`: Industrials → B2B
-- `subindustry`: Industrials -> Manufacturing and Robotics → B2B -> Infrastructure
-- `industries`: Industrials,Manufacturing and Robotics → B2B,Infrastructure
+- `one_liner`: Building the next generation of AI enabled monitoring  → AI agents that watch every security camera and respond, 24/7
 
-### [Preload](https://www.ycombinator.com/companies/preload)
+### [Vyra](https://www.ycombinator.com/companies/vyra)
 
-- `one_liner`: Multisensory systems (EMG+tactile+video) for training physical AI → The physical intelligence layer for surgery
-- `industry`: B2B → Healthcare
-- `subindustry`: B2B → Healthcare -> Medical Devices
-- `tags`: Neurotechnology,Robotics,Robotic Surgery,B2B,AI → Neurotechnology,Robotics,Robotic Surgery,AI
-- `industries`: B2B → Healthcare,Medical Devices
+- `one_liner`: Personal content agent for solopreneurs and businesses → The personal content agent to grow any business
 
 ### [Graphide](https://www.ycombinator.com/companies/graphide)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/6a8a1620a1957b907f1e344c44b332ea9f5af430.png → https://bookface-images.s3.amazonaws.com/small_logos/1e7803833ec547464054cb24c1b050332b3db097.png
-- `one_liner`: CI runner with agents that manage your tests. 10x faster and 70%… → 10× faster CI, kept fast by AI agents
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/1e7803833ec547464054cb24c1b050332b3db097.png → https://bookface-images.s3.amazonaws.com/small_logos/fa56907d4410eb03b1ada57439dd9c91fc7894bd.png
 
-### [Asim](https://www.ycombinator.com/companies/asim-group)
+### [Sinter](https://www.ycombinator.com/companies/sinter-systems)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a3d66de7c8d8809683c96657196dfeabd35eb9bc.png → https://bookface-images.s3.amazonaws.com/small_logos/84be20657d88ede36001cc9438d34a23b707f2e6.png
+- `all_locations`: El Segundo, CA, USA → San Francisco, CA, USA
 
-### [Frontrunner](https://www.ycombinator.com/companies/frontrunner)
+### [Axiomat](https://www.ycombinator.com/companies/axiomat)
 
-- `team_size`: 3 → 2
+- `one_liner`: AI that never hallucinates. → The formal verification layer for enterprise AI
 
-### [Ageospatial](https://www.ycombinator.com/companies/ageospatial)
+### [Volaren](https://www.ycombinator.com/companies/volaren)
 
-- `one_liner`: Physical intelligence for every decision with Geospatial AI. → Physical intelligence for properties, land and infrastructure
-- `tags`: Computer Vision,Insurance,AI → Fintech,Computer Vision,Geographic Information System,Insurance,AI
+- `one_liner`: The personal investing agent that comes to you → AI investment advisor with no minimums
 
-### [Superserve](https://www.ycombinator.com/companies/superserve)
+### [Elithia](https://www.ycombinator.com/companies/elithia)
 
-- `one_liner`: Virtual machines for long-running agents → Virtual machines for long-horizon agents
+- `one_liner`: AI-native medical opinions → AI-native agency for the best expert witness reports
 
-### [Phone Harness](https://www.ycombinator.com/companies/phone-harness)
+### [The Subvocal Company](https://www.ycombinator.com/companies/the-subvocal-company)
 
-- `one_liner`: Let your agent control your phone → Let your agent use phones
+- `one_liner`: Glasses that turn silent speech into text → Talk to your computer without making a sound
+
+### [GrayPass](https://www.ycombinator.com/companies/graypass)
+
+- `one_liner`: Verify the expected person is still in control before sensitive… → Stop AI agents from taking unauthorized actions inside user accounts.
+
+### [Mnemonic Labs](https://www.ycombinator.com/companies/mnemonic-labs)
+
+- `one_liner`: OpenAI for Financial Markets → Anthropic x Medallion Fund
+
+### [FlashDrive](https://www.ycombinator.com/companies/flashdrive)
+
+- `one_liner`: A shared drive for your team and all your AI agents. → One shared drive for your team and all your AI agents.
 
 ### [Plyxl](https://www.ycombinator.com/companies/plyxl)
 
-- `one_liner`: The workspace that does the work → Make your company AI native
-
-### [Keres](https://www.ycombinator.com/companies/keres)
-
-- `one_liner`: Kill the drone, keep the jet. Reusable unmanned interceptors. → Kill the drone, keep the jet. Reusable, unmanned, jet interceptors.
+- `one_liner`: Make your company AI native → The custom ERP that builds itself
+- `tags`: B2B,Enterprise,AI → B2B,Manufacturing,Enterprise,AI
