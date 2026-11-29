@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-11-28T23:10:52.808Z",
+  "updatedAt": "2026-11-29T05:52:21.348Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -3897,7 +3897,15 @@
       "summary": "Postgres 19 was released in November 2026\nand once again I am planning production upgrades.\nThis post has a few notes about my own upgrade process and highlights a few exciting\nnew features to explore. This post does not explain how to perform the actual\nupgrade.\nMy own process is a bit unusual…",
       "author": null,
       "publishedAt": "2026-11-28T05:01:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9EE",
+      "title": "Christophe Pettus: All Your GUCs in a Row: serializable_buffers",
+      "link": "https://postgr.es/p/9EE",
+      "summary": "PostgreSQL's `serializable_buffers` controls the cache for serializable transaction metadata.\n\n(I consult on PostgreSQL through PGX Inc..)",
+      "author": null,
+      "publishedAt": "2026-11-29T02:00:00.000Z"
     }
   ],
-  "totalIndexed": 486
+  "totalIndexed": 487
 }

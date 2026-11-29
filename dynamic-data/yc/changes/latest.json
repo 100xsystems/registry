@@ -1,106 +1,489 @@
 {
-  "date": "2026-11-28",
-  "fetchedAt": "2026-11-28T23:11:10.350Z",
+  "date": "2026-11-29",
+  "fetchedAt": "2026-11-29T05:52:38.777Z",
   "previousCount": 6408,
   "currentCount": 6408,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 29579,
-      "name": "Understood Care",
-      "slug": "understood-care",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/understood-care",
+      "id": 29516,
+      "name": "Million",
+      "slug": "million",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/million",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 30127,
+      "name": "Loombotic",
+      "slug": "loombotic",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/loombotic",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Wire Harnesses in as little as 7 days",
+          "after": "Automating Wire Harness Manufacturing"
+        },
+        {
+          "field": "team_size",
+          "before": 25,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "id": 30940,
+      "name": "Everest",
+      "slug": "everest",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/everest",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "",
+          "after": "AI for IT consulting firms "
+        }
+      ]
+    },
+    {
+      "id": 31507,
+      "name": "ProjectX",
+      "slug": "projectx",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/projectx",
       "changes": [
         {
           "field": "all_locations",
+          "before": "Kolkata, WB, India",
+          "after": "San Francisco, CA, USA"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "India",
+            "South Asia",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33804,
+      "name": "Neomatter",
+      "slug": "neomatter",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/neomatter",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI harness that does all corporate legal work",
+          "after": "Operating system that completes all of a company's legal work"
+        }
+      ]
+    },
+    {
+      "id": 34530,
+      "name": "Theo",
+      "slug": "theo",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/theo",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The site-builder and engine that gets your business found. ",
+          "after": "AI agent that gets small businesses found on Google and ChatGPT"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "SMB",
+            "SEO",
+            "AI"
+          ],
+          "after": [
+            "SaaS",
+            "Marketing",
+            "SMB",
+            "SEO",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34861,
+      "name": "Topos",
+      "slug": "topos",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/topos",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Agent swarms",
+          "after": "Unleashing Swarms"
+        }
+      ]
+    },
+    {
+      "id": 34895,
+      "name": "OpenScaffold",
+      "slug": "openscaffold",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/openscaffold",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "First AI Forward-Deployed Engineer",
+          "after": "AI Forward-Deployed Engineer"
+        }
+      ]
+    },
+    {
+      "id": 34896,
+      "name": "Faraday",
+      "slug": "faraday",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/faraday",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Industrial aOS coordinating humans, agents, and machines ",
+          "after": "Autonomous Industrial Companies"
+        }
+      ]
+    },
+    {
+      "id": 34899,
+      "name": "Letter",
+      "slug": "letter-dev",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/letter-dev",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/52ab0840253398a6b68d120c27e1324adecaa262.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/985a805d4eb99117d692168d6f76176f317eafbd.png"
+        },
+        {
+          "field": "all_locations",
           "before": "New York City, NY, USA",
-          "after": "Irvine, CA, USA"
+          "after": "San Francisco, CA, USA"
+        },
+        {
+          "field": "one_liner",
+          "before": "The coding agent and IDE for the agentic internet",
+          "after": "Websites for agents "
         }
       ]
     },
     {
-      "id": 35292,
-      "name": "Agent Relay",
-      "slug": "agent-relay",
+      "id": 34928,
+      "name": "Boat",
+      "slug": "boat",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/agent-relay",
+      "url": "https://www.ycombinator.com/companies/boat",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Let your teams' coding agents message each other",
-          "after": "Slack for your team's agents"
+          "before": "Most powerful & affordable cloud VMs for agents",
+          "after": "Clusters of high-performance cloud computers for agents"
         }
       ]
     },
     {
-      "id": 35355,
-      "name": "Invertix",
-      "slug": "invertix",
+      "id": 35091,
+      "name": "Ample Computer",
+      "slug": "ample-computer",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/invertix",
+      "url": "https://www.ycombinator.com/companies/ample-computer",
       "changes": [
         {
           "field": "one_liner",
-          "before": "AI agents that operate energy plants and datacenters",
-          "after": "AI agents that build and run power plants"
+          "before": "The one-stop cloud for agents to ship complex web apps",
+          "after": "The one-shot cloud with everything a web app needs"
         }
       ]
     },
     {
-      "id": 35523,
-      "name": "twentyfour26",
-      "slug": "twentyfour26",
+      "id": 35125,
+      "name": "Altair Health",
+      "slug": "altair-health",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/twentyfour26",
+      "url": "https://www.ycombinator.com/companies/altair-health",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Building Autonomous Factories in America, Starting with On-Demand CNC…",
-          "after": "Autonomous factories in America making machined parts in 24 hours."
+          "before": "Stripe for medical billing",
+          "after": "Building the largest network of AI-native clinics"
         }
       ]
     },
     {
-      "id": 36279,
-      "name": "Native",
-      "slug": "native",
+      "id": 35224,
+      "name": "Micora",
+      "slug": "micora",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/native",
+      "url": "https://www.ycombinator.com/companies/micora",
       "changes": [
         {
           "field": "one_liner",
-          "before": "A proactive marketing assistant for businesses",
-          "after": "Instinct for marketing"
+          "before": "Micro-grids in a box deploying industrial power autonomously in weeks",
+          "after": "Terrestrial scale energy developer"
         }
       ]
     },
     {
-      "id": 36444,
-      "name": "Odin Robotics",
-      "slug": "odin-robotics",
+      "id": 35291,
+      "name": "Elimentary",
+      "slug": "elimentary",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/odin-robotics",
+      "url": "https://www.ycombinator.com/companies/elimentary",
       "changes": [
         {
           "field": "one_liner",
-          "before": "We deploy robots that adapt to high-mix factories.",
-          "after": "Automating existing factories with robots that reprogram themselves."
+          "before": "AI agents that run middle and back office for private credit funds",
+          "after": "Agents that run fund operations for private credit"
         }
       ]
     },
     {
-      "id": 40140,
-      "name": "Tesser",
-      "slug": "tesser",
+      "id": 35520,
+      "name": "Evardi",
+      "slug": "evardi",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/evardi",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Agents that engineer the grid edge",
+          "after": "Automating outage engineering for the electric grid"
+        }
+      ]
+    },
+    {
+      "id": 35850,
+      "name": "Dreamscale Labs",
+      "slug": "dreamscale-labs",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/dreamscale-labs",
+      "changes": [
+        {
+          "field": "industry",
+          "before": "Industrials",
+          "after": "B2B"
+        },
+        {
+          "field": "subindustry",
+          "before": "Industrials -> Manufacturing and Robotics",
+          "after": "B2B -> Infrastructure"
+        },
+        {
+          "field": "industries",
+          "before": [
+            "Industrials",
+            "Manufacturing and Robotics"
+          ],
+          "after": [
+            "B2B",
+            "Infrastructure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36510,
+      "name": "Preload",
+      "slug": "preload",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/preload",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Multisensory systems (EMG+tactile+video) for training physical AI",
+          "after": "The physical intelligence layer for surgery"
+        },
+        {
+          "field": "industry",
+          "before": "B2B",
+          "after": "Healthcare"
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B",
+          "after": "Healthcare -> Medical Devices"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Neurotechnology",
+            "Robotics",
+            "Robotic Surgery",
+            "B2B",
+            "AI"
+          ],
+          "after": [
+            "Neurotechnology",
+            "Robotics",
+            "Robotic Surgery",
+            "AI"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "Healthcare",
+            "Medical Devices"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36513,
+      "name": "Graphide",
+      "slug": "graphide",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/graphide",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/6a8a1620a1957b907f1e344c44b332ea9f5af430.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/1e7803833ec547464054cb24c1b050332b3db097.png"
+        },
+        {
+          "field": "one_liner",
+          "before": "CI runner with agents that manage your tests. 10x faster and 70%…",
+          "after": "10× faster CI, kept fast by AI agents"
+        }
+      ]
+    },
+    {
+      "id": 36775,
+      "name": "Asim",
+      "slug": "asim-group",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/asim-group",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/a3d66de7c8d8809683c96657196dfeabd35eb9bc.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/84be20657d88ede36001cc9438d34a23b707f2e6.png"
+        }
+      ]
+    },
+    {
+      "id": 37273,
+      "name": "Frontrunner",
+      "slug": "frontrunner",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/frontrunner",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 3,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "id": 37468,
+      "name": "Ageospatial",
+      "slug": "ageospatial",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/ageospatial",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Physical intelligence for every decision with Geospatial AI.",
+          "after": "Physical intelligence for properties, land and infrastructure"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Computer Vision",
+            "Insurance",
+            "AI"
+          ],
+          "after": [
+            "Fintech",
+            "Computer Vision",
+            "Geographic Information System",
+            "Insurance",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37602,
+      "name": "Superserve",
+      "slug": "superserve",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/superserve",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Virtual machines for long-running agents",
+          "after": "Virtual machines for long-horizon agents"
+        }
+      ]
+    },
+    {
+      "id": 37997,
+      "name": "Phone Harness",
+      "slug": "phone-harness",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/phone-harness",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Let your agent control your phone",
+          "after": "Let your agent use phones"
+        }
+      ]
+    },
+    {
+      "id": 38358,
+      "name": "Plyxl",
+      "slug": "plyxl",
       "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/tesser",
+      "url": "https://www.ycombinator.com/companies/plyxl",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Disposable cloud VMs for development workloads",
-          "after": "Disposable cloud VMs for development"
+          "before": "The workspace that does the work",
+          "after": "Make your company AI native"
+        }
+      ]
+    },
+    {
+      "id": 38589,
+      "name": "Keres",
+      "slug": "keres",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/keres",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Kill the drone, keep the jet. Reusable unmanned interceptors.",
+          "after": "Kill the drone, keep the jet. Reusable, unmanned, jet interceptors."
         }
       ]
     }
