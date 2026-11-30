@@ -1,59 +1,94 @@
-# YC Company Changes for 2026-11-29
+# YC Company Changes for 2026-11-30
 
 - Previous total: 6408
-- Current total: 6408
-- Added: 0
+- Current total: 6409
+- Added: 1
 - Removed: 0
-- Updated: 11
+- Updated: 19
 
+
+## Added Companies
+
+- [Clusy Inc.](https://www.ycombinator.com/companies/clusy-inc) (Winter 2027) — Portable, stateful compute for AI training
 
 ## Updated Companies
 
-### [Sculpt](https://www.ycombinator.com/companies/sculpt)
+### [Meitre](https://www.ycombinator.com/companies/meitre)
 
-- `one_liner`: World Models for Manufacturing → World Models for Precision Manufacturing
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/90023d7b76030afdda9744e0cfb456c230759851.png → https://bookface-images.s3.amazonaws.com/small_logos/04e8f9e378fdc26e95759a3513e2654e8e34f92f.png
+- `one_liner`: Opentable for the world's top restaurants; we help them increase… → The AI reservation platform for the world's top restaurants
+
+### [Wedge](https://www.ycombinator.com/companies/wedge)
+
+- `team_size`: 2 → 5
+
+### [Didit](https://www.ycombinator.com/companies/didit)
+
+- `one_liner`: We verify who is behind every account and stop fraud, through one API. → One API for identity and fraud.
+
+### [Wideframe](https://www.ycombinator.com/companies/wideframe)
+
+- `isHiring`: true → false
+
+### [Arden](https://www.ycombinator.com/companies/arden)
+
+- `isHiring`: false → true
 
 ### [Hickory & Company](https://www.ycombinator.com/companies/hickory-and-company)
 
-- `one_liner`: Hickory is agentic compliance and BSA for banks and fintechs → AI workspace for bank financial crime and compliance teams.
+- `tags`: Fintech,SaaS,Compliance → Fintech,SaaS,B2B,Compliance
+
+### [Riften](https://www.ycombinator.com/companies/riften)
+
+- `one_liner`: Earned intelligence. An independent AI research lab. → Earned intelligence. An independent research lab.
+- `team_size`: 5 → 3
 
 ### [Marengo](https://www.ycombinator.com/companies/marengo)
 
-- `team_size`: 2 → 3
-
-### [CarSignal](https://www.ycombinator.com/companies/carsignal)
-
-- `all_locations`: San Francisco, CA, USA → Los Angeles, CA, USA
+- `isHiring`: false → true
 
 ### [Autoresearch, Inc.](https://www.ycombinator.com/companies/autoresearch-inc)
 
-- `one_liner`: Autoresearch as a service: we solve your hardest measurable problems → Scaling autoformalization to the entire world
-- `team_size`: 3 → 5
-- `tags`: Developer Tools,Machine Learning,Reinforcement Learning,Infrastructure,AI → Machine Learning,Reinforcement Learning,Infrastructure,AI
+- `isHiring`: false → true
 
-### [Forward](https://www.ycombinator.com/companies/useforward)
+### [horizontal.](https://www.ycombinator.com/companies/horizontal)
 
-- `one_liner`: AI-native brokerage for private credit. → AI-native lender for private credit. 
+- `team_size`: 2 → 5
 
-### [Armorer Labs](https://www.ycombinator.com/companies/armorer-labs)
+### [ByteAsk](https://www.ycombinator.com/companies/byteask)
 
-- `one_liner`: Continuous security verification for AI in regulated industries → AI agent security for regulated industries
+- `one_liner`: Software factory for C, C++ and CUDA → Software factory for high-performance C, C++ and CUDA
 
-### [Nitroduck](https://www.ycombinator.com/companies/nitroduck)
+### [Dydema](https://www.ycombinator.com/companies/dydema)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/7e416670a0235f0c59a215dc6e113e1bf72a82f5.png → https://bookface-images.s3.amazonaws.com/small_logos/722f6da255169035a9e142d182ae5c0e9b0e5928.png
-- `one_liner`: Making CRISPR + AI works for all crops → Designs new flavors and pest resistance with CRISPR & AI for all crops
-- `tags`: CRISPR,Sustainable Agriculture,Biotechnology → CRISPR,Marketing,Sustainable Agriculture,Biotechnology
+- `one_liner`: A consumer brain-computer interface you can map to anything. → Control your computer with your thoughts- no surgery needed.
 
-### [OpEra](https://www.ycombinator.com/companies/opera)
+### [Plover Labs](https://www.ycombinator.com/companies/plover-labs)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/31457ec77d0c307cc8c7986a68fd9d81c50a99ce.png → https://bookface-images.s3.amazonaws.com/small_logos/84a0a1eb9c26003a3f2e5cafda28865016dd8b95.png
-- `one_liner`:  → Algorithmifying Daily Operational Decisions for the Physical Economy
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a310be93d13c548ee674125ec85077cd90ed1e23.png → https://bookface-images.s3.amazonaws.com/small_logos/74cd872d92ad3c57edd1900866eaac06f0b31419.png
 
-### [Volaren](https://www.ycombinator.com/companies/volaren)
+### [Archgen Labs](https://www.ycombinator.com/companies/archgen-labs)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/be43cf0580fc71ee690f3408420f4280b5e3665f.png → https://bookface-images.s3.amazonaws.com/small_logos/0c26b23f13ac476851e47d174fee73ffad833321.png
+- `website`: https://www.archgen.tech/ → https://www.archgenlabs.com
+- `one_liner`: Chips went 3D, EDA should too → AI native chip design to stack transistors in 3D to build 40% faster…
 
-### [HABU](https://www.ycombinator.com/companies/habu)
+### [Sutrix](https://www.ycombinator.com/companies/sutrix)
 
-- `one_liner`: AI-native real estate development  → AI-native real estate developer
+- `one_liner`: Transforming how healthcare providers monetize clinical data. → AI agents that clean clinical data for hospital research teams
+
+### [Ageospatial](https://www.ycombinator.com/companies/ageospatial)
+
+- `all_locations`: San Francisco, CA, USA; Remote → San Francisco, CA, USA
+- `regions`: United States of America,America / Canada,Remote,Fully Remote → United States of America,America / Canada
+
+### [Hundred](https://www.ycombinator.com/companies/hundred)
+
+- `one_liner`: 100% automated inspection for precision hardware parts → Ending manual visual inspection of phone, med device, and drone parts 
+
+### [Kairos Health](https://www.ycombinator.com/companies/kairos-health)
+
+- `one_liner`: AI front desk that fills every chair for dental practices → Healthcare practices on autopilot
+
+### [Proto](https://www.ycombinator.com/companies/proto)
+
+- `team_size`: 3 → 2
