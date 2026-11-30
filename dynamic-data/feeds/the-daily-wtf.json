@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-27T16:25:30.831Z",
+  "updatedAt": "2026-11-30T18:50:09.693Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -695,7 +695,15 @@
       "summary": "Uncharacteristically, I will be earnest for a moment. The holiday season can be a difficult time for many people, for many reasons that are beyond the scope of this column except for the fact that most of them are also wtfs. If you're one of those, stick around, because there are a lot of us here.…",
       "author": "Lyle Seaman",
       "publishedAt": "2026-11-27T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/switched-on-readability",
+      "title": "CodeSOD: Switched On Readability",
+      "link": "https://thedailywtf.com/articles/switched-on-readability",
+      "summary": "Jon has a team mate that has a coding quirk. They tend to write this pattern a lot.\nswitch (someEnum)\n{\n    case EnumType::TargetValue: doStuff(); break;\n    default: doOtherStuff();\n}\n\nSpecifically, they have these single branch switches. Usually when using enums, but they've even done it for…",
+      "author": "Remy Porter",
+      "publishedAt": "2026-11-30T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 86
+  "totalIndexed": 87
 }

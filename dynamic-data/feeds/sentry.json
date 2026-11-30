@@ -8,7 +8,7 @@
     "debugging",
     "performance"
   ],
-  "updatedAt": "2026-11-25T21:06:19.502Z",
+  "updatedAt": "2026-11-30T18:49:58.435Z",
   "items": [
     {
       "guid": "https://blog.sentry.io/godot-dotnet-ga/",
@@ -529,7 +529,15 @@
       "summary": "Our Control RPC autoscaler sat at 256 pods for hours. Three GitLab integration bugs had turned one webhook into millions of RPC calls.",
       "author": null,
       "publishedAt": "2026-11-25T09:00:00.000Z"
+    },
+    {
+      "guid": "https://blog.sentry.io/sentry-python-aws-lambda/",
+      "title": "AWS Lambda tracing with the Python SDK",
+      "link": "https://blog.sentry.io/sentry-python-aws-lambda/",
+      "summary": "Sentry's Python SDK 3.0 continues traces across Lambda Invoke calls and links SQS and SNS messages to their producers.",
+      "author": null,
+      "publishedAt": "2026-11-30T09:00:00.000Z"
     }
   ],
-  "totalIndexed": 65
+  "totalIndexed": 66
 }
