@@ -1,158 +1,63 @@
 {
-  "date": "2026-11-30",
-  "fetchedAt": "2026-11-30T18:50:13.112Z",
+  "date": "2026-12-01",
+  "fetchedAt": "2026-12-01T01:11:03.437Z",
   "previousCount": 6409,
-  "currentCount": 6409,
+  "currentCount": 6408,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "id": 31526,
+      "name": "Uno Wallet",
+      "slug": "uno-wallet",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
+      "website": "https://myunowallet.com/",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "We are changing the way that people pay...\r\nFounded by Mordi Shadpour: www.linkedin.com/in/mordi-shadpour/",
+      "one_liner": "The AI mobile wallet that replaces Apple Pay",
+      "team_size": 2,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "Fintech",
+      "subindustry": "Fintech -> Payments",
+      "launched_at": 1779834493,
+      "tags": [
+        "Fintech",
+        "Payments",
+        "Consumer",
+        "Infrastructure",
+        "AI"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Spring 2026",
+      "status": "Active",
+      "industries": [
+        "Fintech",
+        "Payments"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": true,
+      "url": "https://www.ycombinator.com/companies/uno-wallet"
+    }
+  ],
   "updated": [
     {
-      "id": 236,
-      "name": "Infoharmoni",
-      "slug": "infoharmoni",
-      "batch": "Winter 2010",
-      "url": "https://www.ycombinator.com/companies/infoharmoni",
-      "changes": [
-        {
-          "field": "website",
-          "before": "http://infoharmoni.com",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 601,
-      "name": "MadeSolid",
-      "slug": "madesolid",
-      "batch": "Winter 2014",
-      "url": "https://www.ycombinator.com/companies/madesolid",
-      "changes": [
-        {
-          "field": "website",
-          "before": "http://madesolid.com",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 1303,
-      "name": "Lendsnap",
-      "slug": "lendsnap",
-      "batch": "Summer 2016",
-      "url": "https://www.ycombinator.com/companies/lendsnap",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://openfpga.ai/",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 1937,
-      "name": "Grabb-It",
-      "slug": "grabb-it",
-      "batch": "Summer 2018",
-      "url": "https://www.ycombinator.com/companies/grabb-it",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://grabb-it.io",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 11947,
-      "name": "Fit to Form",
-      "slug": "fit-to-form",
-      "batch": "Summer 2019",
-      "url": "https://www.ycombinator.com/companies/fit-to-form",
-      "changes": [
-        {
-          "field": "website",
-          "before": "http://thefittoform.com",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 23085,
-      "name": "Launcher Labs",
-      "slug": "launcher-labs",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/launcher-labs",
-      "changes": [
-        {
-          "field": "website",
-          "before": "",
-          "after": "https://newsletter.jaymehoffman.com/four-years-of-pivots"
-        }
-      ]
-    },
-    {
-      "id": 24192,
-      "name": "Kaya",
-      "slug": "kaya",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/kaya",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Remote",
-          "after": "London, England, United Kingdom; Remote"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Malaysia",
-            "Southeast Asia",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "United Kingdom",
-            "Europe",
-            "Remote",
-            "Fully Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 25343,
-      "name": "CoffeeAI",
-      "slug": "coffeeai",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/coffeeai",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://www.get-coffee.ai",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 26720,
-      "name": "TrueBiz",
-      "slug": "truebiz",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/truebiz",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 6,
-          "after": 13
-        }
-      ]
-    },
-    {
-      "id": 28037,
-      "name": "Diffuse Bio",
-      "slug": "diffuse-bio",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/diffuse-bio",
+      "id": 834,
+      "name": "Zenflow",
+      "slug": "zenflow",
+      "batch": "Winter 2015",
+      "url": "https://www.ycombinator.com/companies/zenflow",
       "changes": [
         {
           "field": "stage",
@@ -162,189 +67,152 @@
       ]
     },
     {
-      "id": 28837,
-      "name": "Subsets",
-      "slug": "subsets",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/subsets",
+      "id": 928,
+      "name": "PickTrace",
+      "slug": "picktrace",
+      "batch": "Summer 2015",
+      "url": "https://www.ycombinator.com/companies/picktrace",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "AI-driven Retention Automation for subscription media businesses.",
-          "after": "The intelligence layer built for subscription businesses."
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
         },
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 12267,
+      "name": "Mars Auto",
+      "slug": "mars-auto",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/mars-auto",
+      "changes": [
         {
           "field": "team_size",
-          "before": 7,
-          "after": 18
-        }
-      ]
-    },
-    {
-      "id": 29673,
-      "name": "Storia AI",
-      "slug": "storia-ai",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/storia-ai",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://storia.ai",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 30399,
-      "name": "Frekil",
-      "slug": "frekil",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/frekil",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "Bengaluru, KA, India"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "India",
-            "South Asia"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 30512,
-      "name": "MorphoAI",
-      "slug": "morphoai",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/morphoai",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Software tool for designing robots and machines ",
-          "after": "Hardware foundation models to invent new mechanical products"
-        }
-      ]
-    },
-    {
-      "id": 30592,
-      "name": "Prox",
-      "slug": "prox",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/prox",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 30888,
-      "name": "Lakonia",
-      "slug": "lakonia",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/lakonia",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://lakonia.us.com",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 31263,
-      "name": "Agentmart",
-      "slug": "agentmart",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/agentmart",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Veriad",
-          "after": "Agentmart"
-        },
-        {
-          "field": "slug",
-          "before": "veriad",
-          "after": "agentmart"
-        },
-        {
-          "field": "former_names",
-          "before": [
-            "Veriad",
-            "Supafax"
-          ],
-          "after": [
-            "Veriad",
-            "Supafax",
-            "Veriad"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/eaa1f350e1d2268092bb11e534ea52120e4c5b0f.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png"
-        },
-        {
-          "field": "website",
-          "before": "https://veriad.com",
-          "after": "https://agentmart.to"
-        },
-        {
-          "field": "one_liner",
-          "before": "AI operating system for advertising",
-          "after": "AI agent marketplace"
-        },
-        {
-          "field": "industry",
-          "before": "B2B",
-          "after": "Consumer"
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B",
-          "after": "Consumer"
+          "before": 15,
+          "after": 20
         },
         {
           "field": "tags",
           "before": [
-            "B2B",
-            "Marketing",
-            "Advertising",
+            "Autonomous Trucking",
+            "Robotics",
             "AI"
           ],
           "after": [
-            "Marketplace",
-            "AI"
+            "Autonomous Trucking",
+            "Robotics",
+            "AI",
+            "Self-Driving Vehicles"
           ]
         },
         {
-          "field": "industries",
-          "before": [
-            "B2B"
-          ],
-          "after": [
-            "Consumer"
-          ]
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
         }
       ]
     },
     {
-      "id": 31445,
-      "name": "Harbor",
-      "slug": "runharbor",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/runharbor",
+      "id": 22257,
+      "name": "Inspectify",
+      "slug": "inspectify",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/inspectify",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 23120,
+      "name": "Slash",
+      "slug": "slash",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/slash",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Minneapolis, MN, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      ]
+    },
+    {
+      "id": 23453,
+      "name": "HUBUC",
+      "slug": "hubuc",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/hubuc",
+      "changes": [
+        {
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
+        }
+      ]
+    },
+    {
+      "id": 25328,
+      "name": "Momento",
+      "slug": "momento",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/momento",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 28098,
+      "name": "Resend",
+      "slug": "resend",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/resend",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 29150,
+      "name": "Tempo",
+      "slug": "tempo-2",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/tempo-2",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Visual Editor for React, powered by AI",
+          "after": "The only canvas that works directly with production code"
+        },
+        {
+          "field": "team_size",
+          "before": 8,
+          "after": 6
+        }
+      ]
+    },
+    {
+      "id": 29585,
+      "name": "Mem0",
+      "slug": "mem0",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/mem0",
       "changes": [
         {
           "field": "isHiring",
@@ -354,39 +222,11 @@
       ]
     },
     {
-      "id": 31455,
-      "name": "tday.com",
-      "slug": "tdaycom",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/tdaycom",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/735cfe5f722d1d60f5e7b418440e30eae3a15f2b.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/6dd519af3316a6a80ce9b640cd93da3066015bbd.png"
-        }
-      ]
-    },
-    {
-      "id": 31546,
-      "name": "ReasonBlocks",
-      "slug": "reasonblocks",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/reasonblocks",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Specialized models that make your AI agents cheaper and more reliable.",
-          "after": "Jet: a fast AI assistant that uses your Mac."
-        }
-      ]
-    },
-    {
-      "id": 32617,
-      "name": "Whitespace",
-      "slug": "whitespace",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/whitespace",
+      "id": 30338,
+      "name": "CopyCat AI",
+      "slug": "copycat-ai",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/copycat-ai",
       "changes": [
         {
           "field": "isHiring",
@@ -396,86 +236,307 @@
       ]
     },
     {
-      "id": 33250,
-      "name": "isoquant",
-      "slug": "isoquant",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/isoquant",
+      "id": 30411,
+      "name": "cubic",
+      "slug": "cubic",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/cubic",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "Recursive self-improvement for 1000x more efficient AI",
-          "after": "Neolab building self-improving infra for faster and data-efficient AI"
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        },
+        {
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
         }
       ]
     },
     {
-      "id": 33804,
-      "name": "Neomatter",
-      "slug": "neomatter",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/neomatter",
+      "id": 30456,
+      "name": "Tinfoil",
+      "slug": "tinfoil",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/tinfoil",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "Operating system that completes all of a company's legal work",
-          "after": "An AI legal department for every company"
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     },
     {
-      "id": 34596,
-      "name": "Bayworks",
-      "slug": "bayworks",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/bayworks",
+      "id": 30513,
+      "name": "Eloquent AI",
+      "slug": "eloquent-ai",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/eloquent-ai",
       "changes": [
+        {
+          "field": "website",
+          "before": "https://www.eloquentai.co/",
+          "after": "https://eloquentai.co"
+        },
+        {
+          "field": "one_liner",
+          "before": "The AI Operator for Financial Services",
+          "after": "AI Operators for financial services, from the front office to the…"
+        },
+        {
+          "field": "team_size",
+          "before": 5,
+          "after": 12
+        },
+        {
+          "field": "industry",
+          "before": "B2B",
+          "after": "Fintech"
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B",
+          "after": "Fintech"
+        },
         {
           "field": "tags",
           "before": [
+            "Fintech",
             "B2B",
-            "AI",
-            "Automotive"
+            "Enterprise",
+            "AI"
           ],
           "after": [
-            "Robotics",
-            "B2B",
-            "AI",
-            "Automotive"
+            "Fintech",
+            "Compliance",
+            "Customer Support",
+            "Automation",
+            "AI Assistant"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "Fintech"
           ]
         }
       ]
     },
     {
-      "id": 34898,
-      "name": "SE3 Labs",
-      "slug": "se3-labs",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/se3-labs",
+      "id": 30527,
+      "name": "MindFort",
+      "slug": "mindfort",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/mindfort",
       "changes": [
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "field": "all_locations",
+          "before": "Los Angeles, CA, USA",
+          "after": "San Francisco, CA, USA"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
         }
       ]
     },
     {
-      "id": 35487,
-      "name": "Streamline Systems",
-      "slug": "streamline-systems",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/streamline-systems",
+      "id": 30543,
+      "name": "Cactus",
+      "slug": "oncactus",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/oncactus",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 30618,
+      "name": "Golpo",
+      "slug": "golpo",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/golpo",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Stockton, CA, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      ]
+    },
+    {
+      "id": 30620,
+      "name": "Bidflow",
+      "slug": "bidflow",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/bidflow",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Revolutionizing the Construction Industry",
+          "after": "Revolutionizing the Electrification Buildout"
+        },
+        {
+          "field": "team_size",
+          "before": 2,
+          "after": 1
+        },
+        {
+          "field": "batch",
+          "before": "Winter 2026",
+          "after": "Summer 2025"
+        }
+      ]
+    },
+    {
+      "id": 30781,
+      "name": "Duranium",
+      "slug": "duranium",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/duranium",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/989b85da2420d6592fdbd561cfe2e0802ebf6933.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/82130bd236ba22431127a195c03d764c0d0665f9.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/2a84608596d6e85a1a64227a175491ef9496eb22.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/99fff96a7fb66bcc337e5595bee8c8f3cc5459d3.png"
         },
         {
           "field": "one_liner",
-          "before": "Precision navigation for UAVs operating without GPS. ",
-          "after": "Building the replacement for GPS"
+          "before": "Reshoring critical metal production",
+          "after": "Building the next great American light-metals company (Mg + Al)"
+        },
+        {
+          "field": "team_size",
+          "before": 12,
+          "after": 14
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Manufacturing",
+            "Advanced Materials",
+            "ClimateTech"
+          ],
+          "after": [
+            "Hard Tech",
+            "Manufacturing",
+            "Climate",
+            "Advanced Materials",
+            "Defense"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31477,
+      "name": "BioStack Platforms",
+      "slug": "biostack-platforms",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/biostack-platforms",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 13,
+          "after": 14
+        }
+      ]
+    },
+    {
+      "id": 31575,
+      "name": "Fire Wallet",
+      "slug": "fire-wallet",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/fire-wallet",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Fire Wallet is a privacy-first crypto wallet designed to just work,…",
+          "after": "Fire Wallet is an end-to-end encrypted payments platform."
+        }
+      ]
+    },
+    {
+      "id": 35091,
+      "name": "Ample Computer",
+      "slug": "ample-computer",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/ample-computer",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The one-shot cloud with everything a web app needs",
+          "after": "The one-shot cloud built for agents to deploy complex web apps"
+        }
+      ]
+    },
+    {
+      "id": 35126,
+      "name": "Armorer Labs",
+      "slug": "armorer-labs",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/armorer-labs",
+      "changes": [
+        {
+          "field": "tags",
+          "before": [
+            "Developer Tools",
+            "DevSecOps",
+            "Cybersecurity",
+            "AI"
+          ],
+          "after": [
+            "DevSecOps",
+            "Cybersecurity",
+            "Enterprise",
+            "Defense",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35127,
+      "name": "Rhem Labs",
+      "slug": "rhem-labs",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/rhem-labs",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 2,
+          "after": 5
+        }
+      ]
+    },
+    {
+      "id": 35261,
+      "name": "Asakana",
+      "slug": "asakana",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/asakana",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b17bfb784fbfd8ce18bf9fc551a8a6c2a2c68f02.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/eb3360232518f9f10f99304c3165d5fec5b2b437.png"
         }
       ]
     },
@@ -488,129 +549,64 @@
       "changes": [
         {
           "field": "one_liner",
-          "before": "Real-time restaurant intelligence",
-          "after": "Automating restaurant management"
+          "before": "Automating restaurant management",
+          "after": "We automate everything in restaurants except hospitality"
         }
       ]
     },
     {
-      "id": 36513,
-      "name": "Graphide",
-      "slug": "graphide",
+      "id": 36840,
+      "name": "Axonnic",
+      "slug": "axonnic",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/graphide",
+      "url": "https://www.ycombinator.com/companies/axonnic",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/fa56907d4410eb03b1ada57439dd9c91fc7894bd.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/2fd6bbfbf61a8a5516c053fc7c21fbacc61c0337.png"
-        },
-        {
           "field": "one_liner",
-          "before": "10× faster CI, kept fast by AI agents",
-          "after": "Test runners 10x faster than GitHub, built for agents"
+          "before": "Human-AI symbiosis ",
+          "after": "Capturing Human Skill"
         }
       ]
     },
     {
-      "id": 37203,
-      "name": "Volaren",
-      "slug": "volaren",
+      "id": 37533,
+      "name": "HABU",
+      "slug": "habu",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/volaren",
+      "url": "https://www.ycombinator.com/companies/habu",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Phoenix, AZ, USA",
+          "after": "San Francisco, CA, USA"
+        }
+      ]
+    },
+    {
+      "id": 37998,
+      "name": "Adside.ai",
+      "slug": "adsideai",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/adsideai",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI agency that manages paid ads on Meta, Google, LinkedIn, etc. ",
+          "after": "Ads agency on Meta, Google, LinkedIn, etc. ran by a swarm of agents"
+        }
+      ]
+    },
+    {
+      "id": 42090,
+      "name": "Clusy Inc.",
+      "slug": "clusy-inc",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/clusy-inc",
       "changes": [
         {
           "field": "website",
-          "before": "https://www.volaren.ai",
-          "after": "https://www.volaren.com"
-        },
-        {
-          "field": "one_liner",
-          "before": "AI investment advisor with no minimums",
-          "after": "Your personal AI portfolio manager"
-        },
-        {
-          "field": "team_size",
-          "before": 4,
-          "after": 3
-        }
-      ]
-    },
-    {
-      "id": 37732,
-      "name": "Hundred",
-      "slug": "hundred",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/hundred",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Ending manual visual inspection of phone, med device, and drone parts ",
-          "after": "Replacing human visual inspection for precision hardware parts"
-        }
-      ]
-    },
-    {
-      "id": 37797,
-      "name": "STASIS",
-      "slug": "stasis",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/stasis",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://www.get-stasis.com/",
-          "after": "https://www.wearstasis.com/"
-        },
-        {
-          "field": "one_liner",
-          "before": "The WHOOP for 16 billion eyes",
-          "after": "Smart glasses reading the brain via eye movements"
-        },
-        {
-          "field": "subindustry",
-          "before": "Consumer",
-          "after": "Consumer -> Consumer Electronics"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Hardware",
-            "Sports Tech",
-            "Consumer Health Services",
-            "Health & Wellness"
-          ],
-          "after": [
-            "Hard Tech",
-            "Neurotechnology",
-            "Digital Health",
-            "Defense",
-            "AI"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "Consumer"
-          ],
-          "after": [
-            "Consumer",
-            "Consumer Electronics"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 38226,
-      "name": "FlashDrive",
-      "slug": "flashdrive",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/flashdrive",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://flashdrive.ai",
-          "after": "https://flashdrive.com"
+          "before": "https://www.clusy.io/",
+          "after": "https://fluid.sh/"
         }
       ]
     }
