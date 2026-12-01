@@ -1,612 +1,220 @@
 {
   "date": "2026-12-01",
-  "fetchedAt": "2026-12-01T01:11:03.437Z",
-  "previousCount": 6409,
+  "fetchedAt": "2026-12-01T08:14:39.253Z",
+  "previousCount": 6408,
   "currentCount": 6408,
   "added": [],
-  "removed": [
-    {
-      "id": 31526,
-      "name": "Uno Wallet",
-      "slug": "uno-wallet",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
-      "website": "https://myunowallet.com/",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "We are changing the way that people pay...\r\nFounded by Mordi Shadpour: www.linkedin.com/in/mordi-shadpour/",
-      "one_liner": "The AI mobile wallet that replaces Apple Pay",
-      "team_size": 2,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Fintech",
-      "subindustry": "Fintech -> Payments",
-      "launched_at": 1779834493,
-      "tags": [
-        "Fintech",
-        "Payments",
-        "Consumer",
-        "Infrastructure",
-        "AI"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Spring 2026",
-      "status": "Active",
-      "industries": [
-        "Fintech",
-        "Payments"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": true,
-      "url": "https://www.ycombinator.com/companies/uno-wallet"
-    }
-  ],
+  "removed": [],
   "updated": [
     {
-      "id": 834,
-      "name": "Zenflow",
-      "slug": "zenflow",
-      "batch": "Winter 2015",
-      "url": "https://www.ycombinator.com/companies/zenflow",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 928,
-      "name": "PickTrace",
-      "slug": "picktrace",
-      "batch": "Summer 2015",
-      "url": "https://www.ycombinator.com/companies/picktrace",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 12267,
-      "name": "Mars Auto",
-      "slug": "mars-auto",
-      "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/mars-auto",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 15,
-          "after": 20
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Autonomous Trucking",
-            "Robotics",
-            "AI"
-          ],
-          "after": [
-            "Autonomous Trucking",
-            "Robotics",
-            "AI",
-            "Self-Driving Vehicles"
-          ]
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 22257,
-      "name": "Inspectify",
-      "slug": "inspectify",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/inspectify",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 23120,
-      "name": "Slash",
-      "slug": "slash",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/slash",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Minneapolis, MN, USA",
-          "after": "San Francisco, CA, USA"
-        }
-      ]
-    },
-    {
-      "id": 23453,
-      "name": "HUBUC",
-      "slug": "hubuc",
+      "id": 22889,
+      "name": "Greywing",
+      "slug": "greywing",
       "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/hubuc",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        }
-      ]
-    },
-    {
-      "id": 25328,
-      "name": "Momento",
-      "slug": "momento",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/momento",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 28098,
-      "name": "Resend",
-      "slug": "resend",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/resend",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 29150,
-      "name": "Tempo",
-      "slug": "tempo-2",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/tempo-2",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Visual Editor for React, powered by AI",
-          "after": "The only canvas that works directly with production code"
-        },
-        {
-          "field": "team_size",
-          "before": 8,
-          "after": 6
-        }
-      ]
-    },
-    {
-      "id": 29585,
-      "name": "Mem0",
-      "slug": "mem0",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/mem0",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 30338,
-      "name": "CopyCat AI",
-      "slug": "copycat-ai",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/copycat-ai",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 30411,
-      "name": "cubic",
-      "slug": "cubic",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/cubic",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        },
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        }
-      ]
-    },
-    {
-      "id": 30456,
-      "name": "Tinfoil",
-      "slug": "tinfoil",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/tinfoil",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 30513,
-      "name": "Eloquent AI",
-      "slug": "eloquent-ai",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/eloquent-ai",
+      "url": "https://www.ycombinator.com/companies/greywing",
       "changes": [
         {
           "field": "website",
-          "before": "https://www.eloquentai.co/",
-          "after": "https://eloquentai.co"
+          "before": "https://grey-wing.com/",
+          "after": "https://www.grey-wing.com"
         },
         {
           "field": "one_liner",
-          "before": "The AI Operator for Financial Services",
-          "after": "AI Operators for financial services, from the front office to the…"
-        },
-        {
-          "field": "team_size",
-          "before": 5,
-          "after": 12
-        },
-        {
-          "field": "industry",
-          "before": "B2B",
-          "after": "Fintech"
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B",
-          "after": "Fintech"
+          "before": "The Operating System for Maritime",
+          "after": "AI for maritime crew change, airfare tracking, and port intelligence"
         },
         {
           "field": "tags",
           "before": [
-            "Fintech",
-            "B2B",
-            "Enterprise",
+            "Hard Tech",
+            "SaaS",
+            "Maritime"
+          ],
+          "after": [
+            "SaaS",
+            "Travel",
+            "Logistics",
+            "Maritime",
             "AI"
-          ],
-          "after": [
-            "Fintech",
-            "Compliance",
-            "Customer Support",
-            "Automation",
-            "AI Assistant"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B"
-          ],
-          "after": [
-            "Fintech"
           ]
         }
       ]
     },
     {
-      "id": 30527,
-      "name": "MindFort",
-      "slug": "mindfort",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/mindfort",
+      "id": 25262,
+      "name": "AstroForge",
+      "slug": "astroforge",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/astroforge",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 27968,
+      "name": "Alaan",
+      "slug": "alaan",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/alaan",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Ai-native finance platform for the Middle East",
+          "after": "AI-native finance platform for the Middle East"
+        }
+      ]
+    },
+    {
+      "id": 29709,
+      "name": "Substrate",
+      "slug": "substrate",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/substrate",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 30923,
+      "name": "Frontier Computing",
+      "slug": "frontier-computing",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/frontier-computing",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/6dd519af3316a6a80ce9b640cd93da3066015bbd.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png"
+        }
+      ]
+    },
+    {
+      "id": 32522,
+      "name": "Peer",
+      "slug": "peer",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/peer",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI-native freight brokerage",
+          "after": "Your AI-native freight partner"
+        }
+      ]
+    },
+    {
+      "id": 32550,
+      "name": "Audora",
+      "slug": "audora",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/audora",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Audora is Audible 2.0, where stories are immersive & fun to listen to",
+          "after": "Audora makes phenomenal audio(books)"
+        }
+      ]
+    },
+    {
+      "id": 34860,
+      "name": "Reific",
+      "slug": "reific",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/reific",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://www.reific.co/",
+          "after": "https://www.reific.com/"
+        }
+      ]
+    },
+    {
+      "id": 35356,
+      "name": "Raven",
+      "slug": "ravenphone",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/ravenphone",
       "changes": [
         {
           "field": "all_locations",
-          "before": "Los Angeles, CA, USA",
+          "before": "BY, Germany",
           "after": "San Francisco, CA, USA"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Telecommunications",
+            "AI"
+          ],
+          "after": [
+            "Hardware",
+            "Consumer",
+            "Telecommunications",
+            "AI"
+          ]
         },
         {
           "field": "regions",
           "before": [
+            "Germany",
+            "Europe"
+          ],
+          "after": [
             "United States of America",
             "America / Canada"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
           ]
         }
       ]
     },
     {
-      "id": 30543,
-      "name": "Cactus",
-      "slug": "oncactus",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/oncactus",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 30618,
-      "name": "Golpo",
-      "slug": "golpo",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/golpo",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Stockton, CA, USA",
-          "after": "San Francisco, CA, USA"
-        }
-      ]
-    },
-    {
-      "id": 30620,
-      "name": "Bidflow",
-      "slug": "bidflow",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/bidflow",
+      "id": 35553,
+      "name": "0.security",
+      "slug": "0security",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/0security",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Revolutionizing the Construction Industry",
-          "after": "Revolutionizing the Electrification Buildout"
-        },
-        {
-          "field": "team_size",
-          "before": 2,
-          "after": 1
-        },
-        {
-          "field": "batch",
-          "before": "Winter 2026",
-          "after": "Summer 2025"
+          "before": "Sovereign AI security agents for enterprise",
+          "after": "Open-source AI security agents for enterprise"
         }
       ]
     },
     {
-      "id": 30781,
-      "name": "Duranium",
-      "slug": "duranium",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/duranium",
+      "id": 36972,
+      "name": "Composal",
+      "slug": "composal",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/composal",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/2a84608596d6e85a1a64227a175491ef9496eb22.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/99fff96a7fb66bcc337e5595bee8c8f3cc5459d3.png"
-        },
-        {
-          "field": "one_liner",
-          "before": "Reshoring critical metal production",
-          "after": "Building the next great American light-metals company (Mg + Al)"
-        },
-        {
-          "field": "team_size",
-          "before": 12,
-          "after": 14
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Manufacturing",
-            "Advanced Materials",
-            "ClimateTech"
-          ],
-          "after": [
-            "Hard Tech",
-            "Manufacturing",
-            "Climate",
-            "Advanced Materials",
-            "Defense"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31477,
-      "name": "BioStack Platforms",
-      "slug": "biostack-platforms",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/biostack-platforms",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 13,
-          "after": 14
-        }
-      ]
-    },
-    {
-      "id": 31575,
-      "name": "Fire Wallet",
-      "slug": "fire-wallet",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/fire-wallet",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Fire Wallet is a privacy-first crypto wallet designed to just work,…",
-          "after": "Fire Wallet is an end-to-end encrypted payments platform."
-        }
-      ]
-    },
-    {
-      "id": 35091,
-      "name": "Ample Computer",
-      "slug": "ample-computer",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/ample-computer",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The one-shot cloud with everything a web app needs",
-          "after": "The one-shot cloud built for agents to deploy complex web apps"
-        }
-      ]
-    },
-    {
-      "id": 35126,
-      "name": "Armorer Labs",
-      "slug": "armorer-labs",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/armorer-labs",
-      "changes": [
-        {
-          "field": "tags",
-          "before": [
-            "Developer Tools",
-            "DevSecOps",
-            "Cybersecurity",
-            "AI"
-          ],
-          "after": [
-            "DevSecOps",
-            "Cybersecurity",
-            "Enterprise",
-            "Defense",
-            "AI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 35127,
-      "name": "Rhem Labs",
-      "slug": "rhem-labs",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/rhem-labs",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 2,
-          "after": 5
-        }
-      ]
-    },
-    {
-      "id": 35261,
-      "name": "Asakana",
-      "slug": "asakana",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/asakana",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b17bfb784fbfd8ce18bf9fc551a8a6c2a2c68f02.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/eb3360232518f9f10f99304c3165d5fec5b2b437.png"
-        }
-      ]
-    },
-    {
-      "id": 36345,
-      "name": "Shire Intelligence",
-      "slug": "shire-intelligence",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/shire-intelligence",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Automating restaurant management",
-          "after": "We automate everything in restaurants except hospitality"
-        }
-      ]
-    },
-    {
-      "id": 36840,
-      "name": "Axonnic",
-      "slug": "axonnic",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/axonnic",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Human-AI symbiosis ",
-          "after": "Capturing Human Skill"
-        }
-      ]
-    },
-    {
-      "id": 37533,
-      "name": "HABU",
-      "slug": "habu",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/habu",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Phoenix, AZ, USA",
-          "after": "San Francisco, CA, USA"
-        }
-      ]
-    },
-    {
-      "id": 37998,
-      "name": "Adside.ai",
-      "slug": "adsideai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/adsideai",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "AI agency that manages paid ads on Meta, Google, LinkedIn, etc. ",
-          "after": "Ads agency on Meta, Google, LinkedIn, etc. ran by a swarm of agents"
-        }
-      ]
-    },
-    {
-      "id": 42090,
-      "name": "Clusy Inc.",
-      "slug": "clusy-inc",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/clusy-inc",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://www.clusy.io/",
-          "after": "https://fluid.sh/"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/5e1f6f0a97f11c72c78bdc6875df0e065a154770.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/5ac2d4a8d4cb660315033b9a7fc5173c87146751.png"
         }
       ]
     }

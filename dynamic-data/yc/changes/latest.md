@@ -1,151 +1,62 @@
 # YC Company Changes for 2026-12-01
 
-- Previous total: 6409
+- Previous total: 6408
 - Current total: 6408
 - Added: 0
-- Removed: 1
-- Updated: 30
+- Removed: 0
+- Updated: 12
 
-
-## Removed Companies
-
-- Uno Wallet (Spring 2026)
 
 ## Updated Companies
 
-### [Zenflow](https://www.ycombinator.com/companies/zenflow)
+### [Greywing](https://www.ycombinator.com/companies/greywing)
+
+- `website`: https://grey-wing.com/ → https://www.grey-wing.com
+- `one_liner`: The Operating System for Maritime → AI for maritime crew change, airfare tracking, and port intelligence
+- `tags`: Hard Tech,SaaS,Maritime → SaaS,Travel,Logistics,Maritime,AI
+
+### [AstroForge](https://www.ycombinator.com/companies/astroforge)
 
 - `stage`: Growth → Early
 
-### [PickTrace](https://www.ycombinator.com/companies/picktrace)
+### [Alaan](https://www.ycombinator.com/companies/alaan)
 
-- `status`: Active → Acquired
-- `stage`: Growth → Early
+- `one_liner`: Ai-native finance platform for the Middle East → AI-native finance platform for the Middle East
 
-### [Mars Auto](https://www.ycombinator.com/companies/mars-auto)
-
-- `team_size`: 15 → 20
-- `tags`: Autonomous Trucking,Robotics,AI → Autonomous Trucking,Robotics,AI,Self-Driving Vehicles
-- `stage`: Growth → Early
-
-### [Inspectify](https://www.ycombinator.com/companies/inspectify)
-
-- `stage`: Growth → Early
-
-### [Slash](https://www.ycombinator.com/companies/slash)
-
-- `all_locations`: Minneapolis, MN, USA → San Francisco, CA, USA
-
-### [HUBUC](https://www.ycombinator.com/companies/hubuc)
-
-- `status`: Active → Acquired
-
-### [Momento](https://www.ycombinator.com/companies/momento)
-
-- `stage`: Growth → Early
-
-### [Resend](https://www.ycombinator.com/companies/resend)
-
-- `stage`: Growth → Early
-
-### [Tempo](https://www.ycombinator.com/companies/tempo-2)
-
-- `one_liner`: Visual Editor for React, powered by AI → The only canvas that works directly with production code
-- `team_size`: 8 → 6
-
-### [Mem0](https://www.ycombinator.com/companies/mem0)
-
-- `isHiring`: true → false
-
-### [CopyCat AI](https://www.ycombinator.com/companies/copycat-ai)
+### [Substrate](https://www.ycombinator.com/companies/substrate)
 
 - `isHiring`: false → true
 
-### [cubic](https://www.ycombinator.com/companies/cubic)
-
-- `isHiring`: true → false
-- `status`: Active → Acquired
-
-### [Tinfoil](https://www.ycombinator.com/companies/tinfoil)
+### [Frontier Computing](https://www.ycombinator.com/companies/frontier-computing)
 
 - `isHiring`: false → true
 
-### [Eloquent AI](https://www.ycombinator.com/companies/eloquent-ai)
+### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `website`: https://www.eloquentai.co/ → https://eloquentai.co
-- `one_liner`: The AI Operator for Financial Services → AI Operators for financial services, from the front office to the…
-- `team_size`: 5 → 12
-- `industry`: B2B → Fintech
-- `subindustry`: B2B → Fintech
-- `tags`: Fintech,B2B,Enterprise,AI → Fintech,Compliance,Customer Support,Automation,AI Assistant
-- `industries`: B2B → Fintech
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/6dd519af3316a6a80ce9b640cd93da3066015bbd.png → https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png
 
-### [MindFort](https://www.ycombinator.com/companies/mindfort)
+### [Peer](https://www.ycombinator.com/companies/peer)
 
-- `all_locations`: Los Angeles, CA, USA → San Francisco, CA, USA
-- `regions`: United States of America,America / Canada → United States of America,America / Canada,Remote,Partly Remote
+- `one_liner`: AI-native freight brokerage → Your AI-native freight partner
 
-### [Cactus](https://www.ycombinator.com/companies/oncactus)
+### [Audora](https://www.ycombinator.com/companies/audora)
 
-- `isHiring`: false → true
+- `one_liner`: Audora is Audible 2.0, where stories are immersive & fun to listen to → Audora makes phenomenal audio(books)
 
-### [Golpo](https://www.ycombinator.com/companies/golpo)
+### [Reific](https://www.ycombinator.com/companies/reific)
 
-- `all_locations`: Stockton, CA, USA → San Francisco, CA, USA
+- `website`: https://www.reific.co/ → https://www.reific.com/
 
-### [Bidflow](https://www.ycombinator.com/companies/bidflow)
+### [Raven](https://www.ycombinator.com/companies/ravenphone)
 
-- `one_liner`: Revolutionizing the Construction Industry → Revolutionizing the Electrification Buildout
-- `team_size`: 2 → 1
-- `batch`: Winter 2026 → Summer 2025
+- `all_locations`: BY, Germany → San Francisco, CA, USA
+- `tags`: Telecommunications,AI → Hardware,Consumer,Telecommunications,AI
+- `regions`: Germany,Europe → United States of America,America / Canada
 
-### [Duranium](https://www.ycombinator.com/companies/duranium)
+### [0.security](https://www.ycombinator.com/companies/0security)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/2a84608596d6e85a1a64227a175491ef9496eb22.png → https://bookface-images.s3.amazonaws.com/small_logos/99fff96a7fb66bcc337e5595bee8c8f3cc5459d3.png
-- `one_liner`: Reshoring critical metal production → Building the next great American light-metals company (Mg + Al)
-- `team_size`: 12 → 14
-- `tags`: Manufacturing,Advanced Materials,ClimateTech → Hard Tech,Manufacturing,Climate,Advanced Materials,Defense
+- `one_liner`: Sovereign AI security agents for enterprise → Open-source AI security agents for enterprise
 
-### [BioStack Platforms](https://www.ycombinator.com/companies/biostack-platforms)
+### [Composal](https://www.ycombinator.com/companies/composal)
 
-- `team_size`: 13 → 14
-
-### [Fire Wallet](https://www.ycombinator.com/companies/fire-wallet)
-
-- `one_liner`: Fire Wallet is a privacy-first crypto wallet designed to just work,… → Fire Wallet is an end-to-end encrypted payments platform.
-
-### [Ample Computer](https://www.ycombinator.com/companies/ample-computer)
-
-- `one_liner`: The one-shot cloud with everything a web app needs → The one-shot cloud built for agents to deploy complex web apps
-
-### [Armorer Labs](https://www.ycombinator.com/companies/armorer-labs)
-
-- `tags`: Developer Tools,DevSecOps,Cybersecurity,AI → DevSecOps,Cybersecurity,Enterprise,Defense,AI
-
-### [Rhem Labs](https://www.ycombinator.com/companies/rhem-labs)
-
-- `team_size`: 2 → 5
-
-### [Asakana](https://www.ycombinator.com/companies/asakana)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b17bfb784fbfd8ce18bf9fc551a8a6c2a2c68f02.png → https://bookface-images.s3.amazonaws.com/small_logos/eb3360232518f9f10f99304c3165d5fec5b2b437.png
-
-### [Shire Intelligence](https://www.ycombinator.com/companies/shire-intelligence)
-
-- `one_liner`: Automating restaurant management → We automate everything in restaurants except hospitality
-
-### [Axonnic](https://www.ycombinator.com/companies/axonnic)
-
-- `one_liner`: Human-AI symbiosis  → Capturing Human Skill
-
-### [HABU](https://www.ycombinator.com/companies/habu)
-
-- `all_locations`: Phoenix, AZ, USA → San Francisco, CA, USA
-
-### [Adside.ai](https://www.ycombinator.com/companies/adsideai)
-
-- `one_liner`: AI agency that manages paid ads on Meta, Google, LinkedIn, etc.  → Ads agency on Meta, Google, LinkedIn, etc. ran by a swarm of agents
-
-### [Clusy Inc.](https://www.ycombinator.com/companies/clusy-inc)
-
-- `website`: https://www.clusy.io/ → https://fluid.sh/
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/5e1f6f0a97f11c72c78bdc6875df0e065a154770.png → https://bookface-images.s3.amazonaws.com/small_logos/5ac2d4a8d4cb660315033b9a7fc5173c87146751.png

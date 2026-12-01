@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-29T15:20:32.450Z",
+  "updatedAt": "2026-12-01T08:14:24.376Z",
   "items": [
     {
       "guid": "amit-merchant::https://www.amitmerchant.com/webmcp-in-chrome-101/",
@@ -223,7 +223,15 @@
       "summary": "APIs have traditionally had a fairly predictable audience. There is an application on one side, a developer who wrote it, and an endpoint on the other side that does exactly what the developer asked it to do.\n\nconst response = await fetch('/api/products/123');\nconst product = await response.json();…",
       "author": "Amit Merchant",
       "publishedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "guid": "amit-merchant::https://www.amitmerchant.com/javascript-runtime-is-a-long-term-bet/",
+      "title": "A JavaScript Runtime Is a Long-Term Bet",
+      "link": "https://www.amitmerchant.com/javascript-runtime-is-a-long-term-bet/",
+      "summary": "Imagine starting a new JavaScript project today. You have a few choices when it comes to the runtime.\nNode.js is the obvious, established option. Deno offers a different approach to JavaScript and TypeScript development. Bun promises a faster, all-in-one developer experience.\nYou might compare…",
+      "author": "Amit Merchant",
+      "publishedAt": "2026-12-01T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 27
+  "totalIndexed": 28
 }
