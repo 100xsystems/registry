@@ -1,42 +1,93 @@
 {
   "date": "2026-12-01",
-  "fetchedAt": "2026-12-01T08:14:39.253Z",
+  "fetchedAt": "2026-12-01T14:33:50.987Z",
   "previousCount": 6408,
   "currentCount": 6408,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 22889,
-      "name": "Greywing",
-      "slug": "greywing",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/greywing",
+      "id": 834,
+      "name": "Zenflow",
+      "slug": "zenflow",
+      "batch": "Winter 2015",
+      "url": "https://www.ycombinator.com/companies/zenflow",
       "changes": [
         {
-          "field": "website",
-          "before": "https://grey-wing.com/",
-          "after": "https://www.grey-wing.com"
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 928,
+      "name": "PickTrace",
+      "slug": "picktrace",
+      "batch": "Summer 2015",
+      "url": "https://www.ycombinator.com/companies/picktrace",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 1442,
+      "name": "Tizeti",
+      "slug": "tizeti",
+      "batch": "Winter 2017",
+      "url": "https://www.ycombinator.com/companies/tizeti",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Lagos, LA, Nigeria",
+          "after": "Crofton, MD, USA"
         },
         {
-          "field": "one_liner",
-          "before": "The Operating System for Maritime",
-          "after": "AI for maritime crew change, airfare tracking, and port intelligence"
-        },
-        {
-          "field": "tags",
+          "field": "regions",
           "before": [
-            "Hard Tech",
-            "SaaS",
-            "Maritime"
+            "Nigeria",
+            "Africa",
+            "Remote",
+            "Partly Remote"
           ],
           "after": [
-            "SaaS",
-            "Travel",
-            "Logistics",
-            "Maritime",
-            "AI"
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
           ]
+        }
+      ]
+    },
+    {
+      "id": 12267,
+      "name": "Mars Auto",
+      "slug": "mars-auto",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/mars-auto",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 22257,
+      "name": "Inspectify",
+      "slug": "inspectify",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/inspectify",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
@@ -49,139 +100,105 @@
       "changes": [
         {
           "field": "stage",
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 27968,
-      "name": "Alaan",
-      "slug": "alaan",
+      "id": 25328,
+      "name": "Momento",
+      "slug": "momento",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/momento",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 28037,
+      "name": "Diffuse Bio",
+      "slug": "diffuse-bio",
       "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/alaan",
+      "url": "https://www.ycombinator.com/companies/diffuse-bio",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 28098,
+      "name": "Resend",
+      "slug": "resend",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/resend",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 30173,
+      "name": "Aviro",
+      "slug": "aviro",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/aviro",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Ai-native finance platform for the Middle East",
-          "after": "AI-native finance platform for the Middle East"
+          "before": "RL Environments for Long Horizon Work",
+          "after": "Environments for Long Horizon Work"
         }
       ]
     },
     {
-      "id": 29709,
-      "name": "Substrate",
-      "slug": "substrate",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/substrate",
+      "id": 30549,
+      "name": "Airweave",
+      "slug": "airweave",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/airweave",
       "changes": [
         {
           "field": "isHiring",
-          "before": false,
-          "after": true
+          "before": true,
+          "after": false
         }
       ]
     },
     {
-      "id": 30923,
-      "name": "Frontier Computing",
-      "slug": "frontier-computing",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/frontier-computing",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 31455,
-      "name": "tday.com",
-      "slug": "tdaycom",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "id": 30849,
+      "name": "MOVEdot",
+      "slug": "movedot",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/movedot",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/6dd519af3316a6a80ce9b640cd93da3066015bbd.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png"
-        }
-      ]
-    },
-    {
-      "id": 32522,
-      "name": "Peer",
-      "slug": "peer",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/peer",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "AI-native freight brokerage",
-          "after": "Your AI-native freight partner"
-        }
-      ]
-    },
-    {
-      "id": 32550,
-      "name": "Audora",
-      "slug": "audora",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/audora",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Audora is Audible 2.0, where stories are immersive & fun to listen to",
-          "after": "Audora makes phenomenal audio(books)"
-        }
-      ]
-    },
-    {
-      "id": 34860,
-      "name": "Reific",
-      "slug": "reific",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/reific",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://www.reific.co/",
-          "after": "https://www.reific.com/"
-        }
-      ]
-    },
-    {
-      "id": 35356,
-      "name": "Raven",
-      "slug": "ravenphone",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/ravenphone",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "BY, Germany",
-          "after": "San Francisco, CA, USA"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/ff366b5cf4ba792d472cf1af716e033566ff24ff.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/8d396d23f7bf26843fe5ff4f2e43cb024dc26852.png"
         },
         {
-          "field": "tags",
-          "before": [
-            "Telecommunications",
-            "AI"
-          ],
-          "after": [
-            "Hardware",
-            "Consumer",
-            "Telecommunications",
-            "AI"
-          ]
+          "field": "one_liner",
+          "before": "AI Agents for Hardware Engineering",
+          "after": "The Operating System for Agentic Engineering"
         },
         {
           "field": "regions",
           "before": [
-            "Germany",
-            "Europe"
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
           ],
           "after": [
             "United States of America",
@@ -191,30 +208,30 @@
       ]
     },
     {
-      "id": 35553,
-      "name": "0.security",
-      "slug": "0security",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/0security",
+      "id": 31535,
+      "name": "Arlo Industries",
+      "slug": "arlo-industries",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/arlo-industries",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "Sovereign AI security agents for enterprise",
-          "after": "Open-source AI security agents for enterprise"
+          "field": "isHiring",
+          "before": true,
+          "after": false
         }
       ]
     },
     {
-      "id": 36972,
-      "name": "Composal",
-      "slug": "composal",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/composal",
+      "id": 40140,
+      "name": "Tesser",
+      "slug": "tesser",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/tesser",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/5e1f6f0a97f11c72c78bdc6875df0e065a154770.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/5ac2d4a8d4cb660315033b9a7fc5173c87146751.png"
+          "field": "team_size",
+          "before": 0,
+          "after": 2
         }
       ]
     }

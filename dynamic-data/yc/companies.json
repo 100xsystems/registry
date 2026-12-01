@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T08:14:39.255Z",
+  "fetchedAt": "2026-12-01T14:33:50.988Z",
   "count": 6408,
   "companies": [
     {
@@ -526,9 +526,9 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/44cedc147f95098824e26f980f27c0f8d621d93b.png",
       "website": "https://tesser.sh/",
       "all_locations": "",
-      "long_description": "Tesser is a cloud development runtime that lets developers run multiple dev environments in parallel without overloading their laptops.\r\n\r\nOur CLI moves workloads like servers, builds, tests, and typechecking to isolated cloud machines while developers continue using their existing editors and coding agents. Tesser handles provisioning, networking, and port forwarding. Teams can access each other's environments through our gateway, share live previews, and run Tesser on our infrastructure or their own cloud (BYOC).\r\n",
+      "long_description": "Tesser builds cloud devboxes to make day-to-day software engineering feel lighter. Coding agents spin up devboxes in seconds for dev servers, tests, CI, browser use and anything else they need to run while coding instead of running everything on their own computers.\r\n\r\nOur CLI makes development compute disposable and mostly invisible so your agent can spin up a computer whenever it needs and tosses it after.\r\n\r\n• Setup: Devboxes can start from snapshots with your code, dependencies, caches and tooling already there. Snapshots are cheap to create, so environments can be saved and reused throughout development.\r\n\r\n• Networking: Tesser handles networking between devboxes and your existing services. Boxes running on Tesser, in AWS, or on your own machines can talk to each other without managing ports or tunnels.\r\n\r\n• CI: GitHub Actions can run on the same Tesser devboxes you use for development, meaning CI runs can reuse snapshots with the checkout, package caches, Docker layers and other state already there.\r\n\r\n• BYOC: Devboxes can run on Tesser’s infrastructure, inside your own AWS account, or on your own Linux machines. ",
       "one_liner": "Disposable cloud VMs for development",
-      "team_size": 0,
+      "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -9735,7 +9735,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/12eef74104b6e57636a6f0d2305e3a2d18d5c2e5.png",
       "website": "https://simantic.com",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Simantic is modernizing the embedded firmware industry with hardware simulation developed for the adoption of AI in hardware engineering. Simantic gives both humans and AI the visibility into hardware previously limited by the physical world.",
+      "long_description": "Simantic builds firmware validation tools for embedded teams and coding agents. Pyrite runs compiled firmware against simulated microcontrollers and peripherals on your workstation or CI runner. Install Pyrite at https://simantic.com/docs and see current plans at https://simantic.com/pricing.",
       "one_liner": "Firmware simulation for AI agents",
       "team_size": 4,
       "highlight_black": false,
@@ -20300,7 +20300,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Spring 2026",
       "status": "Active",
@@ -42430,11 +42430,11 @@
       "name": "MOVEdot",
       "slug": "movedot",
       "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ff366b5cf4ba792d472cf1af716e033566ff24ff.png",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/8d396d23f7bf26843fe5ff4f2e43cb024dc26852.png",
       "website": "https://www.movedot.ai/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Our agents run hardware engineering tasks that normally take hours or days in just a few minutes, allowing engineers to process 100x more data and information. Our platform allows hardware engineers to orchestrate agents for tasks such as analyzing failures across entire test campaigns, pulling the right data and KPIs from their databases, checking how conditions (like temperature or load) affect performance and reliability, and then document findings in reports and dashboards.",
-      "one_liner": "AI Agents for Hardware Engineering",
+      "long_description": "AI agents that run your simulation software, analyze your test data and build engineering apps for your team. One platform, deployed in your own cloud.",
+      "one_liner": "The Operating System for Agentic Engineering",
       "team_size": 10,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -42461,9 +42461,7 @@
       ],
       "regions": [
         "United States of America",
-        "America / Canada",
-        "Remote",
-        "Partly Remote"
+        "America / Canada"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -51364,7 +51362,7 @@
       "tags": [],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Spring 2025",
       "status": "Active",
@@ -64167,7 +64165,7 @@
       "website": "https://www.aviro.ai/",
       "all_locations": "San Francisco, CA, USA",
       "long_description": "We design challenging worlds where AI models learn to explore and solve problems. We turn these worlds into post-training datasets and reinforcement learning environments to train the next frontier of AI. We're research partners with four top frontier AI labs, several Fortune 100 companies, and leading RL data vendors.",
-      "one_liner": "RL Environments for Long Horizon Work",
+      "one_liner": "Environments for Long Horizon Work",
       "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -104220,7 +104218,7 @@
         "Remote",
         "Fully Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -105419,7 +105417,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -141160,7 +141158,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -142726,7 +142724,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -170135,7 +170133,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c83d7cd944c66a4565ddeaebe43111f7196d0a98.png",
       "website": "https://www.grey-wing.com",
       "all_locations": "Singapore, Singapore; Remote",
-      "long_description": "Greywing builds operational software and AI agents for maritime crew change orchestration, serving ship managers and fleet operators globally from Singapore. Rather than requiring an ERP migration or replacing a company's existing marine travel management company (TMC) or port agents, Greywing sits on top of existing crewing workflows (Compas, Adonis, eCrew, ShipSure, Excel, and email).\r\n\r\nLive products include the Crew Change Pricing Agent (port-by-port cost estimation from an Excel crew list and PDF voyage plan), QuickFly and Flight Price Tracker (multi-TMC marine airfare comparison across agencies plus price-alerts), and Flotilla (AIS fleet map and crew readiness). \r\n\r\nUpcoming modules include Crew Change Agent and Crew Document Chaser. \r\n\r\nActive customers include BW LNG and Hafnia.",
+      "long_description": "Greywing builds operational software and AI agents for maritime crew change orchestration, serving ship managers and fleet operators globally from Singapore. Rather than requiring an ERP migration or replacing a company's existing marine travel management company (TMC) or port agents, Greywing sits on top of existing crewing workflows (Compas, Adonis, eCrew, ShipSure, Excel, and email).\r\n\r\nLive products include the Crew Change Pricing Agent (port-by-port cost estimation from an Excel crew list and PDF voyage plan), QuickFly (multi-TMC marine airfare comparison across agencies such as ATPI and Travelcue), and Flotilla (AIS fleet map and crew readiness). Upcoming modules include Crew Change Agent (early access) and Crew Document Chaser (waitlist, in development). Active customers include BW LNG and Hafnia.",
       "one_liner": "AI for maritime crew change, airfare tracking, and port intelligence",
       "team_size": 2,
       "highlight_black": false,
@@ -178110,7 +178108,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -206337,7 +206335,7 @@
         "South Korea",
         "East Asia"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -237250,7 +237248,7 @@
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/60b8c9049781514a899127e43df42c016ba7e206.png",
       "website": "http://www.tizeti.com",
-      "all_locations": "Lagos, LA, Nigeria",
+      "all_locations": "Crofton, MD, USA",
       "long_description": "Tizeti provides broadband internet services to densely populated urban centers in Africa. Tizeti is leveraging the large wireless capacity available with Wi-Fi and plummeting cost of solar panels to create a low CAPEX/OPEX network of owned and operated towers to offer disruptive, customer-friendly pricing for unlimited internet service right across Africa.",
       "one_liner": "ISP for Africa",
       "team_size": 0,
@@ -237274,8 +237272,8 @@
         "Home and Personal"
       ],
       "regions": [
-        "Nigeria",
-        "Africa",
+        "United States of America",
+        "America / Canada",
         "Remote",
         "Partly Remote"
       ],
@@ -249211,7 +249209,7 @@
         "Remote",
         "Fully Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -252926,7 +252924,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,

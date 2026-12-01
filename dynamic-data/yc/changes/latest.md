@@ -4,59 +4,66 @@
 - Current total: 6408
 - Added: 0
 - Removed: 0
-- Updated: 12
+- Updated: 14
 
 
 ## Updated Companies
 
-### [Greywing](https://www.ycombinator.com/companies/greywing)
+### [Zenflow](https://www.ycombinator.com/companies/zenflow)
 
-- `website`: https://grey-wing.com/ → https://www.grey-wing.com
-- `one_liner`: The Operating System for Maritime → AI for maritime crew change, airfare tracking, and port intelligence
-- `tags`: Hard Tech,SaaS,Maritime → SaaS,Travel,Logistics,Maritime,AI
+- `stage`: Early → Growth
+
+### [PickTrace](https://www.ycombinator.com/companies/picktrace)
+
+- `stage`: Early → Growth
+
+### [Tizeti](https://www.ycombinator.com/companies/tizeti)
+
+- `all_locations`: Lagos, LA, Nigeria → Crofton, MD, USA
+- `regions`: Nigeria,Africa,Remote,Partly Remote → United States of America,America / Canada,Remote,Partly Remote
+
+### [Mars Auto](https://www.ycombinator.com/companies/mars-auto)
+
+- `stage`: Early → Growth
+
+### [Inspectify](https://www.ycombinator.com/companies/inspectify)
+
+- `stage`: Early → Growth
 
 ### [AstroForge](https://www.ycombinator.com/companies/astroforge)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [Alaan](https://www.ycombinator.com/companies/alaan)
+### [Momento](https://www.ycombinator.com/companies/momento)
 
-- `one_liner`: Ai-native finance platform for the Middle East → AI-native finance platform for the Middle East
+- `stage`: Early → Growth
 
-### [Substrate](https://www.ycombinator.com/companies/substrate)
+### [Diffuse Bio](https://www.ycombinator.com/companies/diffuse-bio)
 
-- `isHiring`: false → true
+- `stage`: Early → Growth
 
-### [Frontier Computing](https://www.ycombinator.com/companies/frontier-computing)
+### [Resend](https://www.ycombinator.com/companies/resend)
 
-- `isHiring`: false → true
+- `stage`: Early → Growth
 
-### [tday.com](https://www.ycombinator.com/companies/tdaycom)
+### [Aviro](https://www.ycombinator.com/companies/aviro)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/6dd519af3316a6a80ce9b640cd93da3066015bbd.png → https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png
+- `one_liner`: RL Environments for Long Horizon Work → Environments for Long Horizon Work
 
-### [Peer](https://www.ycombinator.com/companies/peer)
+### [Airweave](https://www.ycombinator.com/companies/airweave)
 
-- `one_liner`: AI-native freight brokerage → Your AI-native freight partner
+- `isHiring`: true → false
 
-### [Audora](https://www.ycombinator.com/companies/audora)
+### [MOVEdot](https://www.ycombinator.com/companies/movedot)
 
-- `one_liner`: Audora is Audible 2.0, where stories are immersive & fun to listen to → Audora makes phenomenal audio(books)
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/ff366b5cf4ba792d472cf1af716e033566ff24ff.png → https://bookface-images.s3.amazonaws.com/small_logos/8d396d23f7bf26843fe5ff4f2e43cb024dc26852.png
+- `one_liner`: AI Agents for Hardware Engineering → The Operating System for Agentic Engineering
+- `regions`: United States of America,America / Canada,Remote,Partly Remote → United States of America,America / Canada
 
-### [Reific](https://www.ycombinator.com/companies/reific)
+### [Arlo Industries](https://www.ycombinator.com/companies/arlo-industries)
 
-- `website`: https://www.reific.co/ → https://www.reific.com/
+- `isHiring`: true → false
 
-### [Raven](https://www.ycombinator.com/companies/ravenphone)
+### [Tesser](https://www.ycombinator.com/companies/tesser)
 
-- `all_locations`: BY, Germany → San Francisco, CA, USA
-- `tags`: Telecommunications,AI → Hardware,Consumer,Telecommunications,AI
-- `regions`: Germany,Europe → United States of America,America / Canada
-
-### [0.security](https://www.ycombinator.com/companies/0security)
-
-- `one_liner`: Sovereign AI security agents for enterprise → Open-source AI security agents for enterprise
-
-### [Composal](https://www.ycombinator.com/companies/composal)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/5e1f6f0a97f11c72c78bdc6875df0e065a154770.png → https://bookface-images.s3.amazonaws.com/small_logos/5ac2d4a8d4cb660315033b9a7fc5173c87146751.png
+- `team_size`: 0 → 2
