@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-30T18:50:09.693Z",
+  "updatedAt": "2026-12-02T01:49:29.823Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -703,7 +703,15 @@
       "summary": "Jon has a team mate that has a coding quirk. They tend to write this pattern a lot.\nswitch (someEnum)\n{\n    case EnumType::TargetValue: doStuff(); break;\n    default: doOtherStuff();\n}\n\nSpecifically, they have these single branch switches. Usually when using enums, but they've even done it for…",
       "author": "Remy Porter",
       "publishedAt": "2026-11-30T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/what-the-font",
+      "title": "What the Font?",
+      "link": "https://thedailywtf.com/articles/what-the-font",
+      "summary": "In the corporate world, where there's smoke, there's a huge raging dumpster fire. From our submitter George:\nNot all that long ago I was hired by a company that made and sold PostScript fonts. Their fonts had, for years, been crashing computers randomly. I knew a bit about PostScript, so a marriage…",
+      "author": "Ellis Morning",
+      "publishedAt": "2026-12-01T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 87
+  "totalIndexed": 88
 }

@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-11-25T16:59:12.888Z",
+  "updatedAt": "2026-12-02T01:49:30.545Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5578,7 +5578,31 @@
       "summary": "Employees outside engineering, including warehouse, finance, and support staff, are now building applications and deploying them to Vercel\n\nFinance uses an app it built to review profit and loss weekly instead of monthly\n\nAdopting  allowed Cozey to retire a separate tool that cost approximately…",
       "author": "Susan Aziz",
       "publishedAt": "2026-11-25T05:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "title": "Vercel CI now supports public GitHub repositories",
+      "link": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories",
+      "summary": "Vercel CI now supports public GitHub repositories. Setup and task configuration work the same way as for private repositories.\nFrom a local clone of your repository, run:\nIn , tag the tasks you want to run in Vercel CI:turbo.json\nOn each push, Vercel CI runs affected, uncached tasks tagged  and any…",
+      "author": "Anthony Shew",
+      "publishedAt": "2026-12-01T20:13:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "title": "Streamlined domain setup and overview page",
+      "link": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns",
+      "summary": "When you add a domain in the Vercel dashboard, it now opens on an Overview page that guides you through setup. Connect the domain to a project or set up Vercel DNS, and the page shows the DNS records or nameservers to set at your provider.\nOnce a domain is configured, its Overview page charts…",
+      "author": "Can Temizyurek",
+      "publishedAt": "2026-12-01T19:24:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "title": "BYOK teams on AI Gateway can now use their own keys for fallback",
+      "link": "https://vercel.com/changelog/byok-teams-on-ai-gateway-can-now-use-their-own-keys-for-fallback",
+      "summary": "Teams that bring their own provider keys (BYOK) on  can now fall back to their own keys instead of Vercel keys.AI Gateway\nBy default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on…",
+      "author": "Jerilyn Zheng",
+      "publishedAt": "2026-12-01T08:00:00.000Z"
     }
   ],
-  "totalIndexed": 696
+  "totalIndexed": 699
 }
