@@ -1,174 +1,142 @@
 # YC Company Changes for 2026-12-02
 
-- Previous total: 6408
+- Previous total: 6410
 - Current total: 6410
-- Added: 2
+- Added: 0
 - Removed: 0
-- Updated: 33
+- Updated: 31
 
-
-## Added Companies
-
-- [Melso](https://www.ycombinator.com/companies/melso) (Winter 2027) — Self-driving accounting, tax and payroll
-- [Infinilearn](https://www.ycombinator.com/companies/infinilearn) (Winter 2027) — Infinilearn is a math RPG for 3rd–9th graders.
 
 ## Updated Companies
 
-### [PickTrace](https://www.ycombinator.com/companies/picktrace)
+### [Microhealth](https://www.ycombinator.com/companies/microhealth)
 
+- `all_locations`: Claymont, DE, USA; Remote → CT, Spain; Remote
+- `regions`: United States of America,America / Canada,Remote,Fully Remote → Spain,Europe,Remote,Fully Remote
+
+### [Axross Pte Ltd](https://www.ycombinator.com/companies/axross-pte-ltd)
+
+- `all_locations`: Singapore, Singapore; Jakarta, Jakarta, Indonesia → Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Jakarta, Jakarta, Indonesia
+- `regions`: Singapore,Indonesia,Southeast Asia,Remote,Partly Remote → Malaysia,Indonesia,Southeast Asia,Remote,Partly Remote
+
+### [Juicebox](https://www.ycombinator.com/companies/juicebox)
+
+- `team_size`: 100 → 130
 - `stage`: Growth → Early
 
-### [Deepgram](https://www.ycombinator.com/companies/deepgram)
+### [Pulse](https://www.ycombinator.com/companies/pulse-3)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/e8d9b89a7e8039b79a0d0a37b71313e724036e55.png → https://bookface-images.s3.amazonaws.com/small_logos/7c68f6917cbc3c5239b996035da3e7c3c477ff43.png
-- `all_locations`: San Francisco, CA, USA; Remote → San Francisco, CA, USA
-- `one_liner`: Building foundational AI for speech transcription and understanding. → Making voice AI conversations actually conversational 
-- `team_size`: 115 → 280
-- `regions`: United States of America,America / Canada,Remote,Fully Remote → United States of America,America / Canada,Remote,Partly Remote
-- `stage`: Growth → Early
+- `one_liner`: Production-grade unstructured document extraction → AI infrastructure for enterprise documents
+- `team_size`: 22 → 25
 
-### [Mednet](https://www.ycombinator.com/companies/mednet)
+### [Thunder Compute](https://www.ycombinator.com/companies/thunder-compute)
+
+- `one_liner`: The GPU sandbox company → The GPU cloud for agents
+
+### [Pharos](https://www.ycombinator.com/companies/pharos)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b6bc69e6d80f63ab6e42521e8b3794045119a54b.png → https://bookface-images.s3.amazonaws.com/small_logos/f779874dead7b640d2e7996f1bcb32485bf1e86c.png
+
+### [RiskCube](https://www.ycombinator.com/companies/riskcube)
+
+- `one_liner`: AI commercial insurance brokerage for startups.  → AI insurance broker for startups: D&O, cyber, tech E&O & A-rated COIs
+
+### [Infinite](https://www.ycombinator.com/companies/infinite)
+
+- `one_liner`: Global B2B Stablecoin Processor → AI-native payments & compliance for global business
+- `team_size`: 4 → 8
+- `regions`: United States of America,America / Canada → United States of America,America / Canada,Remote,Partly Remote
+
+### [Capacitive](https://www.ycombinator.com/companies/capacitive)
+
+- `all_locations`: San Francisco, CA, USA → New Haven, CT, USA
+
+### [Vesence](https://www.ycombinator.com/companies/vesence)
+
+- `isHiring`: true → false
+
+### [Char](https://www.ycombinator.com/companies/char)
+
+- `one_liner`: The AI notepad that knows and works for you → The AI notepad & personal command center for Mac
+- `tags`: SaaS,Productivity,Open Source,AI,AI Assistant → SaaS,Productivity,AI,AI Assistant
+
+### [Waddle Labs](https://www.ycombinator.com/companies/waddle-labs)
+
+- `all_locations`: San Francisco, CA, USA → Boston, MA, USA
+
+### [RamAIn](https://www.ycombinator.com/companies/ramain)
+
+- `all_locations`: San Francisco, CA, USA → Bengaluru, KA, India
+- `regions`: United States of America,America / Canada,Remote,Partly Remote → India,South Asia,Remote,Partly Remote
+
+### [Rainbrand](https://www.ycombinator.com/companies/rainbrand)
+
+- `one_liner`: The brand layer for agents. → Brand infrastructure for teams and their agents.
+
+### [Harbor](https://www.ycombinator.com/companies/runharbor)
 
 - `isHiring`: false → true
 
-### [Groww](https://www.ycombinator.com/companies/groww)
+### [Risklytics](https://www.ycombinator.com/companies/risklytics)
 
-- `stage`: Growth → Early
+- `batch`: Fall 2026 → Winter 2027
 
-### [Bento](https://www.ycombinator.com/companies/onbento)
+### [RonanRx Inc.](https://www.ycombinator.com/companies/ronanrx-inc)
 
-- `name`: Hatchways → Bento
-- `slug`: hatchways → onbento
-- `former_names`:  → Hatchways
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/55a1d205a4314f3f88f9fbc01e898edd5701e951.png → https://bookface-images.s3.amazonaws.com/small_logos/2d34abb238cfe6ec46a11f0616cf4d15b2cc59b2.png
-- `website`: http://www.hatchways.io → https://www.onbento.com/
-- `one_liner`: We make engineering interviewing look more like real work. → Where creators go to land brand deals. 
-- `team_size`: 8 → 6
-- `industry`: B2B → Consumer
-- `subindustry`: B2B -> Recruiting and Talent → Consumer -> Job and Career Services
-- `industries`: B2B,Recruiting and Talent → Consumer,Job and Career Services
+- `all_locations`: San Francisco, CA, USA → Austin, TX, USA
 
-### [Evoly](https://www.ycombinator.com/companies/evoly)
+### [isoquant](https://www.ycombinator.com/companies/isoquant)
 
-- `all_locations`: Remote, OR, USA; San Francisco, CA, USA; Lausanne, VD, Switzerland; Remote → Austin, TX, USA; San Francisco, CA, USA; Lausanne, VD, Switzerland; Remote
+- `one_liner`: Neolab building self-improving infra for faster and data-efficient AI → Neolab serving the fastest inference for consumer AI
 
-### [Sculpt](https://www.ycombinator.com/companies/sculpt)
+### [ernd](https://www.ycombinator.com/companies/ernd)
 
-- `one_liner`: World Models for Precision Manufacturing → Process Optimization AI for Precision Manufacturing
+- `one_liner`: The Credit Card for the AI stack  → The Credit Card for AI Companies
 
-### [Constant](https://www.ycombinator.com/companies/constant)
+### [Runtime](https://www.ycombinator.com/companies/runtime-si)
 
-- `isHiring`: false → true
+- `one_liner`: Fast, Reliable Agentic Robotics → Agentic Robotics
 
-### [Upstream](https://www.ycombinator.com/companies/upstream)
+### [Petrichor](https://www.ycombinator.com/companies/petrichor)
 
-- `isHiring`: false → true
+- `one_liner`: Wet lab infrastructure that turns AI experiments into training data. → Data to make models better scientists.
 
-### [Guac](https://www.ycombinator.com/companies/guac)
+### [OpenScaffold](https://www.ycombinator.com/companies/openscaffold)
 
-- `isHiring`: true → false
+- `one_liner`: AI Forward-Deployed Engineer → AI Engineer for Enterprises
 
-### [PromptArmor](https://www.ycombinator.com/companies/promptarmor)
+### [Boat](https://www.ycombinator.com/companies/boat)
 
-- `isHiring`: true → false
+- `one_liner`: Clusters of high-performance cloud computers for agents → high-performance clusters of cloud computers for agents
 
-### [Firebender](https://www.ycombinator.com/companies/firebender)
+### [Applied Kinetics](https://www.ycombinator.com/companies/applied-kinetics)
 
-- `isHiring`: true → false
-- `status`: Active → Inactive
+- `one_liner`: AI-native manufacturing for data center and energy projects → AI-native manufacturing for data centers
 
-### [EdgeTrace](https://www.ycombinator.com/companies/edgetrace)
+### [Ample Computer](https://www.ycombinator.com/companies/ample-computer)
 
-- `status`: Active → Inactive
+- `one_liner`: The one-shot cloud built for agents to deploy complex web apps → The one-stop cloud built for agents to deploy ambitious web apps
 
-### [Yondu](https://www.ycombinator.com/companies/yondu)
+### [TrueMile](https://www.ycombinator.com/companies/truemile)
 
-- `one_liner`: Robots to Automate Fulfillment → General Purpose Robotics for Logistics Automation
-- `team_size`: 7 → 10
+- `one_liner`: AI-native trucking company → AI agents for small trucking companies and independent truckers.
 
-### [Forge](https://www.ycombinator.com/companies/forge)
+### [Dualizer](https://www.ycombinator.com/companies/dualizer)
 
-- `team_size`: 7 → 10
+- `one_liner`: Agentic physics simulation that debottleneck manufacturing → Agentic physics simulation that debottlenecks manufacturing
 
-### [Spherecast](https://www.ycombinator.com/companies/spherecast)
+### [Volaren](https://www.ycombinator.com/companies/volaren)
 
-- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
+- `one_liner`: Your personal AI portfolio manager → Personal agent for retail investors
 
-### [The Synthesis Company](https://www.ycombinator.com/companies/the-synthesis-company)
+### [Elithia](https://www.ycombinator.com/companies/elithia)
 
-- `all_locations`: San Francisco, CA, USA → Edmonton, AB, Canada
-- `regions`: United States of America,America / Canada,Remote,Partly Remote → Canada,America / Canada,Remote,Partly Remote
+- `one_liner`: AI-native agency for the best expert witness reports → AI-native expert witness reports
 
-### [Westgate](https://www.ycombinator.com/companies/westgate)
+### [Mnemonic Labs](https://www.ycombinator.com/companies/mnemonic-labs)
 
-- `team_size`: 6 → 12
-- `stage`: Growth → Early
+- `one_liner`: Anthropic x Medallion Fund → Neolab building an AI-Native Jane Street
 
-### [Vespper](https://www.ycombinator.com/companies/vespper)
-
-- `all_locations`: San Francisco, CA, USA; Remote → Tel Aviv-Yafo, Tel Aviv District, Israel; Remote
-- `regions`: United States of America,America / Canada,Remote,Fully Remote → Israel,Middle East and North Africa,Remote,Fully Remote
-
-### [Kilvin](https://www.ycombinator.com/companies/kilvin)
-
-- `isHiring`: true → false
-
-### [Artifact](https://www.ycombinator.com/companies/artifact-2)
-
-- `one_liner`: A Collaborative, AI-native IDE for Hardware Engineers → Electrical System and Wire Harness Design Software
-
-### [Kairos](https://www.ycombinator.com/companies/kairos)
-
-- `all_locations`: San Francisco, CA, USA → Clarksville, MD, USA
-
-### [Brickanta](https://www.ycombinator.com/companies/brickanta)
-
-- `team_size`: 25 → 20
-
-### [Imperfect](https://www.ycombinator.com/companies/imperfect)
-
-- `one_liner`: Adaptive training coach for runners, cyclists, and triathletes  → Training coach for runners, cyclists, and triathletes with real lives
-- `team_size`: 5 → 6
-- `tags`: Digital Health,Health & Wellness,AI,AI Assistant → Sports Tech,Consumer,Fitness,Digital Health,AI
-
-### [Sponge](https://www.ycombinator.com/companies/sponge)
-
-- `team_size`: 3 → 2
-
-### [Fort](https://www.ycombinator.com/companies/fort)
+### [Mantle Machines](https://www.ycombinator.com/companies/mantle-machines)
 
 - `isHiring`: false → true
-
-### [Klarify](https://www.ycombinator.com/companies/klarify)
-
-- `isHiring`: true → false
-
-### [Sherpa](https://www.ycombinator.com/companies/sherpa)
-
-- `one_liner`: Make websites improve themselves. → Marketing websites agents can run
-
-### [Folsom AI](https://www.ycombinator.com/companies/folsom-ai)
-
-- `name`: Reason Machines → Folsom AI
-- `slug`: reason-machines → folsom-ai
-- `former_names`: EasyClaw,Ara → EasyClaw,Ara,Reason Machines
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/ac8d1fbd9622030ddfab1cc9a6fac1907350004f.png → https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png
-- `website`: https://reasonmachines.com → https://folsom.ai
-- `one_liner`: Reason is world's most effective agent on cost per task → Folsom is world's most effective agent on cost per task
-
-### [Thomas](https://www.ycombinator.com/companies/thomas)
-
-- `all_locations`: Medellín, Antioquia, Colombia → San Francisco, CA, USA; Remote
-- `regions`: Colombia,Latin America → United States of America,America / Canada,Remote,Fully Remote
-
-### [Alkera AI](https://www.ycombinator.com/companies/alkera-ai)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/eecc1a49c35b3a26973c35ce53d1c3f862a058cb.png → https://bookface-images.s3.amazonaws.com/small_logos/47d99a7eaf882a3aa0e5f1af637e8516a862e100.png
-
-### [Saccade](https://www.ycombinator.com/companies/saccade)
-
-- `one_liner`: World's Earliest Test for Alzheimer's Biomarkers → Building the Earliest Test for Alzheimer's Biomarkers
-
-### [Maritime](https://www.ycombinator.com/companies/maritime)
-
-- `one_liner`: The managed cloud for AI agents. → The managed cloud for AI agents

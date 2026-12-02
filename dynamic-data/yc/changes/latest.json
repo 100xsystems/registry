@@ -1,104 +1,83 @@
 {
   "date": "2026-12-02",
-  "fetchedAt": "2026-12-02T01:49:34.875Z",
-  "previousCount": 6408,
+  "fetchedAt": "2026-12-02T10:12:45.323Z",
+  "previousCount": 6410,
   "currentCount": 6410,
-  "added": [
-    {
-      "id": 44298,
-      "name": "Melso",
-      "slug": "melso",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ee971eac37a744152701b4b98a5626a12b21f6ce.png",
-      "website": "https://melso.ai",
-      "all_locations": "Barcelona, CT, Spain",
-      "long_description": "Melso is the accounting and tax firm that drives itself. We keep a company's books, run its payroll and file its taxes. AI agents do the bookkeeping and our own engines do the math.\r\n\r\nTwo ways to use it. Hire it from Claude: add Melso and say \"invoice Acme for 4,000\" or \"what do I owe this quarter?\". Or build on it: one API puts accounting, tax and payroll inside your ERP, your vertical SaaS or your own agent, under your brand.\r\n\r\nMany AI accounting firms run agents on top of QuickBooks or NetSuite. We wrote what sits underneath: the ledger, the tax engine and the payroll engine, wired straight into the tax agency. Agents operate them, so no model does arithmetic on a tax return.\r\n\r\nSoon every AI agent that touches a company's money will need a ledger, a tax engine and a payroll engine to call. Ours are live.",
-      "one_liner": "Self-driving accounting, tax and payroll",
-      "team_size": 4,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "B2B",
-      "subindustry": "B2B -> Finance and Accounting",
-      "launched_at": 1796152694,
-      "tags": [
-        "Fintech",
-        "SaaS",
-        "AI"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Winter 2027",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Finance and Accounting"
-      ],
-      "regions": [
-        "Spain",
-        "Europe",
-        "Remote",
-        "Partly Remote"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/melso"
-    },
-    {
-      "id": 45321,
-      "name": "Infinilearn",
-      "slug": "infinilearn",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/4f9331150b8206555535a1875c17997c7aa263e0.png",
-      "website": "http://infinilearn.com",
-      "all_locations": "",
-      "long_description": "Infinilearn is a retro-style math RPG for grades 3-9. Explore a story-driven world, battle monsters using math, and progress through an epic adventure.\r\n\r\nHow it works:\r\n- Create your custom character\r\n- Explore the world and follow the story\r\n- Battle creatures by solving math problems\r\n- Level up, earn gold, and unlock new zones",
-      "one_liner": "Infinilearn is a math RPG for 3rd–9th graders.",
-      "team_size": 0,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Education",
-      "subindustry": "Education",
-      "launched_at": 1796154473,
-      "tags": [
-        "Education",
-        "Gaming"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Winter 2027",
-      "status": "Active",
-      "industries": [
-        "Education"
-      ],
-      "regions": [
-        "Unspecified"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/infinilearn"
-    }
-  ],
+  "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 928,
-      "name": "PickTrace",
-      "slug": "picktrace",
+      "id": 923,
+      "name": "Microhealth",
+      "slug": "microhealth",
       "batch": "Summer 2015",
-      "url": "https://www.ycombinator.com/companies/picktrace",
+      "url": "https://www.ycombinator.com/companies/microhealth",
       "changes": [
+        {
+          "field": "all_locations",
+          "before": "Claymont, DE, USA; Remote",
+          "after": "CT, Spain; Remote"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Spain",
+            "Europe",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25351,
+      "name": "Axross Pte Ltd",
+      "slug": "axross-pte-ltd",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/axross-pte-ltd",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Singapore, Singapore; Jakarta, Jakarta, Indonesia",
+          "after": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Jakarta, Jakarta, Indonesia"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Singapore",
+            "Indonesia",
+            "Southeast Asia",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "Malaysia",
+            "Indonesia",
+            "Southeast Asia",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26800,
+      "name": "Juicebox",
+      "slug": "juicebox",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/juicebox",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 100,
+          "after": 130
+        },
         {
           "field": "stage",
           "before": "Growth",
@@ -107,501 +86,219 @@
       ]
     },
     {
-      "id": 977,
-      "name": "Deepgram",
-      "slug": "deepgram",
-      "batch": "Winter 2016",
-      "url": "https://www.ycombinator.com/companies/deepgram",
+      "id": 29699,
+      "name": "Pulse",
+      "slug": "pulse-3",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/pulse-3",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Production-grade unstructured document extraction",
+          "after": "AI infrastructure for enterprise documents"
+        },
+        {
+          "field": "team_size",
+          "before": 22,
+          "after": 25
+        }
+      ]
+    },
+    {
+      "id": 29767,
+      "name": "Thunder Compute",
+      "slug": "thunder-compute",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/thunder-compute",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The GPU sandbox company",
+          "after": "The GPU cloud for agents"
+        }
+      ]
+    },
+    {
+      "id": 29857,
+      "name": "Pharos",
+      "slug": "pharos",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/pharos",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/e8d9b89a7e8039b79a0d0a37b71313e724036e55.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/7c68f6917cbc3c5239b996035da3e7c3c477ff43.png"
-        },
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA; Remote",
-          "after": "San Francisco, CA, USA"
-        },
-        {
-          "field": "one_liner",
-          "before": "Building foundational AI for speech transcription and understanding.",
-          "after": "Making voice AI conversations actually conversational "
-        },
-        {
-          "field": "team_size",
-          "before": 115,
-          "after": 280
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b6bc69e6d80f63ab6e42521e8b3794045119a54b.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/f779874dead7b640d2e7996f1bcb32485bf1e86c.png"
         }
       ]
     },
     {
-      "id": 1496,
-      "name": "Mednet",
-      "slug": "mednet",
-      "batch": "Winter 2017",
-      "url": "https://www.ycombinator.com/companies/mednet",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 1839,
-      "name": "Groww",
-      "slug": "groww",
-      "batch": "Winter 2018",
-      "url": "https://www.ycombinator.com/companies/groww",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 12659,
-      "name": "Bento",
-      "slug": "onbento",
-      "batch": "Summer 2019",
-      "url": "https://www.ycombinator.com/companies/onbento",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Hatchways",
-          "after": "Bento"
-        },
-        {
-          "field": "slug",
-          "before": "hatchways",
-          "after": "onbento"
-        },
-        {
-          "field": "former_names",
-          "before": [],
-          "after": [
-            "Hatchways"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/55a1d205a4314f3f88f9fbc01e898edd5701e951.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/2d34abb238cfe6ec46a11f0616cf4d15b2cc59b2.png"
-        },
-        {
-          "field": "website",
-          "before": "http://www.hatchways.io",
-          "after": "https://www.onbento.com/"
-        },
-        {
-          "field": "one_liner",
-          "before": "We make engineering interviewing look more like real work.",
-          "after": "Where creators go to land brand deals. "
-        },
-        {
-          "field": "team_size",
-          "before": 8,
-          "after": 6
-        },
-        {
-          "field": "industry",
-          "before": "B2B",
-          "after": "Consumer"
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B -> Recruiting and Talent",
-          "after": "Consumer -> Job and Career Services"
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B",
-            "Recruiting and Talent"
-          ],
-          "after": [
-            "Consumer",
-            "Job and Career Services"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 26801,
-      "name": "Evoly",
-      "slug": "evoly",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/evoly",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Remote, OR, USA; San Francisco, CA, USA; Lausanne, VD, Switzerland; Remote",
-          "after": "Austin, TX, USA; San Francisco, CA, USA; Lausanne, VD, Switzerland; Remote"
-        }
-      ]
-    },
-    {
-      "id": 27190,
-      "name": "Sculpt",
-      "slug": "sculpt",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/sculpt",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "World Models for Precision Manufacturing",
-          "after": "Process Optimization AI for Precision Manufacturing"
-        }
-      ]
-    },
-    {
-      "id": 28094,
-      "name": "Constant",
-      "slug": "constant",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/constant",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 28926,
-      "name": "Upstream",
-      "slug": "upstream",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/upstream",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 28940,
-      "name": "Guac",
-      "slug": "guac",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/guac",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 29324,
-      "name": "PromptArmor",
-      "slug": "promptarmor",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/promptarmor",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 29352,
-      "name": "Firebender",
-      "slug": "firebender",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/firebender",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        },
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 29396,
-      "name": "EdgeTrace",
-      "slug": "edgetrace",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/edgetrace",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 29402,
-      "name": "Yondu",
-      "slug": "yondu",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/yondu",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Robots to Automate Fulfillment",
-          "after": "General Purpose Robotics for Logistics Automation"
-        },
-        {
-          "field": "team_size",
-          "before": 7,
-          "after": 10
-        }
-      ]
-    },
-    {
-      "id": 29499,
-      "name": "Forge",
-      "slug": "forge",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/forge",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 7,
-          "after": 10
-        }
-      ]
-    },
-    {
-      "id": 29570,
-      "name": "Spherecast",
-      "slug": "spherecast",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/spherecast",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "New York City, NY, USA"
-        }
-      ]
-    },
-    {
-      "id": 29708,
-      "name": "The Synthesis Company",
-      "slug": "the-synthesis-company",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/the-synthesis-company",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "Edmonton, AB, Canada"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "Canada",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 29773,
-      "name": "Westgate",
-      "slug": "westgate",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/westgate",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 6,
-          "after": 12
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 30043,
-      "name": "Vespper",
-      "slug": "vespper",
+      "id": 30055,
+      "name": "RiskCube",
+      "slug": "riskcube",
       "batch": "Fall 2024",
-      "url": "https://www.ycombinator.com/companies/vespper",
+      "url": "https://www.ycombinator.com/companies/riskcube",
       "changes": [
         {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA; Remote",
-          "after": "Tel Aviv-Yafo, Tel Aviv District, Israel; Remote"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "Israel",
-            "Middle East and North Africa",
-            "Remote",
-            "Fully Remote"
-          ]
+          "field": "one_liner",
+          "before": "AI commercial insurance brokerage for startups. ",
+          "after": "AI insurance broker for startups: D&O, cyber, tech E&O & A-rated COIs"
         }
       ]
     },
     {
-      "id": 30101,
-      "name": "Kilvin",
-      "slug": "kilvin",
-      "batch": "Fall 2024",
-      "url": "https://www.ycombinator.com/companies/kilvin",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 30354,
-      "name": "Artifact",
-      "slug": "artifact-2",
+      "id": 30295,
+      "name": "Infinite",
+      "slug": "infinite",
       "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/artifact-2",
+      "url": "https://www.ycombinator.com/companies/infinite",
       "changes": [
         {
           "field": "one_liner",
-          "before": "A Collaborative, AI-native IDE for Hardware Engineers",
-          "after": "Electrical System and Wire Harness Design Software"
+          "before": "Global B2B Stablecoin Processor",
+          "after": "AI-native payments & compliance for global business"
+        },
+        {
+          "field": "team_size",
+          "before": 4,
+          "after": 8
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
         }
       ]
     },
     {
-      "id": 30521,
-      "name": "Kairos",
-      "slug": "kairos",
+      "id": 30428,
+      "name": "Capacitive",
+      "slug": "capacitive",
       "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/kairos",
+      "url": "https://www.ycombinator.com/companies/capacitive",
       "changes": [
         {
           "field": "all_locations",
           "before": "San Francisco, CA, USA",
-          "after": "Clarksville, MD, USA"
+          "after": "New Haven, CT, USA"
         }
       ]
     },
     {
-      "id": 30835,
-      "name": "Brickanta",
-      "slug": "brickanta",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/brickanta",
+      "id": 30503,
+      "name": "Vesence",
+      "slug": "vesence",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/vesence",
       "changes": [
         {
-          "field": "team_size",
-          "before": 25,
-          "after": 20
+          "field": "isHiring",
+          "before": true,
+          "after": false
         }
       ]
     },
     {
-      "id": 31076,
-      "name": "Imperfect",
-      "slug": "imperfect",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/imperfect",
+      "id": 30711,
+      "name": "Char",
+      "slug": "char",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/char",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Adaptive training coach for runners, cyclists, and triathletes ",
-          "after": "Training coach for runners, cyclists, and triathletes with real lives"
-        },
-        {
-          "field": "team_size",
-          "before": 5,
-          "after": 6
+          "before": "The AI notepad that knows and works for you",
+          "after": "The AI notepad & personal command center for Mac"
         },
         {
           "field": "tags",
           "before": [
-            "Digital Health",
-            "Health & Wellness",
+            "SaaS",
+            "Productivity",
+            "Open Source",
             "AI",
             "AI Assistant"
           ],
           "after": [
-            "Sports Tech",
-            "Consumer",
-            "Fitness",
-            "Digital Health",
-            "AI"
+            "SaaS",
+            "Productivity",
+            "AI",
+            "AI Assistant"
           ]
         }
       ]
     },
     {
-      "id": 31159,
-      "name": "Sponge",
-      "slug": "sponge",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/sponge",
+      "id": 31047,
+      "name": "Waddle Labs",
+      "slug": "waddle-labs",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/waddle-labs",
       "changes": [
         {
-          "field": "team_size",
-          "before": 3,
-          "after": 2
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Boston, MA, USA"
         }
       ]
     },
     {
-      "id": 31239,
-      "name": "Fort",
-      "slug": "fort",
+      "id": 31145,
+      "name": "RamAIn",
+      "slug": "ramain",
       "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/fort",
+      "url": "https://www.ycombinator.com/companies/ramain",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Bengaluru, KA, India"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "India",
+            "South Asia",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31293,
+      "name": "Rainbrand",
+      "slug": "rainbrand",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/rainbrand",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The brand layer for agents.",
+          "after": "Brand infrastructure for teams and their agents."
+        }
+      ]
+    },
+    {
+      "id": 31445,
+      "name": "Harbor",
+      "slug": "runharbor",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/runharbor",
       "changes": [
         {
           "field": "isHiring",
@@ -611,145 +308,226 @@
       ]
     },
     {
-      "id": 31326,
-      "name": "Klarify",
-      "slug": "klarify",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/klarify",
+      "id": 32650,
+      "name": "Risklytics",
+      "slug": "risklytics",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/risklytics",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
+          "field": "batch",
+          "before": "Fall 2026",
+          "after": "Winter 2027"
         }
       ]
     },
     {
-      "id": 31407,
-      "name": "Sherpa",
-      "slug": "sherpa",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/sherpa",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Make websites improve themselves.",
-          "after": "Marketing websites agents can run"
-        }
-      ]
-    },
-    {
-      "id": 31458,
-      "name": "Folsom AI",
-      "slug": "folsom-ai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/folsom-ai",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Reason Machines",
-          "after": "Folsom AI"
-        },
-        {
-          "field": "slug",
-          "before": "reason-machines",
-          "after": "folsom-ai"
-        },
-        {
-          "field": "former_names",
-          "before": [
-            "EasyClaw",
-            "Ara"
-          ],
-          "after": [
-            "EasyClaw",
-            "Ara",
-            "Reason Machines"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/ac8d1fbd9622030ddfab1cc9a6fac1907350004f.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png"
-        },
-        {
-          "field": "website",
-          "before": "https://reasonmachines.com",
-          "after": "https://folsom.ai"
-        },
-        {
-          "field": "one_liner",
-          "before": "Reason is world's most effective agent on cost per task",
-          "after": "Folsom is world's most effective agent on cost per task"
-        }
-      ]
-    },
-    {
-      "id": 31563,
-      "name": "Thomas",
-      "slug": "thomas",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/thomas",
+      "id": 32979,
+      "name": "RonanRx Inc.",
+      "slug": "ronanrx-inc",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/ronanrx-inc",
       "changes": [
         {
           "field": "all_locations",
-          "before": "Medellín, Antioquia, Colombia",
-          "after": "San Francisco, CA, USA; Remote"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Colombia",
-            "Latin America"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ]
+          "before": "San Francisco, CA, USA",
+          "after": "Austin, TX, USA"
         }
       ]
     },
     {
-      "id": 32262,
-      "name": "Alkera AI",
-      "slug": "alkera-ai",
+      "id": 33250,
+      "name": "isoquant",
+      "slug": "isoquant",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/alkera-ai",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/eecc1a49c35b3a26973c35ce53d1c3f862a058cb.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/47d99a7eaf882a3aa0e5f1af637e8516a862e100.png"
-        }
-      ]
-    },
-    {
-      "id": 34862,
-      "name": "Saccade",
-      "slug": "saccade",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/saccade",
+      "url": "https://www.ycombinator.com/companies/isoquant",
       "changes": [
         {
           "field": "one_liner",
-          "before": "World's Earliest Test for Alzheimer's Biomarkers",
-          "after": "Building the Earliest Test for Alzheimer's Biomarkers"
+          "before": "Neolab building self-improving infra for faster and data-efficient AI",
+          "after": "Neolab serving the fastest inference for consumer AI"
         }
       ]
     },
     {
-      "id": 38061,
-      "name": "Maritime",
-      "slug": "maritime",
+      "id": 33705,
+      "name": "ernd",
+      "slug": "ernd",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/maritime",
+      "url": "https://www.ycombinator.com/companies/ernd",
       "changes": [
         {
           "field": "one_liner",
-          "before": "The managed cloud for AI agents.",
-          "after": "The managed cloud for AI agents"
+          "before": "The Credit Card for the AI stack ",
+          "after": "The Credit Card for AI Companies"
+        }
+      ]
+    },
+    {
+      "id": 34365,
+      "name": "Runtime",
+      "slug": "runtime-si",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/runtime-si",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Fast, Reliable Agentic Robotics",
+          "after": "Agentic Robotics"
+        }
+      ]
+    },
+    {
+      "id": 34794,
+      "name": "Petrichor",
+      "slug": "petrichor",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/petrichor",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Wet lab infrastructure that turns AI experiments into training data.",
+          "after": "Data to make models better scientists."
+        }
+      ]
+    },
+    {
+      "id": 34895,
+      "name": "OpenScaffold",
+      "slug": "openscaffold",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/openscaffold",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI Forward-Deployed Engineer",
+          "after": "AI Engineer for Enterprises"
+        }
+      ]
+    },
+    {
+      "id": 34928,
+      "name": "Boat",
+      "slug": "boat",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/boat",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Clusters of high-performance cloud computers for agents",
+          "after": "high-performance clusters of cloud computers for agents"
+        }
+      ]
+    },
+    {
+      "id": 34959,
+      "name": "Applied Kinetics",
+      "slug": "applied-kinetics",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/applied-kinetics",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI-native manufacturing for data center and energy projects",
+          "after": "AI-native manufacturing for data centers"
+        }
+      ]
+    },
+    {
+      "id": 35091,
+      "name": "Ample Computer",
+      "slug": "ample-computer",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/ample-computer",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The one-shot cloud built for agents to deploy complex web apps",
+          "after": "The one-stop cloud built for agents to deploy ambitious web apps"
+        }
+      ]
+    },
+    {
+      "id": 35266,
+      "name": "TrueMile",
+      "slug": "truemile",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/truemile",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI-native trucking company",
+          "after": "AI agents for small trucking companies and independent truckers."
+        }
+      ]
+    },
+    {
+      "id": 36543,
+      "name": "Dualizer",
+      "slug": "dualizer",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/dualizer",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Agentic physics simulation that debottleneck manufacturing",
+          "after": "Agentic physics simulation that debottlenecks manufacturing"
+        }
+      ]
+    },
+    {
+      "id": 37203,
+      "name": "Volaren",
+      "slug": "volaren",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/volaren",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Your personal AI portfolio manager",
+          "after": "Personal agent for retail investors"
+        }
+      ]
+    },
+    {
+      "id": 37237,
+      "name": "Elithia",
+      "slug": "elithia",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/elithia",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI-native agency for the best expert witness reports",
+          "after": "AI-native expert witness reports"
+        }
+      ]
+    },
+    {
+      "id": 37962,
+      "name": "Mnemonic Labs",
+      "slug": "mnemonic-labs",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/mnemonic-labs",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Anthropic x Medallion Fund",
+          "after": "Neolab building an AI-Native Jane Street"
+        }
+      ]
+    },
+    {
+      "id": 38492,
+      "name": "Mantle Machines",
+      "slug": "mantle-machines",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/mantle-machines",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     }

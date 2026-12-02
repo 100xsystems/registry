@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-26T20:58:01.727Z",
+  "updatedAt": "2026-12-02T10:12:30.716Z",
   "items": [
     {
       "guid": "gleb-bahmutov::https://glebbahmutov.com/blog/when-it-reloads/",
@@ -303,7 +303,15 @@
       "summary": "Often our tests need to confirm that while the application is loading its data, the web page shows specific information. For example, while the app is using GET /fruit network call to fetch the name of the fruit, the page shows \"loading...\" text. We can slow down the network call using cy.intercept…",
       "author": null,
       "publishedAt": "2026-11-26T05:00:00.000Z"
+    },
+    {
+      "guid": "gleb-bahmutov::https://glebbahmutov.com/blog/use-merged-pull-requests/",
+      "title": "Use Merged Pull Requests To Guide AI Reviews",
+      "link": "https://glebbahmutov.com/blog/use-merged-pull-requests/",
+      "summary": "Here is a neat little trick to simplify guiding AI code reviews. In addition to maintaining agent instructions for code reviews, tell the agent to find a similar already merged pull request, and apply the code review patterns to the current PR. For example, let's say in my repo, I merged a pull…",
+      "author": null,
+      "publishedAt": "2026-12-02T05:00:00.000Z"
     }
   ],
-  "totalIndexed": 37
+  "totalIndexed": 38
 }
