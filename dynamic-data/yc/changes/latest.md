@@ -1,142 +1,54 @@
 # YC Company Changes for 2026-12-02
 
 - Previous total: 6410
-- Current total: 6410
-- Added: 0
+- Current total: 6411
+- Added: 1
 - Removed: 0
-- Updated: 31
+- Updated: 10
 
+
+## Added Companies
+
+- [Nutation Research](https://www.ycombinator.com/companies/nutation-research) (Fall 2026) — Embodied super-intelligence that learns and behaves like humans
 
 ## Updated Companies
 
-### [Microhealth](https://www.ycombinator.com/companies/microhealth)
+### [PickTrace](https://www.ycombinator.com/companies/picktrace)
 
-- `all_locations`: Claymont, DE, USA; Remote → CT, Spain; Remote
-- `regions`: United States of America,America / Canada,Remote,Fully Remote → Spain,Europe,Remote,Fully Remote
+- `stage`: Early → Growth
 
-### [Axross Pte Ltd](https://www.ycombinator.com/companies/axross-pte-ltd)
+### [Deepgram](https://www.ycombinator.com/companies/deepgram)
 
-- `all_locations`: Singapore, Singapore; Jakarta, Jakarta, Indonesia → Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Jakarta, Jakarta, Indonesia
-- `regions`: Singapore,Indonesia,Southeast Asia,Remote,Partly Remote → Malaysia,Indonesia,Southeast Asia,Remote,Partly Remote
+- `stage`: Early → Growth
+
+### [Groww](https://www.ycombinator.com/companies/groww)
+
+- `stage`: Early → Growth
 
 ### [Juicebox](https://www.ycombinator.com/companies/juicebox)
 
-- `team_size`: 100 → 130
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [Pulse](https://www.ycombinator.com/companies/pulse-3)
+### [Westgate](https://www.ycombinator.com/companies/westgate)
 
-- `one_liner`: Production-grade unstructured document extraction → AI infrastructure for enterprise documents
-- `team_size`: 22 → 25
+- `stage`: Early → Growth
 
-### [Thunder Compute](https://www.ycombinator.com/companies/thunder-compute)
+### [Audora](https://www.ycombinator.com/companies/audora)
 
-- `one_liner`: The GPU sandbox company → The GPU cloud for agents
+- `one_liner`: Audora makes phenomenal audio(books) → eBooks with AI for anime & fanfic
 
-### [Pharos](https://www.ycombinator.com/companies/pharos)
+### [Simulithic](https://www.ycombinator.com/companies/simulithic)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b6bc69e6d80f63ab6e42521e8b3794045119a54b.png → https://bookface-images.s3.amazonaws.com/small_logos/f779874dead7b640d2e7996f1bcb32485bf1e86c.png
+- `one_liner`: AI users that test your app on every device and browser → Simulated users that test every code change on every platform
 
-### [RiskCube](https://www.ycombinator.com/companies/riskcube)
+### [Agent Relay](https://www.ycombinator.com/companies/agent-relay)
 
-- `one_liner`: AI commercial insurance brokerage for startups.  → AI insurance broker for startups: D&O, cyber, tech E&O & A-rated COIs
+- `tags`: Developer Tools,Swarm AI,Open Source,AI → Developer Tools,Swarm AI,Open Source,Infrastructure,AI
 
-### [Infinite](https://www.ycombinator.com/companies/infinite)
+### [twentyfour26](https://www.ycombinator.com/companies/twentyfour26)
 
-- `one_liner`: Global B2B Stablecoin Processor → AI-native payments & compliance for global business
-- `team_size`: 4 → 8
-- `regions`: United States of America,America / Canada → United States of America,America / Canada,Remote,Partly Remote
+- `one_liner`: Autonomous factories in America making machined parts in 24 hours. → Autonomous factories in America making machined parts under 24 hours.
 
-### [Capacitive](https://www.ycombinator.com/companies/capacitive)
+### [Pomerado](https://www.ycombinator.com/companies/pomerado)
 
-- `all_locations`: San Francisco, CA, USA → New Haven, CT, USA
-
-### [Vesence](https://www.ycombinator.com/companies/vesence)
-
-- `isHiring`: true → false
-
-### [Char](https://www.ycombinator.com/companies/char)
-
-- `one_liner`: The AI notepad that knows and works for you → The AI notepad & personal command center for Mac
-- `tags`: SaaS,Productivity,Open Source,AI,AI Assistant → SaaS,Productivity,AI,AI Assistant
-
-### [Waddle Labs](https://www.ycombinator.com/companies/waddle-labs)
-
-- `all_locations`: San Francisco, CA, USA → Boston, MA, USA
-
-### [RamAIn](https://www.ycombinator.com/companies/ramain)
-
-- `all_locations`: San Francisco, CA, USA → Bengaluru, KA, India
-- `regions`: United States of America,America / Canada,Remote,Partly Remote → India,South Asia,Remote,Partly Remote
-
-### [Rainbrand](https://www.ycombinator.com/companies/rainbrand)
-
-- `one_liner`: The brand layer for agents. → Brand infrastructure for teams and their agents.
-
-### [Harbor](https://www.ycombinator.com/companies/runharbor)
-
-- `isHiring`: false → true
-
-### [Risklytics](https://www.ycombinator.com/companies/risklytics)
-
-- `batch`: Fall 2026 → Winter 2027
-
-### [RonanRx Inc.](https://www.ycombinator.com/companies/ronanrx-inc)
-
-- `all_locations`: San Francisco, CA, USA → Austin, TX, USA
-
-### [isoquant](https://www.ycombinator.com/companies/isoquant)
-
-- `one_liner`: Neolab building self-improving infra for faster and data-efficient AI → Neolab serving the fastest inference for consumer AI
-
-### [ernd](https://www.ycombinator.com/companies/ernd)
-
-- `one_liner`: The Credit Card for the AI stack  → The Credit Card for AI Companies
-
-### [Runtime](https://www.ycombinator.com/companies/runtime-si)
-
-- `one_liner`: Fast, Reliable Agentic Robotics → Agentic Robotics
-
-### [Petrichor](https://www.ycombinator.com/companies/petrichor)
-
-- `one_liner`: Wet lab infrastructure that turns AI experiments into training data. → Data to make models better scientists.
-
-### [OpenScaffold](https://www.ycombinator.com/companies/openscaffold)
-
-- `one_liner`: AI Forward-Deployed Engineer → AI Engineer for Enterprises
-
-### [Boat](https://www.ycombinator.com/companies/boat)
-
-- `one_liner`: Clusters of high-performance cloud computers for agents → high-performance clusters of cloud computers for agents
-
-### [Applied Kinetics](https://www.ycombinator.com/companies/applied-kinetics)
-
-- `one_liner`: AI-native manufacturing for data center and energy projects → AI-native manufacturing for data centers
-
-### [Ample Computer](https://www.ycombinator.com/companies/ample-computer)
-
-- `one_liner`: The one-shot cloud built for agents to deploy complex web apps → The one-stop cloud built for agents to deploy ambitious web apps
-
-### [TrueMile](https://www.ycombinator.com/companies/truemile)
-
-- `one_liner`: AI-native trucking company → AI agents for small trucking companies and independent truckers.
-
-### [Dualizer](https://www.ycombinator.com/companies/dualizer)
-
-- `one_liner`: Agentic physics simulation that debottleneck manufacturing → Agentic physics simulation that debottlenecks manufacturing
-
-### [Volaren](https://www.ycombinator.com/companies/volaren)
-
-- `one_liner`: Your personal AI portfolio manager → Personal agent for retail investors
-
-### [Elithia](https://www.ycombinator.com/companies/elithia)
-
-- `one_liner`: AI-native agency for the best expert witness reports → AI-native expert witness reports
-
-### [Mnemonic Labs](https://www.ycombinator.com/companies/mnemonic-labs)
-
-- `one_liner`: Anthropic x Medallion Fund → Neolab building an AI-Native Jane Street
-
-### [Mantle Machines](https://www.ycombinator.com/companies/mantle-machines)
-
-- `isHiring`: false → true
+- `one_liner`: Turn any website into an MCP for your agents, in minutes → Turn any website into a deterministic API for your agents, in minutes

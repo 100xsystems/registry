@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-02T01:49:29.823Z",
+  "updatedAt": "2026-12-02T14:44:57.631Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -711,7 +711,15 @@
       "summary": "In the corporate world, where there's smoke, there's a huge raging dumpster fire. From our submitter George:\nNot all that long ago I was hired by a company that made and sold PostScript fonts. Their fonts had, for years, been crashing computers randomly. I knew a bit about PostScript, so a marriage…",
       "author": "Ellis Morning",
       "publishedAt": "2026-12-01T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/java-dot-cpp",
+      "title": "CodeSOD: Java Dot Cpp",
+      "link": "https://thedailywtf.com/articles/java-dot-cpp",
+      "summary": "Dmytro P works with one of those developers who clearly started life in C/C++, and has never quite adapted to languages like Java. How can I tell?\nWell, functions like this are a good hint:\n        private static int roundNextPow2(int x) {\n            x--;\n            x |= x >> 1;\n            x |=…",
+      "author": "Remy Porter",
+      "publishedAt": "2026-12-02T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 88
+  "totalIndexed": 89
 }

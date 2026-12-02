@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-02T10:12:28.315Z",
+  "updatedAt": "2026-12-02T14:44:47.504Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4017,7 +4017,15 @@
       "summary": "The local_preload_libraries post ended by telling you to use session_preload_libraries instead. That advice stands. This post is the fine print, and there is more of it than you would expect for a parameter whose entire job is to call dlopen() on somebody’s behalf.\nThe default is empty. The conte……",
       "author": null,
       "publishedAt": "2026-12-02T02:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fd",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Toggle logical decoding dynamically based on logical slot presence.",
+      "link": "https://postgr.es/p/9Fd",
+      "summary": "On 23rd of December 2025, Masahiko Sawada committed patch: Toggle logical decoding dynamically based on logical slot presence.   Previously logical decoding required wal_level to be set to 'logical' at server start. This meant that users had to incur the overhead of logical-level WAL logging even…",
+      "author": null,
+      "publishedAt": "2026-12-02T10:41:51.000Z"
     }
   ],
-  "totalIndexed": 501
+  "totalIndexed": 502
 }
