@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-10-16T20:20:39.588Z",
+  "updatedAt": "2026-12-02T20:20:19.681Z",
   "items": [
     {
       "guid": "934ab302-3024-430f-856d-f850cdbedbb4",
@@ -103,7 +103,15 @@
       "summary": "We now know how the seeds of the NIST elliptic curves were generated: they’re not the hash of some saucy sentence, but the output of drand48() seeded with the time, which was indeed in 1997–98.",
       "author": "Filippo Valsorda <feed@filippo.io>",
       "publishedAt": "2026-10-16T18:57:20.000Z"
+    },
+    {
+      "guid": "057f3746-7cd2-4c1a-9506-a9e7be43cf33",
+      "title": "What to Make of the NSA Advisory",
+      "link": "https://words.filippo.io/nsa-advisory/",
+      "summary": "Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.",
+      "author": "Filippo Valsorda <feed@filippo.io>",
+      "publishedAt": "2026-12-02T19:03:44.000Z"
     }
   ],
-  "totalIndexed": 12
+  "totalIndexed": 13
 }

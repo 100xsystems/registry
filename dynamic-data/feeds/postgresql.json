@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-02T14:44:47.504Z",
+  "updatedAt": "2026-12-02T20:20:19.407Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4025,7 +4025,23 @@
       "summary": "On 23rd of December 2025, Masahiko Sawada committed patch: Toggle logical decoding dynamically based on logical slot presence.   Previously logical decoding required wal_level to be set to 'logical' at server start. This meant that users had to incur the overhead of logical-level WAL logging even…",
       "author": null,
       "publishedAt": "2026-12-02T10:41:51.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ff",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add support for INSERT … ON CONFLICT DO SELECT.",
+      "link": "https://postgr.es/p/9Ff",
+      "summary": "On 12th of February 2026, Dean Rasheed committed patch: Add support for INSERT ... ON CONFLICT DO SELECT.   This adds a new ON CONFLICT action DO SELECT [FOR UPDATE/SHARE], which returns the pre-existing rows when conflicts are detected. The INSERT statement must have a RETURNING clause, when DO…",
+      "author": null,
+      "publishedAt": "2026-12-02T19:03:43.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fe",
+      "title": "semab tariq: A Routine OS Patch Quietly Broke Our Production Backups",
+      "link": "https://postgr.es/p/9Fe",
+      "summary": "Most teams treat OS patching as simple housekeeping. You apply the updates, reboot if needed, and move on. But on a PostgreSQL server, OS patching can also update database tools that were installed from the PostgreSQL package repository. When one of those tools has to talk to the same tool on…",
+      "author": null,
+      "publishedAt": "2026-12-02T15:53:43.000Z"
     }
   ],
-  "totalIndexed": 502
+  "totalIndexed": 504
 }

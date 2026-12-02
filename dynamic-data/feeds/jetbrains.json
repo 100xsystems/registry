@@ -8,7 +8,7 @@
     "ide",
     "programming-languages"
   ],
-  "updatedAt": "2026-12-02T14:44:56.391Z",
+  "updatedAt": "2026-12-02T20:20:22.874Z",
   "items": [
     {
       "guid": "https://blog.jetbrains.com/?post_type=rscpp&p=725420",
@@ -1665,7 +1665,31 @@
       "summary": "Kotlin 2.5.0 brings a long-awaited feature: full value classes! They are available in the Alpha stage, and in this blog post we’ll explain what full value classes are, how they compare to data classes, and how they connect to Project Valhalla on the JVM. Full value classes represent the next step…",
       "author": "Alejandro Serrano Mena",
       "publishedAt": "2026-12-02T11:35:32.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=teamcity&p=763702",
+      "title": "TeamCity 2026.3: AI in Builds, Multinode Caches, Pipelines Enhancements, and More",
+      "link": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-2026-3/",
+      "summary": "TeamCity 2026.3 is out! This release brings AI agents right into your builds, introduces distributed caches for multinode setups, and makes it easier to keep your server secure by installing security patches automatically. Pipelines get new build steps, execution timeouts, and additional job tabs,…",
+      "author": "Olga Bedrina",
+      "publishedAt": "2026-12-02T19:42:49.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=teamcity&p=763572",
+      "title": "TeamCity 2026.2.3 and 2026.1.7 Bug-fixes",
+      "link": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-2026-2-3-2026-1-7-bugfix/",
+      "summary": "Today we’re rolling out 2026.2.3 and 2026.1.7 bug-fix updates for TeamCity On-Premises servers. These updates resolve a significant number of issues, including security and performance issues, as well as the following bugs: As always, we strongly recommend installing these updates, as they address…",
+      "author": "Dmitrii Korovin",
+      "publishedAt": "2026-12-02T16:33:34.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=teamcity&p=763416",
+      "title": "Critical Security Issue Affecting TeamCity On-Premises (CVE-2026-136858): Update to 2026.1.7, 2026.2.3, or 2026.3 Now",
+      "link": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/",
+      "summary": "Summary Details A critical security vulnerability has been identified in TeamCity On-Premises. If exploited, an unauthenticated attacker who can reach a TeamCity server over HTTP(S) could impersonate an existing authorized build agent, intercept builds and access their secrets, and tamper with…",
+      "author": "Daniel Gallo",
+      "publishedAt": "2026-12-02T16:25:43.000Z"
     }
   ],
-  "totalIndexed": 207
+  "totalIndexed": 210
 }

@@ -1,54 +1,84 @@
 # YC Company Changes for 2026-12-02
 
-- Previous total: 6410
-- Current total: 6411
-- Added: 1
+- Previous total: 6411
+- Current total: 6413
+- Added: 2
 - Removed: 0
-- Updated: 10
+- Updated: 15
 
 
 ## Added Companies
 
-- [Nutation Research](https://www.ycombinator.com/companies/nutation-research) (Fall 2026) — Embodied super-intelligence that learns and behaves like humans
+- [ProtoFlow AI](https://www.ycombinator.com/companies/protoflow-ai) (Winter 2027) — AI Native PCB Design. From prompt to verifiable output.
+- [AgentWeb](https://www.ycombinator.com/companies/agentweb) (Winter 2027) — we build reliable web infrastructure for agents
 
 ## Updated Companies
 
-### [PickTrace](https://www.ycombinator.com/companies/picktrace)
+### [Midplane](https://www.ycombinator.com/companies/midplane)
 
-- `stage`: Early → Growth
+- `one_liner`: The safety layer between AI agents and your database → Every AI agent gets trusted answers from your databases.
+- `subindustry`: B2B -> Engineering, Product and Design → B2B -> Analytics
+- `tags`: Generative AI,B2B,Productivity,Data Engineering,AI → B2B,Productivity,Data Engineering,Data Visualization,AI
+- `industries`: B2B,Engineering, Product and Design → B2B,Analytics
 
-### [Deepgram](https://www.ycombinator.com/companies/deepgram)
+### [Serra](https://www.ycombinator.com/companies/serra)
 
-- `stage`: Early → Growth
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/de1a90717852abf9734482354e7229c962c19089.png → https://bookface-images.s3.amazonaws.com/small_logos/57d670fdbee5d76264df1f401a8df996bf2097ac.png
+- `one_liner`: Your 24/7 AI Recruiter → Your 24/7 AI Sourcer
 
-### [Groww](https://www.ycombinator.com/companies/groww)
+### [Promi](https://www.ycombinator.com/companies/promi)
 
-- `stage`: Early → Growth
+- `status`: Active → Inactive
 
-### [Juicebox](https://www.ycombinator.com/companies/juicebox)
+### [ReactWise](https://www.ycombinator.com/companies/reactwise)
 
-- `stage`: Early → Growth
+- `isHiring`: true → false
 
-### [Westgate](https://www.ycombinator.com/companies/westgate)
+### [YouShift](https://www.ycombinator.com/companies/youshift)
 
-- `stage`: Early → Growth
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/5a22f1efd256331a2e5ea299a5c6ecd931817254.png → https://bookface-images.s3.amazonaws.com/small_logos/33c71c0b4529c06733661f59a368d4bdf8b58e60.png
+- `website`: https://www.you-shift.com/ → https://www.youshift.com/
 
-### [Audora](https://www.ycombinator.com/companies/audora)
+### [Wavedash](https://www.ycombinator.com/companies/wavedash)
 
-- `one_liner`: Audora makes phenomenal audio(books) → eBooks with AI for anime & fanfic
+- `team_size`: 3 → 6
 
-### [Simulithic](https://www.ycombinator.com/companies/simulithic)
+### [Wafer](https://www.ycombinator.com/companies/wafer)
 
-- `one_liner`: AI users that test your app on every device and browser → Simulated users that test every code change on every platform
+- `stage`: Growth → Early
 
-### [Agent Relay](https://www.ycombinator.com/companies/agent-relay)
+### [Async](https://www.ycombinator.com/companies/withasync)
 
-- `tags`: Developer Tools,Swarm AI,Open Source,AI → Developer Tools,Swarm AI,Open Source,Infrastructure,AI
+- `one_liner`: AI agents that run businesses → 
+- `tags`: B2B,AI → B2B
 
-### [twentyfour26](https://www.ycombinator.com/companies/twentyfour26)
+### [Libra Robotics](https://www.ycombinator.com/companies/libra-robotics)
 
-- `one_liner`: Autonomous factories in America making machined parts in 24 hours. → Autonomous factories in America making machined parts under 24 hours.
+- `one_liner`: The robot workforce for infrastructure of the AI era → Robot Deployment OS
 
-### [Pomerado](https://www.ycombinator.com/companies/pomerado)
+### [Minicor](https://www.ycombinator.com/companies/minicor)
 
-- `one_liner`: Turn any website into an MCP for your agents, in minutes → Turn any website into a deterministic API for your agents, in minutes
+- `team_size`: 9 → 7
+
+### [Financial Datasets](https://www.ycombinator.com/companies/financial-datasets)
+
+- `one_liner`: Connect your agents to the stock market  → Connect your agent to the stock market 
+- `team_size`: 1 → 0
+
+### [Synara](https://www.ycombinator.com/companies/synara)
+
+- `one_liner`: AI agents that watch every security camera and respond, 24/7 → AI agents for physical security and incident response.
+- `team_size`: 5 → 21
+
+### [RouterPlus](https://www.ycombinator.com/companies/routerplus)
+
+- `all_locations`: Bengaluru, KA, India → San Francisco, CA, USA
+- `regions`: India,South Asia → United States of America,America / Canada
+
+### [Nutation Research](https://www.ycombinator.com/companies/nutation-research)
+
+- `tags`: Sports Tech,Robotics,AR → Deep Learning,Machine Learning,Robotics,AI
+
+### [Cesara](https://www.ycombinator.com/companies/cesara)
+
+- `one_liner`: The world’s first agentic revenue cycle firm for health systems. → The world’s first agentic trust layer for health systems.

@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-02T01:49:30.545Z",
+  "updatedAt": "2026-12-02T20:20:22.992Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5602,7 +5602,23 @@
       "summary": "Teams that bring their own provider keys (BYOK) on  can now fall back to their own keys instead of Vercel keys.AI Gateway\nBy default, if a request on your provider keys fails, AI Gateway retries it on Vercel keys. You can now turn off fallback to Vercel keys so that failed requests retry only on…",
       "author": "Jerilyn Zheng",
       "publishedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "link": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "summary": "You can now use  to run  models directly from your agent.Vercel MCPAI Gateway\nVercel MCP adds four tools:\nYour agent can chain the tools in one session, such as generating images and then scoring them with a decision call. Try a prompt like this:\nThe tools authenticate with your existing Vercel MCP…",
+      "author": "Josh Souphanthong",
+      "publishedAt": "2026-12-02T17:46:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+      "title": "SubQ Savant 1.4 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+      "summary": "is now available on AI Gateway.SubQ Savant 1.4 from Subquadratic\nSubQ Savant 1.4 is a long-context reasoning model with a 4M-token context window, the largest on AI Gateway at launch and about twice the next largest.\nThat is enough to send a full codebase, a large contract set, or a long research…",
+      "author": "Aayush Kapoor",
+      "publishedAt": "2026-12-02T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 699
+  "totalIndexed": 701
 }
