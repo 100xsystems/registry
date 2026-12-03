@@ -1,104 +1,192 @@
 {
   "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T14:32:55.424Z",
+  "fetchedAt": "2026-12-03T19:11:43.505Z",
   "previousCount": 6414,
   "currentCount": 6414,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 13208,
-      "name": "Whatnot",
-      "slug": "whatnot",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/whatnot",
+      "id": 22091,
+      "name": "Supabase",
+      "slug": "supabase",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/supabase",
       "changes": [
         {
           "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "before": "Growth",
+          "after": "Early"
         }
       ]
     },
     {
-      "id": 30592,
-      "name": "Prox",
-      "slug": "prox",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/prox",
+      "id": 25680,
+      "name": "Cotera",
+      "slug": "cotera",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/cotera",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 26033,
+      "name": "Heptabase",
+      "slug": "heptabase",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/heptabase",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Manchester, England, United Kingdom; Remote",
+          "after": "Taipei, Taiwan; Remote"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United Kingdom",
+            "Europe",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Taiwan",
+            "East Asia",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26727,
+      "name": "Moneco",
+      "slug": "moneco",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/moneco",
       "changes": [
         {
           "field": "one_liner",
-          "before": "defense robotics",
-          "after": "Coming soon"
-        },
-        {
-          "field": "subindustry",
-          "before": "Industrials -> Defense",
-          "after": "Industrials -> Manufacturing and Robotics"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Robotics",
-            "Defense"
-          ],
-          "after": [
-            "Robotics"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "Industrials",
-            "Defense"
-          ],
-          "after": [
-            "Industrials",
-            "Manufacturing and Robotics"
-          ]
+          "before": "Neobank for African migrants in Europe",
+          "after": "Neobank for Francophone Africa "
         }
       ]
     },
     {
-      "id": 30644,
-      "name": "Wafer",
-      "slug": "wafer",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/wafer",
+      "id": 27671,
+      "name": "Miracle",
+      "slug": "miracle",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/miracle",
       "changes": [
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     },
     {
-      "id": 31018,
-      "name": "item",
-      "slug": "item",
+      "id": 28890,
+      "name": "Decoda Health",
+      "slug": "decoda-health",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/decoda-health",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 29284,
+      "name": "AveryIQ",
+      "slug": "averyiq",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/averyiq",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI Copilot for Property Managers and Landlords",
+          "after": "Automating the busy work for real estate agents"
+        },
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 29368,
+      "name": "CodeAnt AI",
+      "slug": "codeant-ai",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/codeant-ai",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Autonomous offensive and defensive cybersecurity platform",
+          "after": "All-in-one AI security platform: pentesting, code, cloud and network"
+        },
+        {
+          "field": "team_size",
+          "before": 25,
+          "after": 30
+        }
+      ]
+    },
+    {
+      "id": 30871,
+      "name": "Evie",
+      "slug": "evie",
       "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/item",
+      "url": "https://www.ycombinator.com/companies/evie",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/489b44af8e973c25eda472f6d5b28122caeafb54.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0dc9a4072c5449ebbe48e612ae44c1ac5f33dee4.png"
+          "field": "one_liner",
+          "before": "TikTok for Sports Betting",
+          "after": "Autopilot for Prediction Markets"
         }
       ]
     },
     {
-      "id": 31455,
-      "name": "tday.com",
-      "slug": "tdaycom",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "id": 30917,
+      "name": "Bravi",
+      "slug": "bravi",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/bravi",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/fedfb6d1806b1f0a84bd80e3c1f0409e97465f02.png"
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 31478,
+      "name": "Silmaril",
+      "slug": "silmaril",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/silmaril",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://silmaril.dev",
+          "after": "https://silmaril.security"
+        },
+        {
+          "field": "team_size",
+          "before": 2,
+          "after": 4
         }
       ]
     }

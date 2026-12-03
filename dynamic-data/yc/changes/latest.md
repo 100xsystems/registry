@@ -4,30 +4,55 @@
 - Current total: 6414
 - Added: 0
 - Removed: 0
-- Updated: 5
+- Updated: 11
 
 
 ## Updated Companies
 
-### [Whatnot](https://www.ycombinator.com/companies/whatnot)
+### [Supabase](https://www.ycombinator.com/companies/supabase)
 
-- `stage`: Early → Growth
+- `stage`: Growth → Early
 
-### [Prox](https://www.ycombinator.com/companies/prox)
+### [Cotera](https://www.ycombinator.com/companies/cotera)
 
-- `one_liner`: defense robotics → Coming soon
-- `subindustry`: Industrials -> Defense → Industrials -> Manufacturing and Robotics
-- `tags`: Robotics,Defense → Robotics
-- `industries`: Industrials,Defense → Industrials,Manufacturing and Robotics
+- `isHiring`: true → false
 
-### [Wafer](https://www.ycombinator.com/companies/wafer)
+### [Heptabase](https://www.ycombinator.com/companies/heptabase)
 
-- `stage`: Early → Growth
+- `all_locations`: Manchester, England, United Kingdom; Remote → Taipei, Taiwan; Remote
+- `regions`: United Kingdom,Europe,Remote,Fully Remote → Taiwan,East Asia,Remote,Fully Remote
 
-### [item](https://www.ycombinator.com/companies/item)
+### [Moneco](https://www.ycombinator.com/companies/moneco)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/489b44af8e973c25eda472f6d5b28122caeafb54.png → https://bookface-images.s3.amazonaws.com/small_logos/0dc9a4072c5449ebbe48e612ae44c1ac5f33dee4.png
+- `one_liner`: Neobank for African migrants in Europe → Neobank for Francophone Africa 
 
-### [tday.com](https://www.ycombinator.com/companies/tdaycom)
+### [Miracle](https://www.ycombinator.com/companies/miracle)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/70f78181bcb601e577c36647ee8806158e98decf.png → https://bookface-images.s3.amazonaws.com/small_logos/fedfb6d1806b1f0a84bd80e3c1f0409e97465f02.png
+- `isHiring`: false → true
+
+### [Decoda Health](https://www.ycombinator.com/companies/decoda-health)
+
+- `isHiring`: true → false
+
+### [AveryIQ](https://www.ycombinator.com/companies/averyiq)
+
+- `one_liner`: AI Copilot for Property Managers and Landlords → Automating the busy work for real estate agents
+- `isHiring`: false → true
+
+### [CodeAnt AI](https://www.ycombinator.com/companies/codeant-ai)
+
+- `one_liner`: Autonomous offensive and defensive cybersecurity platform → All-in-one AI security platform: pentesting, code, cloud and network
+- `team_size`: 25 → 30
+
+### [Evie](https://www.ycombinator.com/companies/evie)
+
+- `one_liner`: TikTok for Sports Betting → Autopilot for Prediction Markets
+
+### [Bravi](https://www.ycombinator.com/companies/bravi)
+
+- `isHiring`: true → false
+
+### [Silmaril](https://www.ycombinator.com/companies/silmaril)
+
+- `website`: https://silmaril.dev → https://silmaril.security
+- `team_size`: 2 → 4

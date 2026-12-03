@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-03T14:32:37.193Z",
+  "updatedAt": "2026-12-03T19:11:28.064Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4073,7 +4073,23 @@
       "summary": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\nPart 1: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN : Understand the benefits\nPart 2: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN : A walkthrough for DBAs\nPart 3: WAIT FOR LSN under load: numbers, tuning and two bugs I found…",
       "author": null,
       "publishedAt": "2026-12-03T09:19:57.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fp",
+      "title": "Jimmy Angelakos: ColdFront in London: PostgreSQL Meetup & Iceberg Europe Community Meetup",
+      "link": "https://postgr.es/p/9Fp",
+      "summary": "As we're gearing up for the inaugural 1.0.0 release of pgEdge ColdFront, this is a good moment to show what it does. ColdFront transparently tiers PostgreSQL data to Apache Iceberg: your recent rows stay in Postgres, older rows move automatically to low-cost object storage in an open format, and…",
+      "author": null,
+      "publishedAt": "2026-12-03T16:22:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fq",
+      "title": "Zsolt Parragi: The day PostgreSQL stood still",
+      "link": "https://postgr.es/p/9Fq",
+      "summary": "I love statistics, and I didn’t stop at the 19 release numbers:\nI continued looking, and this time, I’d like to talk about feature development.\nOr more precisely, the lack of it.\n\nThe 20 release has disturbingly few features so far.\nWe could say that’s normal, what do I expect, it’s only 2 weeks…",
+      "author": null,
+      "publishedAt": "2026-12-03T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 508
+  "totalIndexed": 510
 }

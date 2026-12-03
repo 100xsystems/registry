@@ -8,7 +8,7 @@
     "ai",
     "research"
   ],
-  "updatedAt": "2026-11-20T19:38:44.610Z",
+  "updatedAt": "2026-12-03T19:11:27.663Z",
   "items": [
     {
       "guid": "environment-free",
@@ -505,7 +505,15 @@
       "summary": "We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency,…",
       "author": null,
       "publishedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "guid": "hypertransport-amortized-conditioning",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "link": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "summary": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested…",
+      "author": null,
+      "publishedAt": "2026-12-03T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 62
+  "totalIndexed": 63
 }

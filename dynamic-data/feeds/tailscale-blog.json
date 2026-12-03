@@ -9,7 +9,7 @@
     "vpn",
     "wireguard"
   ],
-  "updatedAt": "2026-12-03T06:44:37.813Z",
+  "updatedAt": "2026-12-03T19:11:27.718Z",
   "items": [
     {
       "guid": "https://tailscale.com/blog/welcome-mike-shaver",
@@ -9874,7 +9874,15 @@
       "summary": "Set up Tailscale PAM for AWS, so database access doesn't mean S3 access too.",
       "author": "Andrew Cunningham",
       "publishedAt": "2026-12-02T20:15:09.000Z"
+    },
+    {
+      "guid": "https://tailscale.com/blog/pqc-key-exchange",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "New PQC protection against “harvest now, decrypt later” attacks",
+      "author": "Mike Shaver",
+      "publishedAt": "2026-12-03T18:00:07.000Z"
     }
   ],
-  "totalIndexed": 1233
+  "totalIndexed": 1234
 }

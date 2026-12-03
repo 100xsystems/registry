@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-02T14:44:57.631Z",
+  "updatedAt": "2026-12-03T19:11:39.852Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -719,7 +719,15 @@
       "summary": "Dmytro P works with one of those developers who clearly started life in C/C++, and has never quite adapted to languages like Java. How can I tell?\nWell, functions like this are a good hint:\n        private static int roundNextPow2(int x) {\n            x--;\n            x |= x >> 1;\n            x |=…",
       "author": "Remy Porter",
       "publishedAt": "2026-12-02T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/cleanup-in-the-breakroom",
+      "title": "Cleanup in the Breakroom",
+      "link": "https://thedailywtf.com/articles/cleanup-in-the-breakroom",
+      "summary": "Janet works for a smallish accounting firm, and that means that she's got the unenviable massively parallel hat situation. Janet whips up simple custom software to streamline operations, writes loads of scripts, and does network and desktop support. From time to time, she's even been called upon to…",
+      "author": "Remy Porter",
+      "publishedAt": "2026-12-03T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 89
+  "totalIndexed": 90
 }
