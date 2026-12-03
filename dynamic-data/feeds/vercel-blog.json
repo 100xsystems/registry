@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-02T20:20:22.992Z",
+  "updatedAt": "2026-12-03T23:57:28.331Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5618,7 +5618,55 @@
       "summary": "is now available on AI Gateway.SubQ Savant 1.4 from Subquadratic\nSubQ Savant 1.4 is a long-context reasoning model with a 4M-token context window, the largest on AI Gateway at launch and about twice the next largest.\nThat is enough to send a full codebase, a large contract set, or a long research…",
       "author": "Aayush Kapoor",
       "publishedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+      "title": "Vercel CDN adds cache bypass rules for frameworks",
+      "link": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+      "summary": "Frameworks can now add  rules that serve or bypass a cached page based on headers from the request, the cached response, or both. afterCacheBypass\nBypass rules are set through the , which frameworks can use to produce a Vercel deployment with platform features like Vercel Functions, routing, and…",
+      "author": "Steven Salat",
+      "publishedAt": "2026-12-03T18:08:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "title": "Builds now initialize up to 14s faster",
+      "link": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster",
+      "summary": "The slowest build cache restores dropped from seconds to milliseconds.\nThe gain carries into build initialization, the stretch between build start and the build command running. Across all plans that phase is now 2.3s faster on average, and 6.5s faster at P90. The improvement grows with build cache…",
+      "author": "Janos Szathmary",
+      "publishedAt": "2026-12-03T11:52:44.606Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+      "link": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "summary": "On December 2, the NSA  to accelerate industry-wide movement to post-quantum cryptography.issued guidance\nThe notice was published in response to recent advances in AI’s mathematical and cryptographic capabilities. U.S. agencies emphasized that there is no immediate, widespread threat today, and…",
+      "author": "Malte Ubl",
+      "publishedAt": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/ai-sdk-7-1",
+      "title": "AI SDK 7.1",
+      "link": "https://vercel.com/blog/ai-sdk-7-1",
+      "summary": "Today we are announcing the release of AI SDK 7.1.\nAI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large…",
+      "author": "Gregor Martynus",
+      "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+      "title": "MAI-Transcribe-2.5 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/mai-transcribe-2-5-now-available-on-ai-gateway",
+      "summary": "from Microsoft AI is now available on  for transcribing recorded audio.MAI-Transcribe-2.5AI Gateway\nIt processes an hour of audio in under six seconds across 65 languages, with speaker diarization for multi-speaker recordings such as meetings, interviews, and support calls, and support for up to…",
+      "author": "Kevin Dawkins",
+      "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+      "title": "MiniMax M4 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/minimax-m4-now-available-on-ai-gateway",
+      "summary": "is now available on AI Gateway. It is MiniMax's new flagship, an open-weight multimodal reasoning model for coding and computer-use agents.MiniMax M4\nCompared with earlier MiniMax models, M4 is a much larger model at 3T parameters and improves long-horizon coding. M4 also brings efficiency…",
+      "author": "Jerilyn Zheng",
+      "publishedAt": "2026-12-03T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 701
+  "totalIndexed": 707
 }

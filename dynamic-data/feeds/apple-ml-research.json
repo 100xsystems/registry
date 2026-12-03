@@ -8,7 +8,7 @@
     "ai",
     "research"
   ],
-  "updatedAt": "2026-12-03T19:11:27.663Z",
+  "updatedAt": "2026-12-03T23:57:24.202Z",
   "items": [
     {
       "guid": "environment-free",
@@ -513,7 +513,31 @@
       "summary": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested…",
       "author": null,
       "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "guid": "fastframes-video-generation",
+      "title": "FastFrames: Video Generation at Interactive Latency",
+      "link": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "summary": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast…",
+      "author": null,
+      "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "guid": "optimal-hypothesis-selection",
+      "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+      "link": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+      "summary": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent…",
+      "author": null,
+      "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "guid": "informative-point-selection",
+      "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+      "link": "https://machinelearning.apple.com/research/informative-point-selection",
+      "summary": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter. We study how to…",
+      "author": null,
+      "publishedAt": "2026-12-03T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 63
+  "totalIndexed": 66
 }

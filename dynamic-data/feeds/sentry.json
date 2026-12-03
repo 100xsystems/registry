@@ -8,7 +8,7 @@
     "debugging",
     "performance"
   ],
-  "updatedAt": "2026-12-02T01:49:24.199Z",
+  "updatedAt": "2026-12-03T23:57:24.399Z",
   "items": [
     {
       "guid": "https://blog.sentry.io/godot-dotnet-ga/",
@@ -545,7 +545,15 @@
       "summary": "Ad blockers drop Sentry requests. Here's how we rebuilt the JavaScript SDK tunnel with a DSN-derived path and runtime-level interception.",
       "author": null,
       "publishedAt": "2026-12-01T09:00:00.000Z"
+    },
+    {
+      "guid": "https://blog.sentry.io/python-sdk-3/",
+      "title": "Prettier API, better PII controls: Python SDK 3.0 is available",
+      "link": "https://blog.sentry.io/python-sdk-3/",
+      "summary": "Python SDK 3.0 replaces transactions with a span-only tracing API, streams spans by default, and swaps send_default_pii for per-category data controls.",
+      "author": null,
+      "publishedAt": "2026-12-03T09:00:00.000Z"
     }
   ],
-  "totalIndexed": 67
+  "totalIndexed": 68
 }
