@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-03T06:44:38.088Z",
+  "updatedAt": "2026-12-03T14:32:37.193Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4065,7 +4065,15 @@
       "summary": "A regular VACUUM removed the dead rows from my test table, but its total relation size was still 70 MB. I then used PostgreSQL 19's REPACK (CONCURRENTLY), which reduced it to 14 MB.\nThat result was part of my earlier PostgreSQL 19 feature tests. However, it left one question: what happens to reads…",
       "author": null,
       "publishedAt": "2026-12-02T21:45:32.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fm",
+      "title": "Jobin Augustine: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN – Part 3 – numbers, tuning and bugs",
+      "link": "https://postgr.es/p/9Fm",
+      "summary": "WAIT FOR LSN in PostgreSQL 19, a 3-part series\nPart 1: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN : Understand the benefits\nPart 2: Stop Fighting Synchronous Replication: Meet WAIT FOR LSN : A walkthrough for DBAs\nPart 3: WAIT FOR LSN under load: numbers, tuning and two bugs I found…",
+      "author": null,
+      "publishedAt": "2026-12-03T09:19:57.000Z"
     }
   ],
-  "totalIndexed": 507
+  "totalIndexed": 508
 }
