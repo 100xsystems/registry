@@ -1,84 +1,101 @@
-# YC Company Changes for 2026-12-02
+# YC Company Changes for 2026-12-03
 
-- Previous total: 6411
-- Current total: 6413
-- Added: 2
+- Previous total: 6413
+- Current total: 6414
+- Added: 1
 - Removed: 0
-- Updated: 15
+- Updated: 19
 
 
 ## Added Companies
 
-- [ProtoFlow AI](https://www.ycombinator.com/companies/protoflow-ai) (Winter 2027) — AI Native PCB Design. From prompt to verifiable output.
-- [AgentWeb](https://www.ycombinator.com/companies/agentweb) (Winter 2027) — we build reliable web infrastructure for agents
+- [Mogura](https://www.ycombinator.com/companies/mogura) (Fall 2026) — Get your product discovered and chosen by AI agents
 
 ## Updated Companies
 
-### [Midplane](https://www.ycombinator.com/companies/midplane)
+### [Taskade](https://www.ycombinator.com/companies/taskade)
 
-- `one_liner`: The safety layer between AI agents and your database → Every AI agent gets trusted answers from your databases.
-- `subindustry`: B2B -> Engineering, Product and Design → B2B -> Analytics
-- `tags`: Generative AI,B2B,Productivity,Data Engineering,AI → B2B,Productivity,Data Engineering,Data Visualization,AI
-- `industries`: B2B,Engineering, Product and Design → B2B,Analytics
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/6b44dce0d7c87c47de6b97a5c0517675320527da.png → https://bookface-images.s3.amazonaws.com/small_logos/708ca16f2dd5f9f61559248b40fbaa0c017aeb06.png
 
-### [Serra](https://www.ycombinator.com/companies/serra)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/de1a90717852abf9734482354e7229c962c19089.png → https://bookface-images.s3.amazonaws.com/small_logos/57d670fdbee5d76264df1f401a8df996bf2097ac.png
-- `one_liner`: Your 24/7 AI Recruiter → Your 24/7 AI Sourcer
-
-### [Promi](https://www.ycombinator.com/companies/promi)
-
-- `status`: Active → Inactive
-
-### [ReactWise](https://www.ycombinator.com/companies/reactwise)
-
-- `isHiring`: true → false
-
-### [YouShift](https://www.ycombinator.com/companies/youshift)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/5a22f1efd256331a2e5ea299a5c6ecd931817254.png → https://bookface-images.s3.amazonaws.com/small_logos/33c71c0b4529c06733661f59a368d4bdf8b58e60.png
-- `website`: https://www.you-shift.com/ → https://www.youshift.com/
-
-### [Wavedash](https://www.ycombinator.com/companies/wavedash)
-
-- `team_size`: 3 → 6
-
-### [Wafer](https://www.ycombinator.com/companies/wafer)
+### [Whatnot](https://www.ycombinator.com/companies/whatnot)
 
 - `stage`: Growth → Early
 
-### [Async](https://www.ycombinator.com/companies/withasync)
+### [Hyperdesk](https://www.ycombinator.com/companies/hyperdesk)
 
-- `one_liner`: AI agents that run businesses → 
-- `tags`: B2B,AI → B2B
+- `one_liner`: Improve performance marketing with your agents. → The ATS for humans and agents.
+- `tags`: SaaS,B2B,Marketing,AI → SaaS,B2B,HR Tech,AI
+
+### [Serra](https://www.ycombinator.com/companies/serra)
+
+- `status`: Active → Inactive
+
+### [Dench.com](https://www.ycombinator.com/companies/dench-com)
+
+- `one_liner`: Workspace for your AI Agents, Build any Workflow. → Find your next customers, run outreach, send gifts, keep deals moving
+- `tags`: Workflow Automation,Open Source,CRM,AI,AI Assistant → Customer Success,Sales,Marketing,CRM,AI
+
+### [Dimely](https://www.ycombinator.com/companies/dimely)
+
+- `team_size`: 3 → 4
+
+### [Luthor](https://www.ycombinator.com/companies/luthor)
+
+- `team_size`: 3 → 6
+
+### [Capy](https://www.ycombinator.com/companies/capy)
+
+- `one_liner`: The IDE for the parallel age → Agent swarms for your engineering team
+- `team_size`: 6 → 7
+- `regions`: United States of America,America / Canada → United States of America,America / Canada,Remote,Partly Remote
+
+### [Woz](https://www.ycombinator.com/companies/woz)
+
+- `isHiring`: true → false
+- `status`: Active → Acquired
+
+### [Digipals](https://www.ycombinator.com/companies/digipals)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a100705513555f60b674edacd7874b01e7bef2df.png → https://bookface-images.s3.amazonaws.com/small_logos/ef55b037fd7168ff25f303fcba82549f5d3255f6.png
 
 ### [Libra Robotics](https://www.ycombinator.com/companies/libra-robotics)
 
-- `one_liner`: The robot workforce for infrastructure of the AI era → Robot Deployment OS
+- `one_liner`: Robot Deployment OS → Robot Deployment Engine
 
-### [Minicor](https://www.ycombinator.com/companies/minicor)
+### [Atlia](https://www.ycombinator.com/companies/atlia)
 
-- `team_size`: 9 → 7
+- `isHiring`: false → true
 
-### [Financial Datasets](https://www.ycombinator.com/companies/financial-datasets)
+### [Zolvo](https://www.ycombinator.com/companies/zolvo)
 
-- `one_liner`: Connect your agents to the stock market  → Connect your agent to the stock market 
-- `team_size`: 1 → 0
+- `regions`: United States of America,America / Canada → United States of America,America / Canada,Remote,Partly Remote
 
-### [Synara](https://www.ycombinator.com/companies/synara)
+### [Silmaril](https://www.ycombinator.com/companies/silmaril)
 
-- `one_liner`: AI agents that watch every security camera and respond, 24/7 → AI agents for physical security and incident response.
-- `team_size`: 5 → 21
+- `one_liner`: Security for agents that self-improves → AI security that self-improves
 
-### [RouterPlus](https://www.ycombinator.com/companies/routerplus)
+### [Maquoketa Research](https://www.ycombinator.com/companies/maquoketa-research)
 
-- `all_locations`: Bengaluru, KA, India → San Francisco, CA, USA
-- `regions`: India,South Asia → United States of America,America / Canada
+- `all_locations`: San Francisco, CA, USA → Elk Grove Village, IL, USA
+- `one_liner`: Automated LiveOps for Game Studios → Smart glasses copilot for mechanics and pharmaceutical plants
 
-### [Nutation Research](https://www.ycombinator.com/companies/nutation-research)
+### [Zomma](https://www.ycombinator.com/companies/zomma)
 
-- `tags`: Sports Tech,Robotics,AR → Deep Learning,Machine Learning,Robotics,AI
+- `one_liner`: The AI BPO for financial servies, run by computer-use agents → Backtested AI Agents for Financial Services
+- `tags`: Robotic Process Automation,Finance,B2B,Workflow Automation,AI → Finance,B2B,Enterprise,AI,AI Assistant
 
-### [Cesara](https://www.ycombinator.com/companies/cesara)
+### [Plyxl](https://www.ycombinator.com/companies/plyxl)
 
-- `one_liner`: The world’s first agentic revenue cycle firm for health systems. → The world’s first agentic trust layer for health systems.
+- `all_locations`:  → San Francisco, CA, USA
+- `one_liner`: The custom ERP that builds itself → The fastest, most affordable way to get custom business software
+- `regions`: Unspecified → United States of America,America / Canada
+
+### [ChampionEffect](https://www.ycombinator.com/companies/championeffect)
+
+- `name`: ChampionEffect Inc. → ChampionEffect
+- `slug`: championeffect-inc → championeffect
+- `former_names`: ChampionEffect → ChampionEffect,ChampionEffect Inc.
+
+### [DataNode](https://www.ycombinator.com/companies/datanode)
+
+- `one_liner`: Structured products on prediction markets → Quantitative intelligence layer for event risk

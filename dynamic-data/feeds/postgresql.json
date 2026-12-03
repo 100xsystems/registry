@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-02T20:20:19.407Z",
+  "updatedAt": "2026-12-03T06:44:38.088Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4041,7 +4041,31 @@
       "summary": "Most teams treat OS patching as simple housekeeping. You apply the updates, reboot if needed, and move on. But on a PostgreSQL server, OS patching can also update database tools that were installed from the PostgreSQL package repository. When one of those tools has to talk to the same tool on…",
       "author": null,
       "publishedAt": "2026-12-02T15:53:43.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fj",
+      "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 2: SELECT expression INTO in PL/pgSQL",
+      "link": "https://postgr.es/p/9Fj",
+      "summary": "Read time: ~7 minutes\nIn PL/pgSQL, SELECT expr INTO v and v := expr do the same thing. Until PostgreSQL 19, one of them was about 5x slower.\nThis is Part 2 of my series on what’s new in PostgreSQL 19 for application developers. Part 1 covered INSERT … ON CONFLICT DO SELECT. [part1]\nThis one has no…",
+      "author": null,
+      "publishedAt": "2026-12-03T05:17:01.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fi",
+      "title": "Christophe Pettus: All Your GUCs in a Row: session_replication_role",
+      "link": "https://postgr.es/p/9Fi",
+      "summary": "session_replication_role = replica disables foreign keys and triggers—useful for replication, dangerous for bulk loads if you forget to validate constraints…\n\n(I consult on PostgreSQL through PGX Inc..)",
+      "author": null,
+      "publishedAt": "2026-12-03T02:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Fh",
+      "title": "Roxana-Maria Haidiner: PostgreSQL 19 REPACK (CONCURRENTLY): Does It Block Writes?",
+      "link": "https://postgr.es/p/9Fh",
+      "summary": "A regular VACUUM removed the dead rows from my test table, but its total relation size was still 70 MB. I then used PostgreSQL 19's REPACK (CONCURRENTLY), which reduced it to 14 MB.\nThat result was part of my earlier PostgreSQL 19 feature tests. However, it left one question: what happens to reads…",
+      "author": null,
+      "publishedAt": "2026-12-02T21:45:32.000Z"
     }
   ],
-  "totalIndexed": 504
+  "totalIndexed": 507
 }
