@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-03T23:57:28.331Z",
+  "updatedAt": "2026-12-04T20:21:40.616Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5666,7 +5666,23 @@
       "summary": "is now available on AI Gateway. It is MiniMax's new flagship, an open-weight multimodal reasoning model for coding and computer-use agents.MiniMax M4\nCompared with earlier MiniMax models, M4 is a much larger model at 3T parameters and improves long-horizon coding. M4 also brings efficiency…",
       "author": "Jerilyn Zheng",
       "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+      "title": "Elastic build machines can now select a 14 vCPU machine",
+      "link": "https://vercel.com/changelog/elastic-build-machines-can-now-select-a-14-vcpu-machine",
+      "summary": "are no longer limited to the fixed .Elastic build machinesStandard, Enhanced, and Turbo machine types\nPreviously, Elastic selected from those three sizes (4, 8, or 30 vCPUs). Elastic can now also select a machine with 14 vCPUs and 28 GB of memory. This lets Elastic fit each workload more closely to…",
+      "author": "Mehul Kar",
+      "publishedAt": "2026-12-04T18:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+      "title": "Vercel CLI supports OIDC token exchange",
+      "link": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+      "summary": "You can now exchange OIDC tokens from trusted workloads, including , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs).GitHub workflows\nYour team's OIDC policies control what…",
+      "author": "Mark Roberts",
+      "publishedAt": "2026-12-04T14:50:00.000Z"
     }
   ],
-  "totalIndexed": 707
+  "totalIndexed": 709
 }

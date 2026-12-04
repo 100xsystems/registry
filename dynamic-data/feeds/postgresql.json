@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-04T13:17:35.323Z",
+  "updatedAt": "2026-12-04T20:21:33.396Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4121,7 +4121,23 @@
       "summary": "PostgreSQL's clock sweep algorithm decides what pages to evict from shared buffers, but the machinery matters more than the number.\n\n(I consult on PostgreSQL through PGX Inc..)",
       "author": null,
       "publishedAt": "2026-12-04T02:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9FH",
+      "title": "Kiran Sabne: AWS RDS Proxy Session Pinning: How SET, Prepared Statements, and Advisory Locks Reduce Connection Reuse",
+      "link": "https://postgr.es/p/9FH",
+      "summary": "If database connections jump after a deploy while query execution times stay flat, check whether RDS Proxy can still reuse its backends. A client normally borrows a backend for a transaction. When the proxy detects session state that must persist, it reserves that backend for the client until the…",
+      "author": null,
+      "publishedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9FI",
+      "title": "Anne-Laure Michel: Capitole du Libre 2026: how to enjoy an event while caring for a booth?",
+      "link": "https://postgr.es/p/9FI",
+      "summary": "Capitole du Libre 2026: how to enjoy an event while caring for a booth?\nThe Capitole du Libre is an institution within the French Free Software community. It’s one of the biggest events for free software enthusiasts, by free software enthusiasts, along with JDLL (Journée du Logiciel Libre/Day of…",
+      "author": null,
+      "publishedAt": "2026-12-04T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 514
+  "totalIndexed": 516
 }

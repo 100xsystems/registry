@@ -1,22 +1,264 @@
 {
   "date": "2026-12-04",
-  "fetchedAt": "2026-12-04T14:34:52.915Z",
+  "fetchedAt": "2026-12-04T20:21:46.669Z",
   "previousCount": 6415,
   "currentCount": 6415,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 29586,
-      "name": "Glasskube",
-      "slug": "glasskube",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/glasskube",
+      "id": 12661,
+      "name": "Rutter",
+      "slug": "rutter",
+      "batch": "Summer 2019",
+      "url": "https://www.ycombinator.com/companies/rutter",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        },
+        {
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
+        },
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 24082,
+      "name": "BLUUMBIO",
+      "slug": "bluumbio",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/bluumbio",
       "changes": [
         {
           "field": "team_size",
-          "before": 3,
-          "after": 4
+          "before": 4,
+          "after": 5
+        },
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27164,
+      "name": "autone",
+      "slug": "autone",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/autone",
+      "changes": [
+        {
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
+        },
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 27671,
+      "name": "Miracle",
+      "slug": "miracle",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/miracle",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 28072,
+      "name": "Hyperdesk",
+      "slug": "hyperdesk",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/hyperdesk",
+      "changes": [
+        {
+          "field": "subindustry",
+          "before": "B2B",
+          "after": "B2B -> Human Resources"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "SaaS",
+            "B2B",
+            "HR Tech",
+            "AI"
+          ],
+          "after": [
+            "SaaS",
+            "B2B",
+            "Recruiting",
+            "HR Tech"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "B2B",
+            "Human Resources"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28890,
+      "name": "Decoda Health",
+      "slug": "decoda-health",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/decoda-health",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 29522,
+      "name": "Marr Labs",
+      "slug": "marr-labs",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/marr-labs",
+      "changes": [
+        {
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
+        }
+      ]
+    },
+    {
+      "id": 30406,
+      "name": "BitBoard",
+      "slug": "bitboard",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/bitboard",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Let your agent build dashboards and reporting.",
+          "after": "AI agents for healthcare operations."
+        },
+        {
+          "field": "industry",
+          "before": "B2B",
+          "after": "Healthcare"
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B -> Analytics",
+          "after": "Healthcare -> Healthcare IT"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "B2B",
+            "Analytics",
+            "Data Visualization",
+            "AI"
+          ],
+          "after": [
+            "Healthcare",
+            "Healthcare IT",
+            "Operations",
+            "AI"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B",
+            "Analytics"
+          ],
+          "after": [
+            "Healthcare",
+            "Healthcare IT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31418,
+      "name": "Taiga",
+      "slug": "taiga",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/taiga",
+      "changes": [
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31570,
+      "name": "Rindler",
+      "slug": "rindler",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/rindler",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The IDE for Tokenmaxxers",
+          "after": "A desktop app for running Claude Code and Codex side by side"
+        }
+      ]
+    },
+    {
+      "id": 33806,
+      "name": "Experiential Labs",
+      "slug": "experiential-labs",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/experiential-labs",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     }

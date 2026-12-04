@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T14:34:52.916Z",
+  "fetchedAt": "2026-12-04T20:21:46.670Z",
   "count": 6415,
   "companies": [
     {
@@ -7643,7 +7643,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/eb3360232518f9f10f99304c3165d5fec5b2b437.png",
       "website": "https://www.asakana.co/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at our first customer, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies. cMRR growing 41% WoW.",
+      "long_description": "Founded by an ex-seafood distributor and ex-McKinsey, and an 8-year Google AI engineer who built Gemini's web agents.\r\nRestaurants send orders to food distributors by email, text, and WeChat. Someone at the distributor retypes them into the ERP. Asakana does that entry instead. Live at one of our customers, saving 95% of order entry time per order. Its $4B parent group is now rolling Asakana out across its companies, and a top 20 US food distributor signed its first of 15 branches.",
       "one_liner": "Back-office automation for food distributors, no behavior change",
       "team_size": 4,
       "highlight_black": false,
@@ -10054,7 +10054,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Summer 2026",
       "status": "Active",
@@ -19525,8 +19525,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ba85eb3919f954ce9bf661f9b9ee195327c93ceb.png",
       "website": "https://maxxwell.dev",
       "all_locations": "Boston, MA, USA",
-      "long_description": "We build Maxxwell, a desktop app for people who run several coding agents at once.\r\n\r\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\r\n\r\nMaxxwell puts every session in one window and marks each one working, idle, or waiting on you. On top of that sits an orchestrator, a real coding-agent session of its own that reads the others and reports back. You talk to it instead of to twelve terminals. It tells you what landed, what it decided for you, and what actually needs your call.\r\n\r\nEvery worker is your own tool, unmodified. Claude Code, Codex and Cursor Agent run in real terminal sessions you can attach to and take over at any point",
-      "one_liner": "The IDE for Tokenmaxxers",
+      "long_description": "We build Maxxwell, a desktop app for developers who run more than one coding agent.\n\nPast two or three sessions, you become the bottleneck. Every session asks you something, most of it small, and you spend the day answering instead of deciding. It is also hard to tell which sessions are making progress, which are stuck on something trivial, and which have quietly started building the wrong thing.\n\nMaxxwell is for running your Claude Code and Codex sessions side by side on your own machine. No Maxxwell account is needed. Free. You pay your model provider directly.\n\nIt is early access. The latest build is at maxxwell.dev.",
+      "one_liner": "A desktop app for running Claude Code and Codex side by side",
       "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -24556,9 +24556,7 @@
       ],
       "regions": [
         "United States of America",
-        "America / Canada",
-        "Remote",
-        "Partly Remote"
+        "America / Canada"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -56884,19 +56882,19 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/74d921a27f5f4254a29834c03d8bfeb6cd8b878c.png",
       "website": "https://bitboard.work",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Data analysis with AI agents is great until you realize you want to set up a recurring report or collaborate with your team. We built an agent-first workbook so you don’t have to roll your own dashboards or fumble around in a rigid BI tool.\r\n\r\nConnect your agent of choice to BitBoard and it can generate connected charts, SQL, code, and commentary in a notebook-style UI you can share with your team.",
-      "one_liner": "Let your agent build dashboards and reporting.",
+      "long_description": "BitBoard builds AI agents for healthcare operations.",
+      "one_liner": "AI agents for healthcare operations.",
       "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
-      "industry": "B2B",
-      "subindustry": "B2B -> Analytics",
+      "industry": "Healthcare",
+      "subindustry": "Healthcare -> Healthcare IT",
       "launched_at": 1746992332,
       "tags": [
-        "B2B",
-        "Analytics",
-        "Data Visualization",
+        "Healthcare",
+        "Healthcare IT",
+        "Operations",
         "AI"
       ],
       "tags_highlighted": [],
@@ -56906,8 +56904,8 @@
       "batch": "Spring 2025",
       "status": "Active",
       "industries": [
-        "B2B",
-        "Analytics"
+        "Healthcare",
+        "Healthcare IT"
       ],
       "regions": [
         "United States of America",
@@ -80259,7 +80257,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Winter 2024",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "B2B"
       ],
@@ -97769,7 +97767,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Summer 2023",
       "status": "Active",
@@ -105398,13 +105396,13 @@
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "B2B",
-      "subindustry": "B2B",
+      "subindustry": "B2B -> Human Resources",
       "launched_at": 1671041398,
       "tags": [
         "SaaS",
         "B2B",
-        "HR Tech",
-        "AI"
+        "Recruiting",
+        "HR Tech"
       ],
       "tags_highlighted": [],
       "top_company": false,
@@ -105413,7 +105411,8 @@
       "batch": "Winter 2023",
       "status": "Active",
       "industries": [
-        "B2B"
+        "B2B",
+        "Human Resources"
       ],
       "regions": [
         "United States of America",
@@ -113886,7 +113885,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Winter 2023",
       "status": "Active",
@@ -116411,7 +116410,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2022",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "B2B",
         "Retail"
@@ -116422,7 +116421,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -157922,9 +157921,9 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6ab459fbbd7388fc0c0bce2a0543bcf07bd6fdc4.png",
       "website": "http://www.bluumbio.com",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. We then make these enzymes work better in the lab and come up with develop new applications for these technologies.",
+      "long_description": "Our mission\r\n\r\n-To ensure current and future generations have access to clean soil, water & air.\r\n\r\n-To protect and restore earth's beautiful and diverse ecosystems.\r\n\r\n-To undo the harm of industrial activity on the planet and ensure future industrial activities are more sustainable.\r\n\r\nOur research\r\n\r\n-We develop new bio-based solutions that break down and remove toxic chemicals from the environment.  We also develop bioreactor based solutions which remove toxins from industrial production pipelines, ensuring contaminants are never released into the environment.\r\n\r\n-To do this, we've partnered with Nature. Specifically, we have harnessed the power of one of Nature's smallest but most powerful technologies: enzymes. Enzymes are everywhere. They break down the food in your stomach, remove dirt from your clothes, and make our beer. At BluumBio, we look for enzymes found in bacteria, algae, plants and other living organisms that naturally degrade toxic chemicals. ",
       "one_liner": "We make bacteria and plants that clean up pollution.",
-      "team_size": 4,
+      "team_size": 5,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -157937,7 +157936,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Summer 2021",
       "status": "Active",
@@ -157947,7 +157946,9 @@
       ],
       "regions": [
         "United States of America",
-        "America / Canada"
+        "America / Canada",
+        "Remote",
+        "Partly Remote"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -200623,10 +200624,10 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2019",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "B2B",
         "Engineering, Product and Design"
@@ -200637,7 +200638,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
