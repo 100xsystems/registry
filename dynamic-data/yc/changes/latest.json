@@ -1,11 +1,79 @@
 {
-  "date": "2026-12-03",
-  "fetchedAt": "2026-12-03T19:11:43.505Z",
+  "date": "2026-12-04",
+  "fetchedAt": "2026-12-04T13:17:50.413Z",
   "previousCount": 6414,
-  "currentCount": 6414,
-  "added": [],
+  "currentCount": 6415,
+  "added": [
+    {
+      "id": 858,
+      "name": "Posthaven",
+      "slug": "posthaven",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/dadfd893cb8a2bb5204d99ca26213f9c31bc5378.png",
+      "website": "http://posthaven.com",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Posthaven is a importer for your Posterous blogs. The service costs $5 per month. Posterous is shutting down on April 30th.",
+      "one_liner": "Blog site.",
+      "team_size": 2,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "Consumer",
+      "subindustry": "Consumer -> Content",
+      "launched_at": 1422400269,
+      "tags": [],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2013",
+      "status": "Active",
+      "industries": [
+        "Consumer",
+        "Content"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/posthaven"
+    }
+  ],
   "removed": [],
   "updated": [
+    {
+      "id": 1690,
+      "name": "Goodcover",
+      "slug": "goodcover",
+      "batch": "Summer 2017",
+      "url": "https://www.ycombinator.com/companies/goodcover",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 1,
+          "after": 3
+        }
+      ]
+    },
+    {
+      "id": 13479,
+      "name": "SOMATIC",
+      "slug": "somatic",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/somatic",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Miami Beach, FL, USA",
+          "after": "New York City, NY, USA"
+        }
+      ]
+    },
     {
       "id": 22091,
       "name": "Supabase",
@@ -15,88 +83,89 @@
       "changes": [
         {
           "field": "stage",
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 25680,
-      "name": "Cotera",
-      "slug": "cotera",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/cotera",
+      "id": 22217,
+      "name": "Mobius Materials",
+      "slug": "mobius-materials",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/mobius-materials",
       "changes": [
         {
           "field": "isHiring",
-          "before": true,
-          "after": false
+          "before": false,
+          "after": true
         }
       ]
     },
     {
-      "id": 26033,
-      "name": "Heptabase",
-      "slug": "heptabase",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/heptabase",
+      "id": 23531,
+      "name": "Authologic",
+      "slug": "authologic",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/authologic",
       "changes": [
         {
-          "field": "all_locations",
-          "before": "Manchester, England, United Kingdom; Remote",
-          "after": "Taipei, Taiwan; Remote"
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 23950,
+      "name": "Pipekit",
+      "slug": "pipekit",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/pipekit",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Pipekit scales data & CI pipelines for enterprises",
+          "after": "Pipekit scales data & AI pipelines for enterprises"
         },
         {
-          "field": "regions",
+          "field": "tags",
           "before": [
-            "United Kingdom",
-            "Europe",
-            "Remote",
-            "Fully Remote"
+            "Developer Tools",
+            "Open Source",
+            "Data Engineering",
+            "DevOps"
           ],
           "after": [
-            "Taiwan",
-            "East Asia",
-            "Remote",
-            "Fully Remote"
+            "AIOps",
+            "Developer Tools",
+            "Open Source",
+            "Data Engineering",
+            "DevOps"
           ]
         }
       ]
     },
     {
-      "id": 26727,
-      "name": "Moneco",
-      "slug": "moneco",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/moneco",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Neobank for African migrants in Europe",
-          "after": "Neobank for Francophone Africa "
-        }
-      ]
-    },
-    {
-      "id": 27671,
-      "name": "Miracle",
-      "slug": "miracle",
+      "id": 28416,
+      "name": "Pierre",
+      "slug": "pierre",
       "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/miracle",
+      "url": "https://www.ycombinator.com/companies/pierre",
       "changes": [
         {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
         }
       ]
     },
     {
-      "id": 28890,
-      "name": "Decoda Health",
-      "slug": "decoda-health",
+      "id": 29087,
+      "name": "ParadeDB",
+      "slug": "paradedb",
       "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/decoda-health",
+      "url": "https://www.ycombinator.com/companies/paradedb",
       "changes": [
         {
           "field": "isHiring",
@@ -106,63 +175,125 @@
       ]
     },
     {
-      "id": 29284,
-      "name": "AveryIQ",
-      "slug": "averyiq",
+      "id": 29423,
+      "name": "Triply",
+      "slug": "triply",
       "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/averyiq",
+      "url": "https://www.ycombinator.com/companies/triply",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "AI Copilot for Property Managers and Landlords",
-          "after": "Automating the busy work for real estate agents"
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/a50be8732ac92931d91e10a75379eb7b6b844ab1.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/35d3c4f0f1bcc38eee3a66703e4dd59d705fad9f.png"
         },
         {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 29368,
-      "name": "CodeAnt AI",
-      "slug": "codeant-ai",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/codeant-ai",
-      "changes": [
+          "field": "website",
+          "before": "https://business.triply.co/",
+          "after": "https://triply.co/"
+        },
         {
           "field": "one_liner",
-          "before": "Autonomous offensive and defensive cybersecurity platform",
-          "after": "All-in-one AI security platform: pentesting, code, cloud and network"
+          "before": "Operating system for travel businesses in Africa with embedded finance",
+          "after": "AI can plan the trip. Triply is the infra that books and pays for it."
         },
         {
           "field": "team_size",
-          "before": 25,
-          "after": 30
+          "before": 18,
+          "after": 40
         }
       ]
     },
     {
-      "id": 30871,
-      "name": "Evie",
-      "slug": "evie",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/evie",
+      "id": 30228,
+      "name": "Weave",
+      "slug": "weave-3",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/weave-3",
       "changes": [
         {
           "field": "one_liner",
-          "before": "TikTok for Sports Betting",
-          "after": "Autopilot for Prediction Markets"
+          "before": "AI to understand and then route engineering work",
+          "after": "Weave builds models to observe and route token spend for engineering."
+        },
+        {
+          "field": "team_size",
+          "before": 16,
+          "after": 20
         }
       ]
     },
     {
-      "id": 30917,
-      "name": "Bravi",
-      "slug": "bravi",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/bravi",
+      "id": 30362,
+      "name": "Ambral",
+      "slug": "ambral",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/ambral",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI for account management and customer success",
+          "after": "Evaluate, fine-tune, and serve AI models on your workloads."
+        },
+        {
+          "field": "team_size",
+          "before": 4,
+          "after": 5
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B -> Sales",
+          "after": "B2B -> Engineering, Product and Design"
+        },
+        {
+          "field": "tags",
+          "before": [],
+          "after": [
+            "Developer Tools",
+            "Machine Learning",
+            "Open Source",
+            "AI"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B",
+            "Sales"
+          ],
+          "after": [
+            "B2B",
+            "Engineering, Product and Design"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30469,
+      "name": "HABIT Labs",
+      "slug": "habit",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/habit",
+      "changes": [
+        {
+          "field": "name",
+          "before": "HABIT",
+          "after": "HABIT Labs"
+        },
+        {
+          "field": "former_names",
+          "before": [],
+          "after": [
+            "HABIT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30554,
+      "name": "Bond",
+      "slug": "bond",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/bond",
       "changes": [
         {
           "field": "isHiring",
@@ -172,21 +303,234 @@
       ]
     },
     {
-      "id": 31478,
-      "name": "Silmaril",
-      "slug": "silmaril",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/silmaril",
+      "id": 30807,
+      "name": "Paloma",
+      "slug": "paloma",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/paloma",
       "changes": [
         {
           "field": "website",
-          "before": "https://silmaril.dev",
-          "after": "https://silmaril.security"
+          "before": "https://getpaloma.ai/",
+          "after": "https://paloma.here/"
+        }
+      ]
+    },
+    {
+      "id": 31126,
+      "name": "Palus Finance",
+      "slug": "palus-finance",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/palus-finance",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Your startup's financial advisor",
+          "after": "Double your accounting firm's advisory capacity with AI"
+        }
+      ]
+    },
+    {
+      "id": 31128,
+      "name": "Cumulus Labs",
+      "slug": "cumulus-labs",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/cumulus-labs",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 31268,
+      "name": "Cova",
+      "slug": "cova",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/cova",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/a88cf729487706988d23e57fa307a54ba446b835.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png"
+        }
+      ]
+    },
+    {
+      "id": 31341,
+      "name": "Most Robotic",
+      "slug": "most-robotic",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/most-robotic",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Research lab building the most robotic household in the world",
+          "after": "Robotics research lab"
         },
         {
           "field": "team_size",
           "before": 2,
-          "after": 4
+          "after": 1
+        }
+      ]
+    },
+    {
+      "id": 31440,
+      "name": "AGI Deployment Company",
+      "slug": "agi-deployment-company",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/agi-deployment-company",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Diffusing AI into critical industries",
+          "after": "Diffusing AI into healthcare"
+        }
+      ]
+    },
+    {
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/fedfb6d1806b1f0a84bd80e3c1f0409e97465f02.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/612c81cbcb458b2889995999f344e54e5f6cc30d.png"
+        }
+      ]
+    },
+    {
+      "id": 31458,
+      "name": "Reason",
+      "slug": "reason",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/reason",
+      "changes": [
+        {
+          "field": "name",
+          "before": "Folsom AI",
+          "after": "Reason"
+        },
+        {
+          "field": "slug",
+          "before": "folsom-ai",
+          "after": "reason"
+        },
+        {
+          "field": "former_names",
+          "before": [
+            "EasyClaw",
+            "Ara",
+            "Reason Machines"
+          ],
+          "after": [
+            "EasyClaw",
+            "Ara",
+            "Reason Machines",
+            "Folsom AI"
+          ]
+        },
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/4c35f227e90639fab12e75d9c7fc67a215c3fd64.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/80ac9348b9d9b90ddf5f16dfc542f3dd101c2985.png"
+        },
+        {
+          "field": "website",
+          "before": "https://folsom.ai",
+          "after": "https://reason.bot"
+        },
+        {
+          "field": "one_liner",
+          "before": "Folsom is world's most effective agent on cost per task",
+          "after": "Reason is world's most effective agent on cost per task"
+        }
+      ]
+    },
+    {
+      "id": 32319,
+      "name": "Tarifflo Inc.",
+      "slug": "tarifflo-inc",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/tarifflo-inc",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Supply chain compliance and cost savings",
+          "after": "API-first ABI customs software for brokers, importers and AI agents"
+        }
+      ]
+    },
+    {
+      "id": 33012,
+      "name": "Cosmic Robotics",
+      "slug": "cosmic-robotics",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/cosmic-robotics",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 39117,
+      "name": "Godpack",
+      "slug": "godpack",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/godpack",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The marketplace for internet culture.",
+          "after": "Internet money."
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Marketplace",
+            "Consumer",
+            "Trading"
+          ],
+          "after": [
+            "Consumer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41229,
+      "name": "Colony",
+      "slug": "colony",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/colony",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 42087,
+      "name": "DataNode",
+      "slug": "datanode",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/datanode",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Quantitative intelligence layer for event risk",
+          "after": "Quant models for the physical world"
         }
       ]
     }

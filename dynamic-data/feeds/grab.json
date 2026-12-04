@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-25T07:13:52.740Z",
+  "updatedAt": "2026-12-04T13:17:45.848Z",
   "items": [
     {
       "guid": "https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale",
@@ -175,7 +175,15 @@
       "summary": "Introduction\nGrab runs marketplaces where many important decisions unfold over time, rather than as one-step predictions. Mobility systems need to anticipate how taxi demand and driver supply may evolve across locations and time windows. Food systems need to plan around changing order traffic,…",
       "author": null,
       "publishedAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "guid": "https://engineering.grab.com/art-of-sending-less",
+      "title": "The art of sending less: reducing mobile API payloads without breaking clients",
+      "link": "https://engineering.grab.com/art-of-sending-less",
+      "summary": "Introduction\nWe handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: how much data were we sending more than once?\nIn some merchant-menu responses, multiple items shared…",
+      "author": null,
+      "publishedAt": "2026-12-05T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 21
+  "totalIndexed": 22
 }
