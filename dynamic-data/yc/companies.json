@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T06:18:02.971Z",
+  "fetchedAt": "2026-12-05T15:25:28.284Z",
   "count": 6415,
   "companies": [
     {
@@ -345,15 +345,17 @@
     },
     {
       "id": 42090,
-      "name": "Clusy Inc.",
-      "slug": "clusy-inc",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
+      "name": "Fluid",
+      "slug": "fluid",
+      "former_names": [
+        "Clusy Inc."
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png",
       "website": "https://fluid.sh/",
       "all_locations": "San Francisco, CA, USA",
       "long_description": "",
-      "one_liner": "Portable, stateful compute for AI training",
-      "team_size": 0,
+      "one_liner": "Portable, stateful compute for AI workloads",
+      "team_size": 3,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -383,7 +385,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/clusy-inc"
+      "url": "https://www.ycombinator.com/companies/fluid"
     },
     {
       "id": 42087,
@@ -5958,7 +5960,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/15a7e2a5caa04595d7620cd8161f3b2cffd00a51.png",
       "website": "https://primordiant.com",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "We are building autonomous labs staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting.",
+      "long_description": "Primordiant builds and runs autonomous laboratories staffed by general-purpose robot scientists: systems that unite scientific reasoning and physical action to iterate toward discovery by observing, hypothesizing and experimenting.",
       "one_liner": "Autonomous labs run by AI and robot scientists, available as an API.",
       "team_size": 3,
       "highlight_black": false,
@@ -25884,14 +25886,18 @@
       "all_locations": "San Francisco, CA, USA",
       "long_description": "Coding agents in the cloud don't work for majority of teams who require native capabilities; they lack XCode for iOS, Emulator for Android, Unity for game development teams. We are on a mission to cloudify every local development utility so that regardless of where it runs, your agent can compose an ideal set of capabilities on the fly so you don't need to run it on your laptop.\r\n\r\nToday, we provide remote services such as XCode, iOS & Android simulators to enable coding agents running in any sandbox to be able to build and iterate over mobile apps, too.\r\n\r\nReplit, Rork, Momentic, Minitap and more agent companies have built mobile development and testing experiences on Limrun platform. Coconote (Quizlet), SorceJobs (W25) and more companies with mobile apps use Limrun with their cloud agents, merging PRs without having to check out the code locally.",
       "one_liner": "Extend cloud sandboxes with iOS, Android and more",
-      "team_size": 1,
+      "team_size": 8,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "B2B",
       "subindustry": "B2B -> Infrastructure",
       "launched_at": 1779230895,
-      "tags": [],
+      "tags": [
+        "Cloud Computing",
+        "Infrastructure",
+        "AI"
+      ],
       "tags_highlighted": [],
       "top_company": false,
       "isHiring": true,
@@ -28596,16 +28602,20 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/af2182548989fa235c8008d9a0adbb85f447cb83.png",
       "website": "https://usepolymorph.com/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Team has extensive startup, AI, and math backgrounds: \r\n- founding engineer at a unicorn\r\n- ML infrastructure @ Scale AI (inference), AWS Bedrock (fine-tuning)\r\n- ads engineering @ Meta & Twitch\r\n- IMO & IOI medalists",
-      "one_liner": "Building secure polymorphic apps",
+      "long_description": "Security teams today spend significant engineering resources adapting generic, legacy security SaaS to their environments. Polymorph flips that model with a security platform built from the ground up to adapt to each customer.\r\n\r\nTeam has extensive security, AI, and math backgrounds: \r\n- founding engineer at Semgrep (SAST vendor to Salesforce, Lyft, Trail of Bits)\r\n- top 3 contributor at both Semgrep and Aikido Security's open-source SAST projects\r\n- TL at Opal Security (IGA vendor to Cloudflare, Databricks, Faire)\r\n- ML infrastructure @ Scale AI (inference)\r\n- IMO & IOI medalists",
+      "one_liner": "Self-Deploying Custom Security Tooling and Agent Platform",
       "team_size": 4,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "B2B",
-      "subindustry": "B2B",
+      "subindustry": "B2B -> Security",
       "launched_at": 1771290879,
-      "tags": [],
+      "tags": [
+        "Security Orchestration, Automation and Response (SOAR)",
+        "Cybersecurity",
+        "Infrastructure"
+      ],
       "tags_highlighted": [],
       "top_company": false,
       "isHiring": false,
@@ -28613,7 +28623,8 @@
       "batch": "Winter 2026",
       "status": "Active",
       "industries": [
-        "B2B"
+        "B2B",
+        "Security"
       ],
       "regions": [
         "United States of America",
@@ -99744,7 +99755,7 @@
         "Germany",
         "Europe"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -116424,7 +116435,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -144233,7 +144244,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -194792,7 +194803,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -200643,7 +200654,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -207651,7 +207662,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Winter 2019",
       "status": "Active",

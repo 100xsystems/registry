@@ -1,60 +1,194 @@
 {
   "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T06:18:02.969Z",
+  "fetchedAt": "2026-12-05T15:25:28.283Z",
   "previousCount": 6415,
   "currentCount": 6415,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 31260,
-      "name": "Copperlane",
-      "slug": "copperlane",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/copperlane",
+      "id": 12242,
+      "name": "AccioJob",
+      "slug": "acciojob",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/acciojob",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f6c74fb63a006045b5124e1949931ca658a4aafd.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0ae7cb47cf482b475cfbdace70f9b4bccc53fc4e.png"
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 12661,
+      "name": "Rutter",
+      "slug": "rutter",
+      "batch": "Summer 2019",
+      "url": "https://www.ycombinator.com/companies/rutter",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 13121,
+      "name": "Handoff",
+      "slug": "handoff",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/handoff",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 24893,
+      "name": "Exa",
+      "slug": "exa",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/exa",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 27164,
+      "name": "autone",
+      "slug": "autone",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/autone",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 28824,
+      "name": "Lio (formerly askLio)",
+      "slug": "lio",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/lio",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 31275,
+      "name": "Polymorph",
+      "slug": "polymorph",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/polymorph",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Building secure polymorphic apps",
+          "after": "Self-Deploying Custom Security Tooling and Agent Platform"
         },
         {
-          "field": "team_size",
-          "before": 3,
-          "after": 4
+          "field": "subindustry",
+          "before": "B2B",
+          "after": "B2B -> Security"
         },
         {
           "field": "tags",
           "before": [],
           "after": [
-            "Fintech",
-            "Lending",
-            "AI Assistant"
+            "Security Orchestration, Automation and Response (SOAR)",
+            "Cybersecurity",
+            "Infrastructure"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B"
+          ],
+          "after": [
+            "B2B",
+            "Security"
           ]
         }
       ]
     },
     {
-      "id": 37237,
-      "name": "Elithia",
-      "slug": "elithia",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/elithia",
+      "id": 31377,
+      "name": "Limrun",
+      "slug": "limrun",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/limrun",
       "changes": [
         {
-          "field": "subindustry",
-          "before": "B2B -> Legal",
-          "after": "B2B"
+          "field": "team_size",
+          "before": 1,
+          "after": 8
         },
         {
-          "field": "industries",
-          "before": [
-            "B2B",
-            "Legal"
-          ],
+          "field": "tags",
+          "before": [],
           "after": [
-            "B2B"
+            "Cloud Computing",
+            "Infrastructure",
+            "AI"
           ]
+        }
+      ]
+    },
+    {
+      "id": 42090,
+      "name": "Fluid",
+      "slug": "fluid",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/fluid",
+      "changes": [
+        {
+          "field": "name",
+          "before": "Clusy Inc.",
+          "after": "Fluid"
+        },
+        {
+          "field": "slug",
+          "before": "clusy-inc",
+          "after": "fluid"
+        },
+        {
+          "field": "former_names",
+          "before": [],
+          "after": [
+            "Clusy Inc."
+          ]
+        },
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png"
+        },
+        {
+          "field": "one_liner",
+          "before": "Portable, stateful compute for AI training",
+          "after": "Portable, stateful compute for AI workloads"
+        },
+        {
+          "field": "team_size",
+          "before": 0,
+          "after": 3
         }
       ]
     }
