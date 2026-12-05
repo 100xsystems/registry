@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-04T20:21:40.616Z",
+  "updatedAt": "2026-12-05T00:25:52.693Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5682,7 +5682,15 @@
       "summary": "You can now exchange OIDC tokens from trusted workloads, including , for short-lived Vercel CLI access tokens. This is known as Workload Identity Federation (WIF), and it's a more secure alternative to long-lived Personal Access Tokens (PATs).GitHub workflows\nYour team's OIDC policies control what…",
       "author": "Mark Roberts",
       "publishedAt": "2026-12-04T14:50:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "title": "Vercel Drives now supports named snapshots",
+      "link": "https://vercel.com/changelog/vercel-drives-now-supports-named-snapshots",
+      "summary": "You can now create named snapshots of a . Each one is a read-only copy of the drive's contents at the moment you create it. Later writes to the drive don't change it. You can mount the snapshot in multiple sandboxes at once, or fork it into a new writable drive to continue from that point.Vercel…",
+      "author": "Tom Lienard",
+      "publishedAt": "2026-12-04T20:00:00.000Z"
     }
   ],
-  "totalIndexed": 709
+  "totalIndexed": 710
 }

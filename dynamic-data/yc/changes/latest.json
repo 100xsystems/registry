@@ -1,28 +1,46 @@
 {
-  "date": "2026-12-04",
-  "fetchedAt": "2026-12-04T20:21:46.669Z",
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T00:25:59.394Z",
   "previousCount": 6415,
   "currentCount": 6415,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 12661,
-      "name": "Rutter",
-      "slug": "rutter",
-      "batch": "Summer 2019",
-      "url": "https://www.ycombinator.com/companies/rutter",
+      "id": 808,
+      "name": "eBrandvalue",
+      "slug": "ebrandvalue",
+      "batch": "Winter 2015",
+      "url": "https://www.ycombinator.com/companies/ebrandvalue",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        },
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b7687a266acc1565f2404a9e6053b41025b988e9.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/41a94a4168bf63b028bc2035d751975b246395e8.png"
+        }
+      ]
+    },
+    {
+      "id": 13332,
+      "name": "PostEra",
+      "slug": "postera",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/postera",
+      "changes": [
         {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        },
+          "field": "one_liner",
+          "before": "Medicinal Chemistry powered by Machine Learning",
+          "after": "PostEra is building an AI-first biotech. We use Proton, our AI…"
+        }
+      ]
+    },
+    {
+      "id": 24893,
+      "name": "Exa",
+      "slug": "exa",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/exa",
+      "changes": [
         {
           "field": "stage",
           "before": "Growth",
@@ -31,234 +49,102 @@
       ]
     },
     {
-      "id": 24082,
-      "name": "BLUUMBIO",
-      "slug": "bluumbio",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/bluumbio",
+      "id": 25537,
+      "name": "Cerebrium",
+      "slug": "cerebrium",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/cerebrium",
+      "changes": [
+        {
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
+        }
+      ]
+    },
+    {
+      "id": 25743,
+      "name": "Trackingplan",
+      "slug": "trackingplan",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/trackingplan",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/7b1ef39c22b700cf5d44570c7f6569b245f3ee28.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/f92d9d5adef5aa5a1de9e29b5b6e263fcf5469c3.png"
+        },
+        {
+          "field": "website",
+          "before": "https://trackingplan.com",
+          "after": "https://www.trackingplan.com"
+        },
+        {
+          "field": "all_locations",
+          "before": "Barcelona, CT, Spain; CT, Spain; Remote",
+          "after": "CT, Spain; Remote"
+        },
+        {
+          "field": "one_liner",
+          "before": "Automated QA for your Digital Analytics",
+          "after": "The AI agent for Digital Analytics & Performance"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "SaaS",
+            "Analytics",
+            "Data Engineering"
+          ],
+          "after": [
+            "Analytics",
+            "Compliance",
+            "Marketing",
+            "Advertising",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28824,
+      "name": "Lio (formerly askLio)",
+      "slug": "lio",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/lio",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 30545,
+      "name": "StarSling",
+      "slug": "starsling",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/starsling",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Agent-native GitHub Actions runners",
+          "after": "Self-improving CI"
+        }
+      ]
+    },
+    {
+      "id": 31445,
+      "name": "Harbor",
+      "slug": "runharbor",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/runharbor",
       "changes": [
         {
           "field": "team_size",
           "before": 4,
           "after": 5
-        },
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 27164,
-      "name": "autone",
-      "slug": "autone",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/autone",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 27671,
-      "name": "Miracle",
-      "slug": "miracle",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/miracle",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 28072,
-      "name": "Hyperdesk",
-      "slug": "hyperdesk",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/hyperdesk",
-      "changes": [
-        {
-          "field": "subindustry",
-          "before": "B2B",
-          "after": "B2B -> Human Resources"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "SaaS",
-            "B2B",
-            "HR Tech",
-            "AI"
-          ],
-          "after": [
-            "SaaS",
-            "B2B",
-            "Recruiting",
-            "HR Tech"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B"
-          ],
-          "after": [
-            "B2B",
-            "Human Resources"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 28890,
-      "name": "Decoda Health",
-      "slug": "decoda-health",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/decoda-health",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 29522,
-      "name": "Marr Labs",
-      "slug": "marr-labs",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/marr-labs",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        }
-      ]
-    },
-    {
-      "id": 30406,
-      "name": "BitBoard",
-      "slug": "bitboard",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/bitboard",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Let your agent build dashboards and reporting.",
-          "after": "AI agents for healthcare operations."
-        },
-        {
-          "field": "industry",
-          "before": "B2B",
-          "after": "Healthcare"
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B -> Analytics",
-          "after": "Healthcare -> Healthcare IT"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "B2B",
-            "Analytics",
-            "Data Visualization",
-            "AI"
-          ],
-          "after": [
-            "Healthcare",
-            "Healthcare IT",
-            "Operations",
-            "AI"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B",
-            "Analytics"
-          ],
-          "after": [
-            "Healthcare",
-            "Healthcare IT"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31418,
-      "name": "Taiga",
-      "slug": "taiga",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/taiga",
-      "changes": [
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31570,
-      "name": "Rindler",
-      "slug": "rindler",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/rindler",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The IDE for Tokenmaxxers",
-          "after": "A desktop app for running Claude Code and Codex side by side"
-        }
-      ]
-    },
-    {
-      "id": 33806,
-      "name": "Experiential Labs",
-      "slug": "experiential-labs",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/experiential-labs",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
         }
       ]
     }
