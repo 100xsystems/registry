@@ -1,194 +1,97 @@
 {
   "date": "2026-12-05",
-  "fetchedAt": "2026-12-05T15:25:28.283Z",
+  "fetchedAt": "2026-12-05T19:55:20.519Z",
   "previousCount": 6415,
-  "currentCount": 6415,
+  "currentCount": 6414,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "id": 29760,
+      "name": "Mage Legal",
+      "slug": "mage-legal",
+      "former_names": [
+        "Modern Realtor",
+        "Modern Realty"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f4df5aefb249191ba91c6bf450182a3b87c6d5d9.png",
+      "website": "https://magelegal.com",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Comprehensive AI coverage across your entire data room. Surface red and yellow flags, draft memos, compare redlines, and ensure nothing falls through the cracks.",
+      "one_liner": "Automatic AI Legal Diligence",
+      "team_size": 2,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "B2B",
+      "subindustry": "B2B -> Legal",
+      "launched_at": 1721426082,
+      "tags": [
+        "Legal",
+        "LegalTech",
+        "AI"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": true,
+      "nonprofit": false,
+      "batch": "Summer 2024",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Legal"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/mage-legal"
+    }
+  ],
   "updated": [
     {
-      "id": 12242,
-      "name": "AccioJob",
-      "slug": "acciojob",
-      "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/acciojob",
+      "id": 22782,
+      "name": "Terapify",
+      "slug": "terapify",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/terapify",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 15,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "id": 31369,
+      "name": "InLoop Robotics",
+      "slug": "inloop-robotics",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/inloop-robotics",
       "changes": [
         {
           "field": "isHiring",
-          "before": false,
-          "after": true
+          "before": true,
+          "after": false
         }
       ]
     },
     {
-      "id": 12661,
-      "name": "Rutter",
-      "slug": "rutter",
-      "batch": "Summer 2019",
-      "url": "https://www.ycombinator.com/companies/rutter",
+      "id": 36345,
+      "name": "Shire Intelligence",
+      "slug": "shire-intelligence",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/shire-intelligence",
       "changes": [
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 13121,
-      "name": "Handoff",
-      "slug": "handoff",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/handoff",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 24893,
-      "name": "Exa",
-      "slug": "exa",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/exa",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 27164,
-      "name": "autone",
-      "slug": "autone",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/autone",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 28824,
-      "name": "Lio (formerly askLio)",
-      "slug": "lio",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/lio",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 31275,
-      "name": "Polymorph",
-      "slug": "polymorph",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/polymorph",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Building secure polymorphic apps",
-          "after": "Self-Deploying Custom Security Tooling and Agent Platform"
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B",
-          "after": "B2B -> Security"
-        },
-        {
-          "field": "tags",
-          "before": [],
-          "after": [
-            "Security Orchestration, Automation and Response (SOAR)",
-            "Cybersecurity",
-            "Infrastructure"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B"
-          ],
-          "after": [
-            "B2B",
-            "Security"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31377,
-      "name": "Limrun",
-      "slug": "limrun",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/limrun",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 1,
-          "after": 8
-        },
-        {
-          "field": "tags",
-          "before": [],
-          "after": [
-            "Cloud Computing",
-            "Infrastructure",
-            "AI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 42090,
-      "name": "Fluid",
-      "slug": "fluid",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/fluid",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Clusy Inc.",
-          "after": "Fluid"
-        },
-        {
-          "field": "slug",
-          "before": "clusy-inc",
-          "after": "fluid"
-        },
-        {
-          "field": "former_names",
-          "before": [],
-          "after": [
-            "Clusy Inc."
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ef8da1a0e6cefdc351dcdda8b2585115c0d5e908.png"
-        },
-        {
-          "field": "one_liner",
-          "before": "Portable, stateful compute for AI training",
-          "after": "Portable, stateful compute for AI workloads"
-        },
-        {
-          "field": "team_size",
-          "before": 0,
-          "after": 3
+          "field": "all_locations",
+          "before": "Myrtle Beach, SC, USA",
+          "after": "San Francisco, CA, USA"
         }
       ]
     }
