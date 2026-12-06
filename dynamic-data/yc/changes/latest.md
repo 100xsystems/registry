@@ -4,52 +4,61 @@
 - Current total: 6414
 - Added: 0
 - Removed: 0
-- Updated: 9
+- Updated: 12
 
 
 ## Updated Companies
 
-### [Terrakotta](https://www.ycombinator.com/companies/terrakotta)
+### [Granza Bio](https://www.ycombinator.com/companies/granza-bio)
 
-- `one_liner`: AI platform for phone-first sellers → AI prospecting for commercial real estate
-- `team_size`: 5 → 15
-- `tags`: Real Estate,Sales,Telecommunications,Home Services,Conversational AI → Real Estate,Sales,Telecommunications,Conversational AI,Databases
+- `all_locations`: San Francisco, CA, USA → Oxford, England, United Kingdom
+- `regions`: United States of America,America / Canada → United Kingdom,Europe
 
-### [RiskCube](https://www.ycombinator.com/companies/riskcube)
+### [Endstack](https://www.ycombinator.com/companies/endstack)
 
-- `one_liner`: AI insurance broker for startups: D&O, cyber, tech E&O & A-rated COIs → Startup business insurance: D&O, cyber & tech E&O, A-rated COIs
+- `all_locations`: Los Angeles, CA, USA → San Francisco, CA, USA
 
-### [Flick](https://www.ycombinator.com/companies/flick)
+### [Caseflood.ai](https://www.ycombinator.com/companies/caseflood-ai)
 
-- `all_locations`: Santa Barbara, CA, USA; Remote → San Francisco, CA, USA; Remote
+- `all_locations`: Miami, FL, USA → San Francisco, CA, USA
 
-### [Cumulus Labs](https://www.ycombinator.com/companies/cumulus-labs)
+### [Riverbank](https://www.ycombinator.com/companies/riverbank)
 
-- `team_size`: 2 → 3
-- `tags`:  → AI
+- `all_locations`: Boston, MA, USA → San Francisco, CA, USA
 
-### [The Token Company](https://www.ycombinator.com/companies/the-token-company)
+### [Nox Metals](https://www.ycombinator.com/companies/nox-metals)
 
-- `one_liner`: Compression middleware that improves LLM outputs → Continual Learning
-- `team_size`: 3 → 4
-- `subindustry`: B2B -> Infrastructure → B2B
-- `industries`: B2B,Infrastructure → B2B
-- `regions`: United States of America,America / Canada,Remote,Partly Remote → United States of America,America / Canada
+- `team_size`: 73 → 85
+- `stage`: Growth → Early
 
-### [Praxis Robotics](https://www.ycombinator.com/companies/praxis-robotics)
+### [Patent Watch](https://www.ycombinator.com/companies/patent-watch)
 
-- `isHiring`: false → true
+- `all_locations`: San Francisco, CA, USA → Bucharest, Romania
+- `regions`: United States of America,America / Canada → Romania,Europe
 
-### [Faraday](https://www.ycombinator.com/companies/faraday)
+### [Dreach](https://www.ycombinator.com/companies/dreach)
 
-- `one_liner`: Autonomous Industrial Companies → Autonomous Industrial Backoffices
+- `one_liner`: staffing firms with dreach know before they hire. → Match your candidates to companies about to hire
+- `tags`: B2B,Recruiting,Messaging,Sales Enablement → B2B,Recruiting,Sales Enablement,CRM
 
-### [Deploy Robotics](https://www.ycombinator.com/companies/deploy-robotics)
+### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `name`: Deploy → Deploy Robotics
-- `slug`: deploy → deploy-robotics
-- `former_names`:  → Deploy
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/612c81cbcb458b2889995999f344e54e5f6cc30d.png → https://bookface-images.s3.amazonaws.com/small_logos/11f7488d0548322a82b9ac20d3e104f6d320b6e9.png
 
-### [DataNode](https://www.ycombinator.com/companies/datanode)
+### [AgentPhone](https://www.ycombinator.com/companies/agentphone)
 
-- `one_liner`: Quant models for the physical world → Quantitative models for physical markets
+- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
+
+### [Liquid Energy](https://www.ycombinator.com/companies/liquid-energy)
+
+- `all_locations`: Waterloo, ON, Canada → San Francisco, CA, USA
+- `regions`: Canada,America / Canada → United States of America,America / Canada
+
+### [Terse](https://www.ycombinator.com/companies/useterse)
+
+- `all_locations`: New York City, NY, USA → San Francisco, CA, USA
+
+### [RATLOG](https://www.ycombinator.com/companies/ratlog)
+
+- `all_locations`: Dresden, SN, Germany → San Francisco, CA, USA
+- `regions`: Germany,Europe → United States of America,America / Canada

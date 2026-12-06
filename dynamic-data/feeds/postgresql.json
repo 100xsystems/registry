@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-05T15:25:10.930Z",
+  "updatedAt": "2026-12-06T15:27:26.044Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4153,7 +4153,23 @@
       "summary": "Set up HugePages for PostgreSQL: size shared_buffers, get the page count from the server, disable Transparent HugePages and verify the result.",
       "author": null,
       "publishedAt": "2026-12-05T07:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9FM",
+      "title": "Radim Marek: One Postgres branch after another",
+      "link": "https://postgr.es/p/9FM",
+      "summary": "PostgreSQL 18 clones a 6 GB database in 212 milliseconds with file_copy_method = clone, but CREATE DATABASE refuses to run while even one idle session is connected to the source. So I patched the check out. Every clone came out fine, which proved less than it looked like. The check is really about…",
+      "author": null,
+      "publishedAt": "2026-12-06T09:45:30.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9G5",
+      "title": "Semyon Binev: Inside LogIndex, Part I: The Replay Engine of Shared-Storage Databases, and One Year of Optimizations on Top",
+      "link": "https://postgr.es/p/9G5",
+      "summary": "on the primary, hundreds of backends generate WAL in parallel, yet the standby consumes it through a single startup process in order. Under write pressure, standby lag keeps growing.This article discusses how to reduce replica lag through a log index mechanism, thereby enhancing the high…",
+      "author": null,
+      "publishedAt": "2026-12-06T06:00:00.000Z"
     }
   ],
-  "totalIndexed": 518
+  "totalIndexed": 520
 }
