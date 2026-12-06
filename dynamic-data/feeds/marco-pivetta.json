@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-07-24T06:59:58.973Z",
+  "updatedAt": "2026-12-06T19:54:28.154Z",
   "items": [
     {
       "guid": "marco-pivetta::https://ocramius.github.io/blog/reviving-the-blog/",
@@ -87,7 +87,15 @@
       "summary": "Since it's almost christmas, it's also time to release a new project!\n\n\n\n    The Roave Team is pleased to announce the release of\n    roave/security-advisories, a package\n    that keeps known security issues out of your project.\n\n\n\n    Before telling you more, go grab it:\n\n\nmkdir…",
       "author": null,
       "publishedAt": "2014-12-11T00:00:00.000Z"
+    },
+    {
+      "guid": "marco-pivetta::https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
+      "title": "An Identity Provider with Nixos and Nix Flakes",
+      "link": "https://ocramius.github.io/blog/a-self-contained-identity-provider-with-nixos/",
+      "summary": "This post documents my progress in configuring a self-managed identity provider that I can rely upon for handling\n    internal services that are used in my own company, my home lab, and my family's daily routines. \n\n\nWhy my own Identity Provider?\nWebAuthn\n    (w3c), with phyisical/hardware keys.…",
+      "author": null,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 10
+  "totalIndexed": 11
 }

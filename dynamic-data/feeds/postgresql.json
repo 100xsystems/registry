@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-06T15:27:26.044Z",
+  "updatedAt": "2026-12-06T19:54:23.036Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4169,7 +4169,31 @@
       "summary": "on the primary, hundreds of backends generate WAL in parallel, yet the standby consumes it through a single startup process in order. Under write pressure, standby lag keeps growing.This article discusses how to reduce replica lag through a log index mechanism, thereby enhancing the high…",
       "author": null,
       "publishedAt": "2026-12-06T06:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9G8",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add support for altering CHECK constraint enforceability",
+      "link": "https://postgr.es/p/9G8",
+      "summary": "On 11th of March 2026, Andrew Dunstan committed patch: Add support for altering CHECK constraint enforceability   This commit adds support for ALTER TABLE ALTER CONSTRAINT ... [NOT] ENFORCED for CHECK constraints. Previously, only foreign key constraints could have their enforceability altered.…",
+      "author": null,
+      "publishedAt": "2026-12-06T19:22:47.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9G7",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add COPY (on_error set_null) option",
+      "link": "https://postgr.es/p/9G7",
+      "summary": "On 3rd of March 2026, Peter Eisentraut committed patch: Add COPY (on_error set_null) option   If ON_ERROR SET_NULL is specified during COPY FROM, any data type conversion errors will result in the affected column being set to a null value. A column's not-null constraints are still enforced, and…",
+      "author": null,
+      "publishedAt": "2026-12-06T18:27:47.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9G6",
+      "title": "Sajish Krishnan: I killed the primary 30 times. Patroni at defaults lost acknowledged writes twice.",
+      "link": "https://postgr.es/p/9G6",
+      "summary": "TL;DR. I killed the primary 30 times per system and measured failover from the client: the gap between the last acknowledged write and the next one, and whether acknowledged writes survived. At shipped defaults, PostgreSQL with Patroni kept the client waiting a median 22.38 seconds, and almost none…",
+      "author": null,
+      "publishedAt": "2026-12-06T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 520
+  "totalIndexed": 523
 }
