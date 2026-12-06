@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-06T19:54:23.036Z",
+  "updatedAt": "2026-12-06T23:47:23.229Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4193,7 +4193,15 @@
       "summary": "TL;DR. I killed the primary 30 times per system and measured failover from the client: the gap between the last acknowledged write and the next one, and whether acknowledged writes survived. At shipped defaults, PostgreSQL with Patroni kept the client waiting a median 22.38 seconds, and almost none…",
       "author": null,
       "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9G9",
+      "title": "Chris van Eijk: HikariCP: Connection is not available, request timed out",
+      "link": "https://postgr.es/p/9G9",
+      "summary": "HikariCP's 'Connection is not available, request timed out', measured on PostgreSQL 17 and 18: SQLState per layer, HHH000247, and pg_stat_activity per cause.",
+      "author": null,
+      "publishedAt": "2026-12-06T22:15:10.000Z"
     }
   ],
-  "totalIndexed": 523
+  "totalIndexed": 524
 }

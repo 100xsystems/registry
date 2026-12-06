@@ -1,50 +1,36 @@
 {
   "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T19:54:41.465Z",
+  "fetchedAt": "2026-12-06T23:47:42.230Z",
   "previousCount": 6414,
   "currentCount": 6414,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 25313,
-      "name": "Hubble Network",
-      "slug": "hubble-network",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/hubble-network",
+      "id": 27960,
+      "name": "Radical",
+      "slug": "radical",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/radical",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/e08e93bf4770b4f15d9dea2ef02c5f492eb0adb5.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/aefe4f7726442a9f955d83b27dd66013c7a0b1a5.png"
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     },
     {
-      "id": 27191,
-      "name": "AlgoTest",
-      "slug": "algotest",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/algotest",
+      "id": 31445,
+      "name": "Harbor",
+      "slug": "runharbor",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/runharbor",
       "changes": [
         {
           "field": "isHiring",
           "before": true,
           "after": false
-        }
-      ]
-    },
-    {
-      "id": 42452,
-      "name": "Luminary",
-      "slug": "luminary",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/luminary",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "AI CEO that leads human & agent teams on company-wide missions",
-          "after": "The single OS to run an AI-native startup"
         }
       ]
     }
