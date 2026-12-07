@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-06T23:47:23.229Z",
+  "updatedAt": "2026-12-07T06:31:02.203Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4201,7 +4201,23 @@
       "summary": "HikariCP's 'Connection is not available, request timed out', measured on PostgreSQL 17 and 18: SQLState per layer, HHH000247, and pg_stat_activity per cause.",
       "author": null,
       "publishedAt": "2026-12-06T22:15:10.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gc",
+      "title": "Nikolay Samokhvalov: Postgres 19 REPACK (CONCURRENTLY): benchmarks against pg_repack and pg_squeeze",
+      "link": "https://postgr.es/p/9Gc",
+      "summary": "Postgres 19 adds built-in online table compaction. We benchmarked REPACK (CONCURRENTLY) against pg_repack and pg_squeeze under load, long blockers, and autovacuum.",
+      "author": null,
+      "publishedAt": "2026-12-07T05:30:28.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ga",
+      "title": "Deepak Mahto: Exploring PostgreSQL 19: A Developer’s Guide to New Features – Part 4: JSON for App Developers",
+      "link": "https://postgr.es/p/9Ga",
+      "summary": "Read time: ~5 minutes\nThree JSON changes in PostgreSQL 19 for application developers: two that remove workarounds, and one that changes an answer your code may depend on.\nThis is Part 4 of my series on what’s new in PostgreSQL 19 for application developers. \n[part 1 – insert-on-conflict-do-select/,…",
+      "author": null,
+      "publishedAt": "2026-12-07T02:30:00.000Z"
     }
   ],
-  "totalIndexed": 524
+  "totalIndexed": 526
 }

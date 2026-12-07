@@ -1,17 +1,92 @@
 {
-  "date": "2026-12-06",
-  "fetchedAt": "2026-12-06T23:47:42.230Z",
+  "date": "2026-12-07",
+  "fetchedAt": "2026-12-07T06:31:16.696Z",
   "previousCount": 6414,
-  "currentCount": 6414,
+  "currentCount": 6413,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "id": 28865,
+      "name": "Hegel AI",
+      "slug": "hegel-ai",
+      "former_names": [
+        "Moxi: Model Exchange Infrastructure"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d4c1505ac12ec772ffd315c1efa3139c51ae9e35.png",
+      "website": "https://hegel-ai.com",
+      "all_locations": "New York City, NY, USA",
+      "long_description": "We build tools for developing applications with generative AI models. Whether you are using LLMs, vector databases, and text-to-image models like Stable Diffusion, our tools help you find the right model, prompt, configuration and consistently monitor their behaviors in production.\r\n\r\n---\r\n\r\n**PromptTools**: the first open-source, developer-focused SDK for experimenting with and evaluating prompts, models, and vector databases. You can try the repo here: https://github.com/hegelai/prompttools. If you're building with LLMs and struggling with evaluation, reach out and we can help.",
+      "one_liner": "Open source tools for developing generative AI applications",
+      "team_size": 2,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "B2B",
+      "subindustry": "B2B -> Infrastructure",
+      "launched_at": 1690471692,
+      "tags": [],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Summer 2023",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Infrastructure"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/hegel-ai"
+    }
+  ],
   "updated": [
     {
-      "id": 27960,
-      "name": "Radical",
-      "slug": "radical",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/radical",
+      "id": 26717,
+      "name": "Blitz",
+      "slug": "blitz",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/blitz",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://www.blitznocode.com/",
+          "after": "https://blitzgraph.com/"
+        },
+        {
+          "field": "one_liner",
+          "before": "Lovable for non-tech users: Build no-code internal and customer apps",
+          "after": "Idea in, app out: build full apps from the AI agent you already use"
+        }
+      ]
+    },
+    {
+      "id": 30749,
+      "name": "Fernstone",
+      "slug": "fernstone",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/fernstone",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 31163,
+      "name": "Opalite Health",
+      "slug": "opalite-health",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/opalite-health",
       "changes": [
         {
           "field": "isHiring",
@@ -21,16 +96,68 @@
       ]
     },
     {
-      "id": 31445,
-      "name": "Harbor",
-      "slug": "runharbor",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/runharbor",
+      "id": 31201,
+      "name": "Robby",
+      "slug": "robby",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/robby",
       "changes": [
         {
           "field": "isHiring",
           "before": true,
           "after": false
+        }
+      ]
+    },
+    {
+      "id": 31436,
+      "name": "Prototyping.io",
+      "slug": "prototypingio",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/prototypingio",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 2,
+          "after": 1
+        }
+      ]
+    },
+    {
+      "id": 32189,
+      "name": "Verdant",
+      "slug": "verdant",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/verdant",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 45321,
+      "name": "Infinilearn",
+      "slug": "infinilearn",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/infinilearn",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "",
+          "after": "Los Angeles, CA, USA"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Unspecified"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
         }
       ]
     }
