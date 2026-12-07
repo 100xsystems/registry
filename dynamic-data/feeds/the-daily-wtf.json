@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-04T13:17:46.940Z",
+  "updatedAt": "2026-12-07T18:53:49.271Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -735,7 +735,15 @@
       "summary": "Mark S.\n\n\n \n\n\n\"Err...what am I accepting?\" wonders \nAlex, blank-faced.\n\"Err - I'm not sure what I'm accepting?\"\n\n\n \n\n\n\"File file file\" repeats \nPeter G.\n\"What do you do when your file file Powerpoint is\nsimultaneously a file file Zip?\" \n\n\n \n\n\n\"Google time travels again\" repeats\nM·tÈ.\n\"Great Scott,…",
       "author": "Lyle Seaman",
       "publishedAt": "2026-12-04T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/two-turns-around-the-block",
+      "title": "CodeSOD: Two Turns Around the Block",
+      "link": "https://thedailywtf.com/articles/two-turns-around-the-block",
+      "summary": "Site regular Argle B (recently) sends us another wonderful example of a loop-switch anti-pattern, but makes it one step worse: it's a loop-ternary.\nprivate static void FinalizeAnalysisAreaColumnsD()\n{\n    for (var i=0; i<2; ++i )\n    {\n        var columns = i == 0 ? AnalysisColumns :…",
+      "author": "Remy Porter",
+      "publishedAt": "2026-12-07T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 91
+  "totalIndexed": 92
 }

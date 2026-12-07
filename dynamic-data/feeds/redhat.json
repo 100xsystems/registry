@@ -8,7 +8,7 @@
     "linux",
     "cloud-native"
   ],
-  "updatedAt": "2026-12-04T14:34:37.898Z",
+  "updatedAt": "2026-12-07T18:53:40.375Z",
   "items": [
     {
       "guid": "redhat::https://www.redhat.com/ja/sitemap.xml",
@@ -2633,7 +2633,15 @@
       "summary": "Introducing AI into enterprise IT doesn’t automatically simplify operations. Linux estates keep growing. Packages and support windows keep moving. Vulnerability volume is rising. Meanwhile, teams are connecting AI assistants to production data and asking a fair question: Can this actually help us…",
       "author": null,
       "publishedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.redhat.com/en/blog/why-single-node-cluster-not-ideal-hub",
+      "title": "Why a single-node cluster is not an ideal hub",
+      "link": "https://www.redhat.com/en/blog/why-single-node-cluster-not-ideal-hub",
+      "summary": "For telco and edge platform architects designing fleet management clusters, using single-node OpenShift as a hub to save hardware costs is a risky trade-off. A hub cluster exists to install, upgrade, and recover [usually many] spoke sites — a job fundamentally different from running a Red Hat…",
+      "author": null,
+      "publishedAt": "2026-12-07T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 328
+  "totalIndexed": 329
 }

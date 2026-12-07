@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-07T06:31:02.203Z",
+  "updatedAt": "2026-12-07T18:53:40.278Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4217,7 +4217,23 @@
       "summary": "Read time: ~5 minutes\nThree JSON changes in PostgreSQL 19 for application developers: two that remove workarounds, and one that changes an answer your code may depend on.\nThis is Part 4 of my series on what’s new in PostgreSQL 19 for application developers. \n[part 1 – insert-on-conflict-do-select/,…",
       "author": null,
       "publishedAt": "2026-12-07T02:30:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gf",
+      "title": "Aleksei Aleinikov: AI Agent Memory: Mem0 vs Letta vs Zep vs Postgres & SQLite FTS5",
+      "link": "https://postgr.es/p/9Gf",
+      "summary": "Wire a “smart” LLM memory layer into an incident-response agent, let it run across fifty deployment sessions, and ask it one deceptively simple question on Friday afternoon: “Which commit SHA and --ring_buffer_slots flag mitigated CVE-2026-4113 back in January, and what port was billing-worker…",
+      "author": null,
+      "publishedAt": "2026-12-07T14:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gd",
+      "title": "Frank Glück: PostgreSQL Maintenance: VACUUM, REINDEX and CLUSTER",
+      "link": "https://postgr.es/p/9Gd",
+      "summary": "PostgreSQL maintenance in practice: when to use VACUUM, REINDEX and CLUSTER, which commands lock tables, what runs online and how to tune autovacuum.",
+      "author": null,
+      "publishedAt": "2026-12-07T07:00:00.000Z"
     }
   ],
-  "totalIndexed": 526
+  "totalIndexed": 528
 }

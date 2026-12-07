@@ -8,7 +8,7 @@
     "ide",
     "programming-languages"
   ],
-  "updatedAt": "2026-12-05T19:55:14.062Z",
+  "updatedAt": "2026-12-07T18:53:48.090Z",
   "items": [
     {
       "guid": "https://blog.jetbrains.com/?post_type=rscpp&p=725420",
@@ -1745,7 +1745,39 @@
       "summary": "November kept the Java world on its toes, with a security scare that had everyone patching, a fresh IntelliJ IDEA release, more JDK 28 news, new tutorials, Kotlin updates, and plenty of AI experiments. We’ve gathered the best of it in one place, so you can skip the scrolling and get straight to the…",
       "author": "Irina Mariasova",
       "publishedAt": "2026-12-05T08:07:44.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=idea&p=765543",
+      "title": "Stop Grepping SQL logs – Ask the Hibernate Debugger Instead",
+      "link": "https://blog.jetbrains.com/idea/2026/12/stop-grepping-sql-logs-ask-the-hibernate-debugger-instead/",
+      "summary": "When an endpoint runs too many queries or returns unexpected data, SQL logs are often the first place you look. But this approach requires matching each statement to its parameter values, transaction, and calling code. The Hibernate Debugger, a plugin for IntelliJ IDEA Ultimate 2026.3, brings those…",
+      "author": "Andrey Belyaev",
+      "publishedAt": "2026-12-07T16:01:41.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=dotnet&p=763527",
+      "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
+      "link": "https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1/",
+      "summary": "Rider 2026.3.1 is out! This update adds one-click Unity setup for AI agents, bundles Chrome DevTools Connect, and lets you run unit tests in lightweight Native mode for WSL. If you missed what came with Rider 2026.3, you can catch up by checking out the What’s New page, reading our Rider 2026.3…",
+      "author": "Alexander Kurakin",
+      "publishedAt": "2026-12-07T11:21:19.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=teamcity&p=765262",
+      "title": "Test Automation Frameworks in 2026: What The Survey Data Shows",
+      "link": "https://blog.jetbrains.com/teamcity/2026/12/test-automation-frameworks/",
+      "summary": "Playwright use more than doubled in a year. In the JetBrains Developer Ecosystem Survey 2026, 39.1% of respondents who work on testing use Playwright, up from 18.9% in 2025. That makes it the most-used test framework in our data, ahead of JUnit (30.1%) and pytest (29.3%). Selenium slipped to 23.7%,…",
+      "author": "Olga Bedrina",
+      "publishedAt": "2026-12-07T09:51:28.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=mps&p=764048",
+      "title": "You Can Now Update the MPS Projectional Agent Toolkit Between Official MPS Releases",
+      "link": "https://blog.jetbrains.com/mps/2026/12/mps-projectional-agent-plugin-marketplace/",
+      "summary": "For those using the MPS Projectional Agent Toolkit (PAT), you can now update the plugin to the latest version on JetBrains Marketplace, even between official MPS 2026.1.x and 2026.2.x bug-fix releases. You no longer need to wait for an official MPS release to get the latest improvements and fixes.…",
+      "author": "Vaclav Pech",
+      "publishedAt": "2026-12-07T05:29:03.000Z"
     }
   ],
-  "totalIndexed": 217
+  "totalIndexed": 221
 }
