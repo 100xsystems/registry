@@ -1,110 +1,154 @@
-# YC Company Changes for 2026-12-07
+# YC Company Changes for 2026-12-08
 
 - Previous total: 6413
 - Current total: 6413
-- Added: 1
-- Removed: 1
-- Updated: 20
+- Added: 0
+- Removed: 0
+- Updated: 30
 
-
-## Added Companies
-
-- [Jog](https://www.ycombinator.com/companies/jog) (Winter 2027) — Jog is a faster, cheaper, and more reliable way to run CI
-
-## Removed Companies
-
-- FirstSupport.ai (Winter 2021)
 
 ## Updated Companies
 
-### [Siasto](https://www.ycombinator.com/companies/siasto)
-
-- `website`: http://siasto.com → 
-
-### [Pribbit](https://www.ycombinator.com/companies/pribbit)
-
-- `website`: http://pribbit.com → 
-
-### [Simmery](https://www.ycombinator.com/companies/simmery)
-
-- `website`: http://simmery.com → 
-
-### [3dot](https://www.ycombinator.com/companies/3dot)
-
-- `website`: http://3dot.com → 
-
-### [Hivy](https://www.ycombinator.com/companies/hivy)
-
-- `website`: https://hivyapp.com → 
-
-### [SourceBeacon](https://www.ycombinator.com/companies/sourcebeacon)
-
-- `website`: https://www.sourcebeacon.com → 
-
-### [Shiok Meats](https://www.ycombinator.com/companies/shiok-meats)
-
-- `website`: http://www.shiokmeats.com → 
-
-### [Memfault](https://www.ycombinator.com/companies/memfault)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/69aff41aabfb54d70629bb4411a828953bd10011.png → https://bookface-images.s3.amazonaws.com/small_logos/694a80e7e5b196d31b850f29b7556f3c1328d74f.png
-- `website`: https://memfault.com → https://nrfcloud.nordicsemi.com/
-- `one_liner`: First IoT reliability platform for debugging, monitoring, OTA updates → Understand how your devices really perform once they leave the lab
-- `stage`: Growth → Early
-
-### [Command AI](https://www.ycombinator.com/companies/command-ai)
-
-- `website`: https://command.ai → 
-- `stage`: Growth → Early
-
-### [Lume](https://www.ycombinator.com/companies/lume)
-
-- `one_liner`: Banking platform purpose-built for healthcare professionals. → Career and banking platform for nurses.
-
-### [Degrees of Freedom](https://www.ycombinator.com/companies/degrees-of-freedom)
-
-- `website`: https://www.DegreesOfFreedom.org → 
-
-### [Gonddo](https://www.ycombinator.com/companies/gonddo)
-
-- `website`: https://gonddo.com.br/ → 
-
-### [Slash](https://www.ycombinator.com/companies/slash)
+### [Fivetran](https://www.ycombinator.com/companies/fivetran)
 
 - `stage`: Growth → Early
 
-### [Ontop](https://www.ycombinator.com/companies/ontop)
+### [TrueVault](https://www.ycombinator.com/companies/truevault)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/5dbb79988f18a52e0b199ca7f510d224c687729f.png → https://bookface-images.s3.amazonaws.com/small_logos/7d3e04a281612b8c346c20d0640d191c68639f5b.png
-- `one_liner`: Simplifying hiring and payments for the global workforce → How global talent gets paid
-- `team_size`: 186 → 128
-- `industry`: B2B → Fintech
-- `subindustry`: B2B → Fintech -> Payments
-- `tags`: Fintech,SaaS,B2B,HR Tech → Fintech,B2B,HR Tech
-- `industries`: B2B → Fintech,Payments
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c4844003ef0e3780afce60f8b70be30813fdad5b.png → https://bookface-images.s3.amazonaws.com/small_logos/1024532f2871c9a12ec82551cfdc4411022390c7.png
+- `isHiring`: false → true
+
+### [GrubMarket](https://www.ycombinator.com/companies/grubmarket)
+
 - `stage`: Growth → Early
 
-### [Zoios.](https://www.ycombinator.com/companies/zoios)
+### [Slite](https://www.ycombinator.com/companies/slite)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/45e05e3946f68c57eaa653dc1051cb5546d68eb3.png → https://bookface-images.s3.amazonaws.com/small_logos/6250393afb4551a54598d00d26c2d2a18d615784.png
+- `all_locations`: Berlin, Berlin, Germany; Remote → Paris, Île-de-France, France; Remote
+- `regions`: Germany,Europe,Remote,Fully Remote → France,Europe,Remote,Fully Remote
 
-### [FlowDeploy](https://www.ycombinator.com/companies/flowdeploy)
+### [Isabl](https://www.ycombinator.com/companies/isabl)
 
-- `website`: https://flowdeploy.com → 
+- `status`: Active → Acquired
 
-### [Nox Metals](https://www.ycombinator.com/companies/nox-metals)
+### [Akiflow](https://www.ycombinator.com/companies/akiflow)
 
-- `stage`: Early → Growth
+- `team_size`: 18 → 10
 
-### [Leadbay](https://www.ycombinator.com/companies/leadbay)
+### [Gather](https://www.ycombinator.com/companies/gather-2)
 
-- `one_liner`: Qualified leads for agentic workflows. → Any data and qualification on companies + people
+- `isHiring`: true → false
+- `status`: Active → Acquired
+
+### [Curvenote](https://www.ycombinator.com/companies/curvenote)
+
+- `one_liner`: Communication and publishing tools for scientists → The scientific content management system for R&D teams
+- `team_size`: 3 → 8
+- `tags`: Documents,Developer Tools,SaaS → Documents,Developer Tools,SaaS,B2B,Biotech
+
+### [Darrow](https://www.ycombinator.com/companies/darrow)
+
+- `stage`: Growth → Early
+
+### [SnapTrade](https://www.ycombinator.com/companies/snaptrade)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/4b0254a9a5db6150bdd38c4f4f6c5e4e98ac8c8e.png → https://bookface-images.s3.amazonaws.com/small_logos/2b885be266500441faed35bf0a42f335c62c60b2.png
+
+### [Accountable](https://www.ycombinator.com/companies/accountable)
+
+- `status`: Active → Acquired
+
+### [Knowtex](https://www.ycombinator.com/companies/knowtex)
+
+- `team_size`: 0 → 35
+
+### [Coverage Cat](https://www.ycombinator.com/companies/coverage-cat)
+
+- `team_size`: 4 → 5
+
+### [Hammr](https://www.ycombinator.com/companies/hammr)
+
+- `isHiring`: true → false
+
+### [Untether Labs](https://www.ycombinator.com/companies/untether-labs)
+
+- `one_liner`: Scheduling software for digital health clinics to do more with less. → AI workforce management for telehealth and health systems.
+- `team_size`: 6 → 8
+
+### [Sweetspot](https://www.ycombinator.com/companies/sweetspot)
+
+- `isHiring`: true → false
+- `status`: Active → Acquired
+
+### [basalt](https://www.ycombinator.com/companies/fractal-labs)
+
+- `name`: Fractal Labs → basalt
+- `former_names`: DaLMatian.ai,DaLMatian → DaLMatian.ai,DaLMatian,Fractal Labs
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/62ed66cf02e4f3325860639cb82fd47ea3c68dc0.png → https://bookface-images.s3.amazonaws.com/small_logos/2cae558e80ffde31d823cbbbad52d5d8787776ff.png
+
+### [Sauna](https://www.ycombinator.com/companies/sauna)
+
+- `name`: Wordware → Sauna
+- `slug`: wordware → sauna
+- `former_names`:  → Wordware
+- `website`: https://wordware.ai/ → https://www.sauna.ai/
+- `team_size`: 15 → 20
+- `tags`: AIOps,Developer Tools,Infrastructure,AI → AIOps,Developer Tools,Infrastructure,AI,AI Assistant
+- `stage`: Growth → Early
+
+### [Durate](https://www.ycombinator.com/companies/durate)
+
+- `team_size`: 3 → 4
+
+### [Flowtel](https://www.ycombinator.com/companies/flowtel)
+
+- `isHiring`: true → false
+
+### [Operand](https://www.ycombinator.com/companies/operand)
+
+- `team_size`: 8 → 12
+- `stage`: Growth → Early
+
+### [truthsystems](https://www.ycombinator.com/companies/truthsystems)
+
+- `team_size`: 6 → 12
+
+### [Imagine AI](https://www.ycombinator.com/companies/imagine-ai)
+
+- `team_size`: 5 → 4
+
+### [Sensor.dev](https://www.ycombinator.com/companies/sensordev)
+
+- `name`: Archal → Sensor.dev
+- `slug`: archal → sensordev
+- `former_names`: Archal Labs → Archal Labs,Archal
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/d5457b412312bd26ecc72ccead99d16248cd087a.png → https://bookface-images.s3.amazonaws.com/small_logos/fa2be69e0a4bda8be2e6a1a3878137bb1b86988d.png
+- `website`: https://www.archal.ai/ → https://sensor.dev
+- `one_liner`: API sandboxes, built for AI agents → AI code & security review for teams that ship fast
+
+### [Korso](https://www.ycombinator.com/companies/korso)
+
+- `one_liner`: In Development → All-in-one revenue system for agents
+- `subindustry`: B2B -> Infrastructure → B2B -> Sales
+- `tags`: Developer Tools,SaaS,AI → SaaS,Sales,AI
+- `industries`: B2B,Infrastructure → B2B,Sales
 
 ### [Collar](https://www.ycombinator.com/companies/collar)
 
-- `one_liner`: AI-Native Investor Relations → Agent-To-Agent Exchange
+- `one_liner`: Agent-To-Agent Exchange → Agent-To-Agent Exchange, starting with investor relations
 
-### [Ooak Data](https://www.ycombinator.com/companies/ooak-data)
+### [Panacea](https://www.ycombinator.com/companies/panacea)
 
-- `all_locations`: San Francisco, CA, USA → Paris, Île-de-France, France
-- `regions`: United States of America,America / Canada,Remote,Partly Remote → France,Europe,Remote,Partly Remote
+- `one_liner`: AI-Native FDA Regulatory Services → Bringing therapies to patients faster
+
+### [Financial Datasets](https://www.ycombinator.com/companies/financial-datasets)
+
+- `isHiring`: false → true
+
+### [Resin Technologies](https://www.ycombinator.com/companies/resin-technologies)
+
+- `team_size`: 0 → 2
+
+### [Covera](https://www.ycombinator.com/companies/covera)
+
+- `isHiring`: false → true

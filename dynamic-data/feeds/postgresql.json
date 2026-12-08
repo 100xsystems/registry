@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-07T18:53:40.278Z",
+  "updatedAt": "2026-12-08T01:20:55.868Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4233,7 +4233,23 @@
       "summary": "PostgreSQL maintenance in practice: when to use VACUUM, REINDEX and CLUSTER, which commands lock tables, what runs online and how to tune autovacuum.",
       "author": null,
       "publishedAt": "2026-12-07T07:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gh",
+      "title": "Ming Ying: Making Text Search 8x Faster Under Concurrent Writes",
+      "link": "https://postgr.es/p/9Gh",
+      "summary": "How an incremental shared memory cache makes ParadeDB text searches up to 8x faster while sustaining roughly 1,000 updates per second.",
+      "author": null,
+      "publishedAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gg",
+      "title": "Richard Yen: Postgres 19: RIP VACUUM FULL, Long Live REPACK (CONCURRENTLY)",
+      "link": "https://postgr.es/p/9Gg",
+      "summary": "Also posted in Microsoft Blog for PostgreSQL\n\nThe Highly-Anticipated Feature\nOne of the most exciting additions to PostgreSQL 19 is REPACK.  It’s a way to reclaim space from a bloated table, with a concurrent option that keeps ordinary reads and writes running during most of the operation – much…",
+      "author": null,
+      "publishedAt": "2026-12-07T06:00:00.000Z"
     }
   ],
-  "totalIndexed": 528
+  "totalIndexed": 530
 }
