@@ -1,30 +1,35 @@
 {
   "date": "2026-12-08",
-  "fetchedAt": "2026-12-08T17:57:48.359Z",
-  "previousCount": 6413,
-  "currentCount": 6414,
-  "added": [
+  "fetchedAt": "2026-12-08T23:09:50.104Z",
+  "previousCount": 6414,
+  "currentCount": 6413,
+  "added": [],
+  "removed": [
     {
-      "id": 33507,
-      "name": "Sisyphus Labs",
-      "slug": "sisyphus-labs",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/29d898ded39cb627b002cd47aca595680de5c4e4.png",
-      "website": "https://sisyphuslabs.ai",
-      "all_locations": "Seoul, Seoul, South Korea",
-      "long_description": "",
-      "one_liner": "Dori, the super-agent that works like you",
-      "team_size": 1,
+      "id": 32286,
+      "name": "Definite",
+      "slug": "definite",
+      "former_names": [
+        "Ledgix",
+        "Bylaw"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ea163685b0ad74eaec6a19637a061cdb5e63acae.png",
+      "website": "https://www.usedefinite.com",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Definite connects operational data with finance so businesses that make, move, build or operate things can see what each production run, load and job actually cost.\r\n\r\nThese businesses already record a lot: production runs, shipments, job sites, equipment hours, work orders. Finance records the same business in a different shape. Operating systems track activity by site, line, or day. The ledger tracks it by entity, account, and month. Both sets of records exist, but the link between an operating decision and its financial effect usually lives in spreadsheets and in a few people's heads.\r\n\r\nSo questions that should be routine take days. What happens to cash if one plant adds a shift? How does a change in throughput or staffing flow into the forecast? Which operating changes actually moved the numbers last quarter?\r\n\r\nDefinite connects to existing operational and financial systems read-only. Models propose how operational records map to financial ones and explain what they find. Deterministic rules perform the calculations and checks, so results trace back to the source records they came from. \r\n\r\nDefinite started in a plant office an hour from campus, watching a controller rebuild the same spreadsheet she rebuilds every month to tie her production system to her ledger. The three of us met at the University of Waterloo and had each spent our careers on a version of that join. Gurshabd built wallet policy and approval controls at BitGo, where proving customer assets matched the ledger was still done by hand. Farhan built recommendation systems for Instagram Reels at Meta, joining billions of raw events to the numbers the business reported. Mazin built trading systems at Optiver, then agents for financial analysts at Boosted.ai, where analysts would not act on a number they could not trace. In finance that work is at least funded. In companies that make and move things, nobody had built it at all.",
+      "one_liner": "Connect operational data with finance to see what drives the numbers.",
+      "team_size": 4,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "B2B",
-      "subindustry": "B2B -> Engineering, Product and Design",
-      "launched_at": 1796369147,
+      "subindustry": "B2B -> Finance and Accounting",
+      "launched_at": 1782681224,
       "tags": [
-        "Developer Tools",
-        "Open Source",
-        "AI Assistant"
+        "Fintech",
+        "SaaS",
+        "Finance",
+        "AI"
       ],
       "tags_highlighted": [],
       "top_company": false,
@@ -34,117 +39,28 @@
       "status": "Active",
       "industries": [
         "B2B",
-        "Engineering, Product and Design"
+        "Finance and Accounting"
       ],
       "regions": [
-        "South Korea",
-        "East Asia"
+        "United States of America",
+        "America / Canada"
       ],
       "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/sisyphus-labs"
+      "url": "https://www.ycombinator.com/companies/definite"
     }
   ],
-  "removed": [],
   "updated": [
     {
-      "id": 138,
-      "name": "Talkable",
-      "slug": "talkable",
-      "batch": "Winter 2011",
-      "url": "https://www.ycombinator.com/companies/talkable",
+      "id": 563,
+      "name": "True Link",
+      "slug": "true-link",
+      "batch": "Summer 2013",
+      "url": "https://www.ycombinator.com/companies/true-link",
       "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 482,
-      "name": "Fivetran",
-      "slug": "fivetran",
-      "batch": "Winter 2013",
-      "url": "https://www.ycombinator.com/companies/fivetran",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 767,
-      "name": "GrubMarket",
-      "slug": "grubmarket",
-      "batch": "Winter 2015",
-      "url": "https://www.ycombinator.com/companies/grubmarket",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 12356,
-      "name": "Memfault",
-      "slug": "memfault",
-      "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/memfault",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 13523,
-      "name": "99minutos",
-      "slug": "99minutos",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/99minutos",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The fastest shipping for online shopping ",
-          "after": "The smartest supply chain for latin america"
-        }
-      ]
-    },
-    {
-      "id": 21727,
-      "name": "Increase",
-      "slug": "increase",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/increase",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 15,
-          "after": 40
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        },
         {
           "field": "stage",
           "before": "Growth",
@@ -153,67 +69,25 @@
       ]
     },
     {
-      "id": 21767,
-      "name": "Command AI",
-      "slug": "command-ai",
+      "id": 1030,
+      "name": "Opentrons",
+      "slug": "opentrons",
+      "batch": "Winter 2016",
+      "url": "https://www.ycombinator.com/companies/opentrons",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 22108,
+      "name": "Ready",
+      "slug": "ready",
       "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/command-ai",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 22987,
-      "name": "Darrow",
-      "slug": "darrow",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/darrow",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 23120,
-      "name": "Slash",
-      "slug": "slash",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/slash",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 23238,
-      "name": "Ontop",
-      "slug": "ontop",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/ontop",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 28216,
-      "name": "Escape",
-      "slug": "escape",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/escape",
+      "url": "https://www.ycombinator.com/companies/ready",
       "changes": [
         {
           "field": "isHiring",
@@ -223,39 +97,39 @@
       ]
     },
     {
-      "id": 29274,
-      "name": "basalt",
-      "slug": "fractal-labs",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/fractal-labs",
+      "id": 25511,
+      "name": "Embedded Labs",
+      "slug": "embedded-labs",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/embedded-labs",
       "changes": [
         {
           "field": "website",
-          "before": "https://fractal-labs.gg/",
-          "after": ""
+          "before": "https://getironleap.io/",
+          "after": "https://embeddedlabs.ai/"
         }
       ]
     },
     {
-      "id": 29649,
-      "name": "Sauna",
-      "slug": "sauna",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/sauna",
+      "id": 25542,
+      "name": "Elementary",
+      "slug": "elementary",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/elementary",
       "changes": [
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
         }
       ]
     },
     {
-      "id": 29670,
-      "name": "Zuni",
-      "slug": "zuni",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/zuni",
+      "id": 27078,
+      "name": "Wand Solar",
+      "slug": "wand-solar",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/wand-solar",
       "changes": [
         {
           "field": "status",
@@ -265,125 +139,172 @@
       ]
     },
     {
-      "id": 30248,
-      "name": "Operand",
-      "slug": "operand",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/operand",
+      "id": 27957,
+      "name": "Infinia",
+      "slug": "infinia",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/infinia",
       "changes": [
         {
           "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "before": "Growth",
+          "after": "Early"
         }
       ]
     },
     {
-      "id": 30502,
-      "name": "NODI Energy",
-      "slug": "nodi-energy",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/nodi-energy",
+      "id": 29091,
+      "name": "Webhound",
+      "slug": "webhound",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/webhound",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "Distributed energy infrastructure unlocking grid power to data centers",
-          "after": "Unlocking grid capacity for data centers in months, not years"
+          "field": "status",
+          "before": "Active",
+          "after": "Inactive"
         }
       ]
     },
     {
-      "id": 30853,
-      "name": "Bolna AI",
-      "slug": "bolna-ai",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/bolna-ai",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/0b089abe00badc05c8bba9c5210bd4a34f636170.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/3323699a2c4feb846706c427d62225e081e6b8a6.png"
-        }
-      ]
-    },
-    {
-      "id": 30932,
-      "name": "Leadbay",
-      "slug": "leadbay",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/leadbay",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Any data and qualification on companies + people",
-          "after": "One MCP/API to find any information on companies and people."
-        }
-      ]
-    },
-    {
-      "id": 30936,
-      "name": "Patent Watch",
-      "slug": "patent-watch",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/patent-watch",
+      "id": 29374,
+      "name": "Superagent",
+      "slug": "superagent",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/superagent",
       "changes": [
         {
           "field": "all_locations",
-          "before": "Bucharest, Romania",
-          "after": "Toronto, ON, Canada"
+          "before": "San Francisco, CA, USA",
+          "after": ""
+        },
+        {
+          "field": "one_liner",
+          "before": "Security for AI-native developers",
+          "after": "Defend your software from attacks"
         },
         {
           "field": "regions",
           "before": [
-            "Romania",
-            "Europe"
+            "United States of America",
+            "America / Canada"
           ],
           "after": [
-            "Canada",
-            "America / Canada"
+            "Unspecified"
           ]
         }
       ]
     },
     {
-      "id": 31096,
-      "name": "shortkit",
-      "slug": "shortkit",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/shortkit",
+      "id": 30101,
+      "name": "Kilvin",
+      "slug": "kilvin",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/kilvin",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
+          "field": "tags",
+          "before": [
+            "Developer Tools",
+            "Productivity",
+            "Data Engineering",
+            "Automation",
+            "AI"
+          ],
+          "after": [
+            "AIOps",
+            "Developer Tools",
+            "Collaboration",
+            "No-code",
+            "AI"
+          ]
         }
       ]
     },
     {
-      "id": 31222,
-      "name": "Paradev (formerly Superset)",
-      "slug": "paradev",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/paradev",
+      "id": 30648,
+      "name": "Janet AI",
+      "slug": "tryjanet",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/tryjanet",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Open-source app for running Claude Code, Codex and other coding…",
-          "after": "Run an army of coding agents"
+          "before": "Agents that learn your company and work 24/7",
+          "after": "Your highest-intent leads every week and why"
         }
       ]
     },
     {
-      "id": 31444,
-      "name": "Alchemize",
-      "slug": "alchemize",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/alchemize",
+      "id": 30929,
+      "name": "Radius",
+      "slug": "radiusbrowser",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/radiusbrowser",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f82ae07ea418af65738a5555df328a4907b4da13.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b37cf0bda4ed5fcf3f29fd944b0bbb0ebc3c8d8d.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png"
+        },
+        {
+          "field": "website",
+          "before": "https://www.radiusbrowser.com",
+          "after": "https://radius.computer/"
+        },
+        {
+          "field": "one_liner",
+          "before": "Code and browse in the same place",
+          "after": "The super-app for work"
+        }
+      ]
+    },
+    {
+      "id": 31415,
+      "name": "Synphony",
+      "slug": "synphony",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/synphony",
+      "changes": [
+        {
+          "field": "tags",
+          "before": [],
+          "after": [
+            "Robotics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32782,
+      "name": "Denta",
+      "slug": "denta",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/denta",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/8126dcec05004e9a335df14d0116cf4774a61b06.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/c26bdd95eafb9b5942a1ad7fef0edf31f5aff974.png"
+        },
+        {
+          "field": "one_liner",
+          "before": "Fortune 500 Dental Benefits",
+          "after": "Health Insurance for Startups"
+        }
+      ]
+    },
+    {
+      "id": 32848,
+      "name": "Luca IQ",
+      "slug": "luca-iq",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/luca-iq",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     }

@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-08T17:57:21.775Z",
+  "updatedAt": "2026-12-08T23:09:34.347Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4297,7 +4297,23 @@
       "summary": "pgEdge ColdFront 1.0, now in GA, makes historical data easily accessible by agents and analytics software by unifying hot and cold storage tiers in a single logical Postgres database, all while reducing storage costs.From the earliest days of database management organizations have faced painful…",
       "author": null,
       "publishedAt": "2026-12-08T09:14:31.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gr",
+      "title": "Jimmy Angelakos: pgEdge ColdFront 1.0: a cold tier you can write to in Postgres (yes, really)",
+      "link": "https://postgr.es/p/9Gr",
+      "summary": "I'm excited to announce release 1.0.0 of ColdFront: transparent hot and cold data tiering for PostgreSQL.I started building ColdFront because I wanted to move cold data out of Postgres and into an open lakehouse format without taking on a sprawling stack of moving parts to do it. Now that 1.0.0 is…",
+      "author": null,
+      "publishedAt": "2026-12-08T09:53:58.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gp",
+      "title": "Scott Mead: Plan, don't guess: Build a Postgres connection strategy",
+      "link": "https://postgr.es/p/9Gp",
+      "summary": "\"It's always connections\" means you'd better start planning your connection profile from Day 1. Let's remove the guesswork by applying Little's Law to our application and infrastructure.",
+      "author": null,
+      "publishedAt": "2026-12-08T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 536
+  "totalIndexed": 538
 }
