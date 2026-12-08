@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-07T18:53:49.271Z",
+  "updatedAt": "2026-12-08T17:57:33.400Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -743,7 +743,15 @@
       "summary": "Site regular Argle B (recently) sends us another wonderful example of a loop-switch anti-pattern, but makes it one step worse: it's a loop-ternary.\nprivate static void FinalizeAnalysisAreaColumnsD()\n{\n    for (var i=0; i<2; ++i )\n    {\n        var columns = i == 0 ? AnalysisColumns :…",
       "author": "Remy Porter",
       "publishedAt": "2026-12-07T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
+      "title": "Monitoring the Colorful Situation",
+      "link": "https://thedailywtf.com/articles/monitoring-the-colorful-situation",
+      "summary": "IT has way more to do with psychology than most people realize. Fortunately, Chops was up to the challenge.\nWe were writing software that drove images on some custom monitors.\n\n\nThese were not ordinary monitors that one would simply buy at one's local store. I won't go into the difference, but…",
+      "author": "Ellis Morning",
+      "publishedAt": "2026-12-08T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 92
+  "totalIndexed": 93
 }

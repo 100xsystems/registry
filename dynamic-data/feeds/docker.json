@@ -8,7 +8,7 @@
     "devops",
     "cloud-native"
   ],
-  "updatedAt": "2026-12-07T18:53:48.097Z",
+  "updatedAt": "2026-12-08T17:57:32.030Z",
   "items": [
     {
       "guid": "https://www.docker.com/?p=92418",
@@ -409,7 +409,15 @@
       "summary": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.",
       "author": "Jennifer Kohl",
       "publishedAt": "2026-12-07T17:09:52.000Z"
+    },
+    {
+      "guid": "https://www.docker.com/?p=96590",
+      "title": "How to Use Docker Sandboxes with Aider",
+      "link": "https://www.docker.com/blog/docker-sandboxes-aider/",
+      "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.",
+      "author": "Jennifer Kohl",
+      "publishedAt": "2026-12-08T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 50
+  "totalIndexed": 51
 }

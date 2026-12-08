@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-08T09:59:04.291Z",
+  "updatedAt": "2026-12-08T17:57:21.775Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4281,7 +4281,23 @@
       "summary": "Only recently, I wrote about forcing query plans with pg_stash_advice. There, I cautioned to use the tool carefully — often, it is better to guide the query planner rather than forcing it. Then, during a recent query tuning session with a customer, I got reminded of the old technique of tuning…",
       "author": null,
       "publishedAt": "2026-12-08T04:00:27.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gn",
+      "title": "Aleksei Aleinikov: DuckDB 2.0 vs. ClickHouse 26.11, AWS Athena & PostgreSQL 19: 20M-Row Live Benchmark & FinOps Reality",
+      "link": "https://postgr.es/p/9Gn",
+      "summary": "Every fast-growing engineering team eventually hits the exact same Tuesday morning wall: the production PostgreSQL database that handled transactional orders and auth effortlessly starts choking on customer-facing analytics, billing rollups, and AI-agent telemetry queries. Someone suggests “just…",
+      "author": null,
+      "publishedAt": "2026-12-08T14:30:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gm",
+      "title": "Phillip Merrick: pgEdge ColdFront Unites AI, Analytical and Transactional Workloads With One Single Postgres Interface",
+      "link": "https://postgr.es/p/9Gm",
+      "summary": "pgEdge ColdFront 1.0, now in GA, makes historical data easily accessible by agents and analytics software by unifying hot and cold storage tiers in a single logical Postgres database, all while reducing storage costs.From the earliest days of database management organizations have faced painful…",
+      "author": null,
+      "publishedAt": "2026-12-08T09:14:31.000Z"
     }
   ],
-  "totalIndexed": 534
+  "totalIndexed": 536
 }
