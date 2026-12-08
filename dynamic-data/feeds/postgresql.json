@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-08T05:55:38.345Z",
+  "updatedAt": "2026-12-08T09:59:04.291Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4273,7 +4273,15 @@
       "summary": "Why Average Active Sessions (AAS) is the first metric to check during a Postgres incident, how it grounds AI agents in real evidence, and how pg_ash 2.0 delivers zero-bloat ASH in one SQL file.",
       "author": null,
       "publishedAt": "2026-12-07T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gl",
+      "title": "Laurenz Albe: Tuning n_distinct to guide the query planner",
+      "link": "https://postgr.es/p/9Gl",
+      "summary": "Only recently, I wrote about forcing query plans with pg_stash_advice. There, I cautioned to use the tool carefully — often, it is better to guide the query planner rather than forcing it. Then, during a recent query tuning session with a customer, I got reminded of the old technique of tuning…",
+      "author": null,
+      "publishedAt": "2026-12-08T04:00:27.000Z"
     }
   ],
-  "totalIndexed": 533
+  "totalIndexed": 534
 }
