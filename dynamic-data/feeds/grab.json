@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-04T13:17:45.848Z",
+  "updatedAt": "2026-12-09T09:56:16.181Z",
   "items": [
     {
       "guid": "https://engineering.grab.com/how-grab-builds-and-runs-ai-agents-at-scale",
@@ -183,7 +183,15 @@
       "summary": "Introduction\nWe handle a lot of traffic, so we keep looking for ways to make our systems more efficient. One question led us to look closer at our application programming interface (API) responses: how much data were we sending more than once?\nIn some merchant-menu responses, multiple items shared…",
       "author": null,
       "publishedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "guid": "https://engineering.grab.com/part-1-grading-an-analytics-agent",
+      "title": "Part 1: Grading an analytics agent like an exam",
+      "link": "https://engineering.grab.com/part-1-grading-an-analytics-agent",
+      "summary": "Teams across Grab ask an artificial intelligence (AI) agent about fulfilment metrics, and its answers read confidently whether or not they are right. We measure that reliability with an exam written by the analysts who own each topic, a triage rule that routes each failure to the person who can fix…",
+      "author": null,
+      "publishedAt": "2026-12-09T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 22
+  "totalIndexed": 23
 }

@@ -1,188 +1,254 @@
 {
   "date": "2026-12-09",
-  "fetchedAt": "2026-12-09T03:06:56.930Z",
-  "previousCount": 6413,
+  "fetchedAt": "2026-12-09T09:56:21.934Z",
+  "previousCount": 6414,
   "currentCount": 6414,
-  "added": [
-    {
-      "id": 31526,
-      "name": "Uno Wallet",
-      "slug": "uno-wallet",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
-      "website": "https://myunowallet.com/",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "We are changing the way that people pay...",
-      "one_liner": "The AI mobile wallet that replaces Apple Pay",
-      "team_size": 2,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Fintech",
-      "subindustry": "Fintech -> Payments",
-      "launched_at": 1779834493,
-      "tags": [
-        "Fintech",
-        "Payments",
-        "Consumer",
-        "Infrastructure",
-        "AI"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Spring 2026",
-      "status": "Active",
-      "industries": [
-        "Fintech",
-        "Payments"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": true,
-      "url": "https://www.ycombinator.com/companies/uno-wallet"
-    }
-  ],
+  "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 928,
-      "name": "PickTrace",
-      "slug": "picktrace",
-      "batch": "Summer 2015",
-      "url": "https://www.ycombinator.com/companies/picktrace",
+      "id": 164,
+      "name": "Mino Games",
+      "slug": "mino-games",
+      "batch": "Winter 2011",
+      "url": "https://www.ycombinator.com/companies/mino-games",
       "changes": [
         {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 1007,
-      "name": "Deako",
-      "slug": "deako",
-      "batch": "Winter 2016",
-      "url": "https://www.ycombinator.com/companies/deako",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 1934,
-      "name": "Paladin",
-      "slug": "paladin",
-      "batch": "Summer 2018",
-      "url": "https://www.ycombinator.com/companies/paladin",
-      "changes": [
-        {
-          "field": "tags",
+          "field": "regions",
           "before": [
-            "SaaS",
-            "Drones",
-            "GovTech"
+            "United States of America",
+            "Canada",
+            "America / Canada"
           ],
           "after": [
-            "SaaS",
-            "Robotics",
-            "Drones",
-            "GovTech"
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "America / Canada"
           ]
         }
       ]
     },
     {
-      "id": 12639,
-      "name": "Banner",
-      "slug": "banner",
-      "batch": "Summer 2019",
-      "url": "https://www.ycombinator.com/companies/banner",
+      "id": 1615,
+      "name": "CocuSocial",
+      "slug": "cocusocial",
+      "batch": "Summer 2017",
+      "url": "https://www.ycombinator.com/companies/cocusocial",
       "changes": [
         {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
+          "field": "regions",
+          "before": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ]
         }
       ]
     },
     {
-      "id": 13179,
-      "name": "Signadot",
-      "slug": "signadot",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/signadot",
+      "id": 24254,
+      "name": "Okani",
+      "slug": "okani",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/okani",
       "changes": [
+        {
+          "field": "all_locations",
+          "before": "Mexico City, CDMX, Mexico; Remote",
+          "after": "Paris, Île-de-France, France; Mexico City, CDMX, Mexico; Remote"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Mexico",
+            "Latin America",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "France",
+            "Mexico",
+            "Europe",
+            "Latin America",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24530,
+      "name": "Float",
+      "slug": "float",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/float",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Honolulu, HI, USA; Remote",
+          "after": "Miami, FL, USA; Honolulu, HI, USA; Remote"
+        }
+      ]
+    },
+    {
+      "id": 24787,
+      "name": "Squire.ai",
+      "slug": "squire-ai",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/squire-ai",
+      "changes": [
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25394,
+      "name": "InferEdge",
+      "slug": "inferedge",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/inferedge",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 25946,
+      "name": "PropelAuth",
+      "slug": "propelauth",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/propelauth",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 26901,
+      "name": "FlyCode",
+      "slug": "flycode",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/flycode",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 7,
+          "after": 17
+        }
+      ]
+    },
+    {
+      "id": 28205,
+      "name": "Modulari-T",
+      "slug": "modulari-t",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/modulari-t",
+      "changes": [
+        {
+          "field": "regions",
+          "before": [
+            "Canada",
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "America / Canada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29152,
+      "name": "Statular",
+      "slug": "statular",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/statular",
+      "changes": [
+        {
+          "field": "name",
+          "before": "Cembla",
+          "after": "Statular"
+        },
+        {
+          "field": "slug",
+          "before": "cembla",
+          "after": "statular"
+        },
+        {
+          "field": "former_names",
+          "before": [
+            "Taylor",
+            "Taylor AI"
+          ],
+          "after": [
+            "Taylor",
+            "Taylor AI",
+            "Cembla"
+          ]
+        },
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/41b0a27e54d4ae8ccb5d6d44522528df85b7ed7a.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/df2238c459f7ae5a09ee77bf1b865a0caae6603b.png"
+        },
+        {
+          "field": "website",
+          "before": "https://cembla.com",
+          "after": "https://statular.com"
+        },
         {
           "field": "one_liner",
-          "before": "Scalable validation infrastructure for AI agents",
-          "after": "The verification platform for software factories"
-        }
-      ]
-    },
-    {
-      "id": 22294,
-      "name": "Clau",
-      "slug": "clau",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/clau",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 22884,
-      "name": "Rinsed",
-      "slug": "rinsed",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/rinsed",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 29333,
-      "name": "LemonSlice",
-      "slug": "lemonslice",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/lemonslice",
-      "changes": [
+          "before": "AI for legal & government",
+          "after": "Intake, drafting, and estate administration in one software platform."
+        },
         {
           "field": "tags",
           "before": [
-            "Consumer",
-            "Video",
-            "AI"
+            "SaaS",
+            "GovTech",
+            "B2B",
+            "Legal"
           ],
           "after": [
-            "Developer Tools",
-            "Generative AI",
-            "Video",
-            "AI"
+            "SaaS",
+            "B2B",
+            "Legal"
           ]
         }
       ]
@@ -195,31 +261,52 @@
       "url": "https://www.ycombinator.com/companies/parabolic-bio",
       "changes": [
         {
-          "field": "name",
-          "before": "GloGlo",
-          "after": "Parabolic Bio"
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/bf27e2b5fff1afcb51538ca47d0ce384847305c2.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ad95261a7e3eb5ec9677bd012530e48e0c3dceaa.png"
+        }
+      ]
+    },
+    {
+      "id": 29404,
+      "name": "Diana",
+      "slug": "diana",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/diana",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Mexico City, CDMX, Mexico"
         },
         {
-          "field": "slug",
-          "before": "gloglo",
-          "after": "parabolic-bio"
-        },
-        {
-          "field": "former_names",
+          "field": "regions",
           "before": [
-            "Markprompt",
-            "14.ai"
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
           ],
           "after": [
-            "Markprompt",
-            "14.ai",
-            "GloGlo"
+            "Mexico",
+            "Latin America",
+            "Remote",
+            "Partly Remote"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": 29439,
+      "name": "camelAI",
+      "slug": "camelai",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/camelai",
+      "changes": [
         {
-          "field": "website",
-          "before": "https://gloglo.com",
-          "after": "https://parabolic.bio"
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Dallas, TX, USA"
         }
       ]
     },
@@ -232,55 +319,207 @@
       "changes": [
         {
           "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 29815,
+      "name": "Propaya",
+      "slug": "propaya",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/propaya",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Aurora, IL, USA"
+        }
+      ]
+    },
+    {
+      "id": 30734,
+      "name": "Avelian Health",
+      "slug": "avelian-health",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/avelian-health",
+      "changes": [
+        {
+          "field": "name",
+          "before": "Avelis Health",
+          "after": "Avelian Health"
+        },
+        {
+          "field": "slug",
+          "before": "avelis-health",
+          "after": "avelian-health"
+        },
+        {
+          "field": "former_names",
+          "before": [
+            "Avelis"
+          ],
+          "after": [
+            "Avelis",
+            "Avelis Health"
+          ]
+        },
+        {
+          "field": "website",
+          "before": "https://avelishealth.com",
+          "after": "https://avelianhealth.com"
+        }
+      ]
+    },
+    {
+      "id": 30917,
+      "name": "Bravi",
+      "slug": "bravi",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/bravi",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 30933,
+      "name": "Nucleo",
+      "slug": "nucleo",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/nucleo",
+      "changes": [
+        {
+          "field": "isHiring",
           "before": true,
           "after": false
         }
       ]
     },
     {
-      "id": 30605,
-      "name": "Dedalus Labs",
-      "slug": "dedalus-labs",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/dedalus-labs",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 8,
-          "after": 6
-        }
-      ]
-    },
-    {
-      "id": 31254,
-      "name": "Sila",
-      "slug": "sila",
+      "id": 31289,
+      "name": "Fixture",
+      "slug": "fixture",
       "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/sila",
+      "url": "https://www.ycombinator.com/companies/fixture",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/30eef975f26ed420159ac335c08eb8b950705ee2.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png"
-        }
-      ]
-    },
-    {
-      "id": 31413,
-      "name": "Arga Labs",
-      "slug": "arga-labs",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/arga-labs",
-      "changes": [
+          "field": "website",
+          "before": "https://fixture.ai",
+          "after": "https://www.fixture.ai"
+        },
         {
           "field": "one_liner",
-          "before": "Real-world sandboxes to test and train AI agents",
-          "after": "Full-stack infrastructure to test and train self-improving agents"
+          "before": "An agentic CRM built for Startups",
+          "after": "Agentic GTM suite and AI-native CRM to find, win, and grow accounts"
         },
         {
           "field": "tags",
           "before": [],
           "after": [
+            "Sales",
+            "CRM",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32089,
+      "name": "Hoplite",
+      "slug": "hoplite",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/hoplite",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Effortlessly deploy cloud software factories.",
+          "after": "Deploy a swarm of coding agents on the cloud"
+        }
+      ]
+    },
+    {
+      "id": 32520,
+      "name": "Snowstone",
+      "slug": "snowstone",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/snowstone",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Boston, MA, USA"
+        }
+      ]
+    },
+    {
+      "id": 33178,
+      "name": "TovenAI",
+      "slug": "tovenai",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/tovenai",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "New York City, NY, USA"
+        }
+      ]
+    },
+    {
+      "id": 33313,
+      "name": "SubVysion",
+      "slug": "subvysion",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/subvysion",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Philadelphia, PA, USA"
+        }
+      ]
+    },
+    {
+      "id": 35092,
+      "name": "Biomes",
+      "slug": "biomes",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/biomes",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Deploying AI",
+          "after": "Deploying AI & Monetizing Data"
+        }
+      ]
+    },
+    {
+      "id": 42980,
+      "name": "Asterline",
+      "slug": "asterline",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/asterline",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Quantitative trading of prediction markets",
+          "after": "Autonomous AI research for prediction markets"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Fintech",
+            "Finance",
+            "Trading"
+          ],
+          "after": [
+            "Fintech",
+            "Trading",
             "AI"
           ]
         }
