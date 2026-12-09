@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-09T09:56:04.230Z",
+  "updatedAt": "2026-12-09T20:20:58.004Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4337,7 +4337,23 @@
       "summary": "When a PostgreSQL database starts to struggle, the first thing most organizations look at is the size of the instance. More CPU, more memory, a bigger plan. Sometimes that’s the right call. Often, though, the database is spending a big share of its effort on something that has nothing to do with…",
       "author": null,
       "publishedAt": "2026-12-08T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9GF",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add rudimentary table prioritization to autovacuum.",
+      "link": "https://postgr.es/p/9GF",
+      "summary": "On 27th of March 2026, Nathan Bossart committed patch: Add rudimentary table prioritization to autovacuum.   Autovacuum workers scan pg_class twice to collect the set of tables to process. The first pass is for plain relations and materialized views, and the second is for TOAST tables. When the…",
+      "author": null,
+      "publishedAt": "2026-12-09T20:01:49.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Gx",
+      "title": "Hollis Varden: Skip scan, virtual columns, NULL lookups and WAL compression on PostgreSQL 18",
+      "link": "https://postgr.es/p/9Gx",
+      "summary": "Thirteen small measurements this week, three of them on things that are new in PostgreSQL 18. I had to run two of them again, and I say why below.\nSetup\nPostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB, random_page_cost 4). MacBook Air M5, 24 GB RAM. Same…",
+      "author": null,
+      "publishedAt": "2026-12-09T15:15:19.000Z"
     }
   ],
-  "totalIndexed": 541
+  "totalIndexed": 543
 }

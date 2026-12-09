@@ -8,7 +8,7 @@
     "cloud-native",
     "service-mesh"
   ],
-  "updatedAt": "2026-10-26T22:08:06.259Z",
+  "updatedAt": "2026-12-09T20:20:57.991Z",
   "items": [
     {
       "guid": "https://istio.io/latest/blog/2026/traffic-extension-api/",
@@ -1337,7 +1337,15 @@
       "summary": "Istio’s ambient mode has steadily evolved across recent releases. Although it achieved GA in version 1.24, behavior has evolved as features have changed and stabilized in subsequent releases. With the release of Istio 1.29 and Kiali 2.25, we can now confidently state that tracing in ambient mode…",
       "author": null,
       "publishedAt": "2026-10-26T00:00:00.000Z"
+    },
+    {
+      "guid": "https://istio.io/latest/blog/2026/pqc-update/",
+      "title": "Istio PQC Update",
+      "link": "https://istio.io/latest/blog/2026/pqc-update/",
+      "summary": "The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA advisory recommending the immediate adoption of post-quantum cryptography.\nSummary\nIstio 1.32+ supports the NSA’s recommended hybrid curve by…",
+      "author": null,
+      "publishedAt": "2026-12-09T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 166
+  "totalIndexed": 167
 }

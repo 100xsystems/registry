@@ -8,7 +8,7 @@
     "caching",
     "performance"
   ],
-  "updatedAt": "2026-12-07T18:53:48.138Z",
+  "updatedAt": "2026-12-09T20:21:06.986Z",
   "items": [
     {
       "guid": "https://redis.io/blog/context-assembly-building-the-prompt-the-model-sees/",
@@ -457,7 +457,15 @@
       "summary": "Redis 8.12 lets you fit larger audiences, leaderboards, and vector indexes into the memory you already have. \n\nRedis 8.12 delivers the following improvements:\n\nCompressed bitmaps delivered 5.4× the BITCOUNT throughput with 57% less server memory\n\nComp...",
       "author": "Bosmat Tuvel",
       "publishedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "guid": "https://redis.io/blog/how-agent-memory-works-from-capture-to-forgetting/",
+      "title": "How agent memory works, from capture to forgetting",
+      "link": "https://redis.io/blog/how-agent-memory-works-from-capture-to-forgetting/",
+      "summary": "In a previous article, we explored what agent memory is: the system outside the model that keeps what matters from one conversation and hands it back in the next. We looked at session memory, long-term memory and why every memory needs an owner and a ...",
+      "author": "Samuel Agbede",
+      "publishedAt": "2026-12-09T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 56
+  "totalIndexed": 57
 }

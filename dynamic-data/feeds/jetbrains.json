@@ -8,7 +8,7 @@
     "ide",
     "programming-languages"
   ],
-  "updatedAt": "2026-12-08T23:09:43.953Z",
+  "updatedAt": "2026-12-09T20:21:06.991Z",
   "items": [
     {
       "guid": "https://blog.jetbrains.com/?post_type=rscpp&p=725420",
@@ -1817,7 +1817,47 @@
       "summary": "Today, we’re introducing DataGrip for VS Code, available through our Early Access Program. It brings DataGrip’s database tooling to VS Code, with purpose-built MCP tools, database skills, and controls for agent access. AI agents can explore schemas, write SQL, and import files for you. But they…",
       "author": "Stanislav Garkusha",
       "publishedAt": "2026-12-08T16:56:59.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=kotlin&p=766685",
+      "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
+      "link": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/",
+      "summary": "Swift export is now in Beta, starting with Kotlin 2.5.0. It turns the shared Kotlin code of a Kotlin Multiplatform project into a Swift API, with no Objective-C layer in between. For iOS developers, shared code now looks like the rest of their Swift code: try await for suspending functions, for try…",
+      "author": "Ekaterina Petrova",
+      "publishedAt": "2026-12-09T16:00:03.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=teamcity&p=766305",
+      "title": "Best Jenkins Alternatives in 2027: Self-Hosted, Cloud, and Free Options",
+      "link": "https://blog.jetbrains.com/teamcity/2026/12/best-jenkins-alternatives/",
+      "summary": "Jenkins is still everywhere. According to the State of Developer Ecosystem 2026, 37% of developers who use CI at work use it, almost level with GitHub Actions (38%), and it leads in companies with more than 1,000 employees. It’s also the tool teams most often leave. Among organizations that changed…",
+      "author": "Olga Bedrina",
+      "publishedAt": "2026-12-09T13:25:56.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=air&p=765790",
+      "title": "Introducing Kite: An AI Agent in Slack That Works the Way Your Team Does",
+      "link": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+      "summary": "Today we’re opening the Early Access Program for Kite, an AI agent in Slack for software teams. Kite learns how your team builds software from your code, channels, and tickets, and applies that context to every task. As part of Air, Kite lets you set up custom environments and connectors, and…",
+      "author": "Dmitry Savelev",
+      "publishedAt": "2026-12-09T10:52:13.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=rust&p=766339",
+      "title": "The Review Work Behind AI Contributions to Open Source: Rust LLM policy",
+      "link": "https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/",
+      "summary": "Your pull request asks reviewers to do more than read a diff. They need to understand the problem, judge the approach, and decide whether the change will work in the project. AI can help produce code, but you still need to make the contribution understandable and reviewable. In our latest RustRover…",
+      "author": "Irina Mihajlovic",
+      "publishedAt": "2026-12-09T09:44:36.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=go&p=748421",
+      "title": "GoLand’s Debugger Skill: An AI Agent at the Breakpoint",
+      "link": "https://blog.jetbrains.com/go/2026/12/09/goland-debugger-skill/",
+      "summary": "One of your Go tests has started failing. You run it again and get the same failure. Now you need to find where the code stops doing what the test expects. You could set a breakpoint and follow the failing test through the code yourself. With GoLand’s goland-debugger skill, you can also ask your AI…",
+      "author": "Artem Pronichev",
+      "publishedAt": "2026-12-09T07:27:51.000Z"
     }
   ],
-  "totalIndexed": 226
+  "totalIndexed": 231
 }

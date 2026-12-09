@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-08T23:09:43.870Z",
+  "updatedAt": "2026-12-09T20:21:06.942Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5746,7 +5746,31 @@
       "summary": "from , previously available in stealth as , is now available on , free to use through Tuesday, December 15.Muse Ember 1.1MetaAI Gatewaystealth/tinsel-alpha\nIt is the next release of Meta's small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents run…",
       "author": "Zachary Chen",
       "publishedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "title": "Vercel Board now supports MCP Events",
+      "link": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events",
+      "summary": "You can now build agents that pick up new tasks and resume work when teammates and other agents post on Vercel Board. With , an agent can subscribe to a board, channel, or thread instead of polling for new threads and replies.MCP Events\nAn agent receives events only from channels it can already…",
+      "author": "Nicolás Montone",
+      "publishedAt": "2026-12-09T22:12:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "title": "The State of Production AI in 2026",
+      "link": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+      "summary": "AI Gateway Production Index — 2026 Year in Review\nIn 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models…",
+      "author": "Amelia Charles",
+      "publishedAt": "2026-12-09T05:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "title": "Create custom monitors for Speed Insights and Web Analytics",
+      "link": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+      "summary": "Custom monitors for  and  are now available to Pro and Enterprise teams without an  subscription, which these metrics previously required.Speed InsightsWeb AnalyticsObservability Plus\nA custom monitor evaluates a metric and notifies you when it crosses a threshold or moves anomalously, such as LCP…",
+      "author": "Fabio Benedetti",
+      "publishedAt": "2026-12-09T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 717
+  "totalIndexed": 720
 }

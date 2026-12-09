@@ -1,124 +1,181 @@
 # YC Company Changes for 2026-12-09
 
 - Previous total: 6414
-- Current total: 6414
-- Added: 0
+- Current total: 6415
+- Added: 1
 - Removed: 0
-- Updated: 25
+- Updated: 31
 
+
+## Added Companies
+
+- [sotto](https://www.ycombinator.com/companies/sotto) (Summer 2025) — A ring you whisper to. It types wherever your cursor is.
 
 ## Updated Companies
 
-### [Mino Games](https://www.ycombinator.com/companies/mino-games)
+### [True Link](https://www.ycombinator.com/companies/true-link)
 
-- `regions`: United States of America,Canada,America / Canada → United States of America,Canada,America / Canada,America / Canada
+- `stage`: Early → Growth
 
-### [CocuSocial](https://www.ycombinator.com/companies/cocusocial)
+### [PickTrace](https://www.ycombinator.com/companies/picktrace)
 
-- `regions`: Canada,United States of America,America / Canada,Remote,Fully Remote → Canada,United States of America,America / Canada,America / Canada,Remote,Fully Remote
+- `stage`: Early → Growth
 
-### [Okani](https://www.ycombinator.com/companies/okani)
+### [Deako](https://www.ycombinator.com/companies/deako)
 
-- `all_locations`: Mexico City, CDMX, Mexico; Remote → Paris, Île-de-France, France; Mexico City, CDMX, Mexico; Remote
-- `regions`: Mexico,Latin America,Remote,Fully Remote → France,Mexico,Europe,Latin America,Remote,Fully Remote
+- `stage`: Early → Growth
 
-### [Float](https://www.ycombinator.com/companies/float)
+### [Opentrons](https://www.ycombinator.com/companies/opentrons)
 
-- `all_locations`: Honolulu, HI, USA; Remote → Miami, FL, USA; Honolulu, HI, USA; Remote
+- `stage`: Early → Growth
 
-### [Squire.ai](https://www.ycombinator.com/companies/squire-ai)
+### [Seneca Systems](https://www.ycombinator.com/companies/seneca-systems)
 
-- `regions`: United States of America,Canada,America / Canada,Remote,Partly Remote → United States of America,Canada,America / Canada,America / Canada,Remote,Partly Remote
+- `small_logo_thumb_url`: /company/thumb/missing.png → https://bookface-images.s3.amazonaws.com/small_logos/3c8713802e10b140f2aa94c64d409264b3844124.png
 
-### [InferEdge](https://www.ycombinator.com/companies/inferedge)
-
-- `isHiring`: true → false
-
-### [PropelAuth](https://www.ycombinator.com/companies/propelauth)
-
-- `isHiring`: true → false
-
-### [FlyCode](https://www.ycombinator.com/companies/flycode)
-
-- `team_size`: 7 → 17
-
-### [Modulari-T](https://www.ycombinator.com/companies/modulari-t)
-
-- `regions`: Canada,United States of America,America / Canada → Canada,United States of America,America / Canada,America / Canada
-
-### [Statular](https://www.ycombinator.com/companies/statular)
-
-- `name`: Cembla → Statular
-- `slug`: cembla → statular
-- `former_names`: Taylor,Taylor AI → Taylor,Taylor AI,Cembla
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/41b0a27e54d4ae8ccb5d6d44522528df85b7ed7a.png → https://bookface-images.s3.amazonaws.com/small_logos/df2238c459f7ae5a09ee77bf1b865a0caae6603b.png
-- `website`: https://cembla.com → https://statular.com
-- `one_liner`: AI for legal & government → Intake, drafting, and estate administration in one software platform.
-- `tags`: SaaS,GovTech,B2B,Legal → SaaS,B2B,Legal
-
-### [Parabolic Bio](https://www.ycombinator.com/companies/parabolic-bio)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/bf27e2b5fff1afcb51538ca47d0ce384847305c2.png → https://bookface-images.s3.amazonaws.com/small_logos/ad95261a7e3eb5ec9677bd012530e48e0c3dceaa.png
-
-### [Diana](https://www.ycombinator.com/companies/diana)
-
-- `all_locations`: San Francisco, CA, USA → Mexico City, CDMX, Mexico
-- `regions`: United States of America,America / Canada,Remote,Partly Remote → Mexico,Latin America,Remote,Partly Remote
-
-### [camelAI](https://www.ycombinator.com/companies/camelai)
-
-- `all_locations`: San Francisco, CA, USA → Dallas, TX, USA
-
-### [Theseus](https://www.ycombinator.com/companies/theseus)
+### [Culdesac](https://www.ycombinator.com/companies/culdesac)
 
 - `isHiring`: false → true
 
-### [Propaya](https://www.ycombinator.com/companies/propaya)
-
-- `all_locations`: San Francisco, CA, USA → Aurora, IL, USA
-
-### [Avelian Health](https://www.ycombinator.com/companies/avelian-health)
-
-- `name`: Avelis Health → Avelian Health
-- `slug`: avelis-health → avelian-health
-- `former_names`: Avelis → Avelis,Avelis Health
-- `website`: https://avelishealth.com → https://avelianhealth.com
-
-### [Bravi](https://www.ycombinator.com/companies/bravi)
-
-- `isHiring`: false → true
-
-### [Nucleo](https://www.ycombinator.com/companies/nucleo)
+### [Trexo Robotics](https://www.ycombinator.com/companies/trexo-robotics)
 
 - `isHiring`: true → false
 
-### [Fixture](https://www.ycombinator.com/companies/fixture)
+### [Beacons](https://www.ycombinator.com/companies/beacons)
 
-- `website`: https://fixture.ai → https://www.fixture.ai
-- `one_liner`: An agentic CRM built for Startups → Agentic GTM suite and AI-native CRM to find, win, and grow accounts
-- `tags`:  → Sales,CRM,AI
+- `isHiring`: true → false
 
-### [Hoplite](https://www.ycombinator.com/companies/hoplite)
+### [Increase](https://www.ycombinator.com/companies/increase)
 
-- `one_liner`: Effortlessly deploy cloud software factories. → Deploy a swarm of coding agents on the cloud
+- `stage`: Early → Growth
 
-### [Snowstone](https://www.ycombinator.com/companies/snowstone)
+### [Encord](https://www.ycombinator.com/companies/encord)
 
-- `all_locations`: San Francisco, CA, USA → Boston, MA, USA
+- `stage`: Growth → Early
 
-### [TovenAI](https://www.ycombinator.com/companies/tovenai)
+### [Rupin](https://www.ycombinator.com/companies/rupin)
 
-- `all_locations`: San Francisco, CA, USA → New York City, NY, USA
+- `name`: Udhaar App → Rupin
+- `slug`: udhaar-app → rupin
+- `former_names`:  → Udhaar App
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png → https://bookface-images.s3.amazonaws.com/small_logos/0e6f5c8b9d88b44ea884df22e8e4434a4cdbbb7b.png
+- `website`: https://udhaar.pk/ → https://rupin.pk/
+- `one_liner`: We're Khatabook / OkCredit for Pakistan → Licensed wallet for SMEs in Pakistan, merging banking and bookkeeping.
+- `team_size`: 32 → 86
+- `subindustry`: Fintech -> Payments → Fintech
+- `industries`: Fintech,Payments → Fintech
 
-### [SubVysion](https://www.ycombinator.com/companies/subvysion)
+### [Rinsed](https://www.ycombinator.com/companies/rinsed)
 
-- `all_locations`: San Francisco, CA, USA → Philadelphia, PA, USA
+- `stage`: Early → Growth
 
-### [Biomes](https://www.ycombinator.com/companies/biomes)
+### [Alrighty](https://www.ycombinator.com/companies/alrighty)
 
-- `one_liner`: Deploying AI → Deploying AI & Monetizing Data
+- `one_liner`: Email that only shows you what matters. → The smart inbox that only shows you what matters.
 
-### [Asterline](https://www.ycombinator.com/companies/asterline)
+### [Pillar](https://www.ycombinator.com/companies/pillar)
 
-- `one_liner`: Quantitative trading of prediction markets → Autonomous AI research for prediction markets
-- `tags`: Fintech,Finance,Trading → Fintech,Trading,AI
+- `status`: Active → Acquired
+
+### [Exa](https://www.ycombinator.com/companies/exa)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/9a54e5c11b9f296fb3be7980c9aaaf6ddd2f0c8c.png → https://bookface-images.s3.amazonaws.com/small_logos/d0c2bcdd36bc7779d0b9490c7a2c94f02027d877.png
+
+### [Shaped](https://www.ycombinator.com/companies/shaped)
+
+- `status`: Active → Acquired
+- `stage`: Growth → Early
+
+### [Substrate](https://www.ycombinator.com/companies/substrateco)
+
+- `name`: Blockscope → Substrate
+- `slug`: blockscope → substrateco
+- `former_names`: https://www.blockscope.co/ → https://www.blockscope.co/,Blockscope
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png → https://bookface-images.s3.amazonaws.com/small_logos/1a7a0c5a77bec9b367d2cab271bad0a877233086.png
+- `website`: https://www.blockscope.co/ → https://substrateco.xyz/
+- `one_liner`: Palantir for Web3 → Open-source agentic Slack: a workspace for you and your agents
+- `subindustry`: B2B -> Infrastructure → B2B -> Productivity
+- `industries`: B2B,Infrastructure → B2B,Productivity
+
+### [Honeydew](https://www.ycombinator.com/companies/honeydew)
+
+- `status`: Active → Acquired
+
+### [Infinia](https://www.ycombinator.com/companies/infinia)
+
+- `stage`: Early → Growth
+
+### [Shekel Mobility](https://www.ycombinator.com/companies/shekel-mobility)
+
+- `all_locations`: Lagos, LA, Nigeria; San Francisco, CA, USA → Delaware City, DE, USA; San Francisco, CA, USA
+- `one_liner`: B2B marketplace for Auto Dealers in Africa → Financial and trade infrastructure for Africa's car dealers
+- `team_size`: 18 → 30
+- `industry`: Fintech → B2B
+- `subindustry`: Fintech → B2B -> Infrastructure
+- `industries`: Fintech → B2B,Infrastructure
+- `regions`: Nigeria,United States of America,Africa,America / Canada → United States of America,America / Canada
+
+### [Respan](https://www.ycombinator.com/companies/respan)
+
+- `one_liner`: Open-source, extensible AI gateway with observability and evals → Real-time foundation models and gateway infrastructure
+- `team_size`: 17 → 16
+- `tags`: AIOps,Developer Tools,SaaS,Monitoring,AI → Machine Learning,Computer Vision,Open Source,Infrastructure,AI
+- `app_video_public`: true → false
+
+### [Parallel](https://www.ycombinator.com/companies/parallel)
+
+- `website`: https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory → https://www.beparallel.com/
+- `one_liner`: AI agents for healthcare admin → AI agents that run hospitals' hardest workflows
+- `team_size`: 15 → 40
+- `tags`: Healthcare,Automation,AI → Health Tech,Automation,AI
+- `isHiring`: false → true
+- `stage`: Growth → Early
+
+### [InspectMind AI](https://www.ycombinator.com/companies/inspectmind-ai)
+
+- `one_liner`: AI agent for construction drawings review → AI that catches costly errors in construction plans before they're…
+
+### [Saffron](https://www.ycombinator.com/companies/saffron-sh)
+
+- `name`: Stardrift → Saffron
+- `slug`: stardrift → saffron-sh
+- `former_names`: Kopfkino,Moonglow → Kopfkino,Moonglow,Stardrift
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png → https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png
+- `website`: https://stardrift.ai → https://saffron.sh
+- `one_liner`: AI travel planner → The code host for your team & agents
+- `team_size`: 3 → 2
+- `industry`: Consumer → B2B
+- `subindustry`: Consumer -> Travel, Leisure and Tourism → B2B -> Infrastructure
+- `tags`: Consumer,Travel,AI → Developer Tools,Infrastructure,AI
+- `isHiring`: true → false
+- `industries`: Consumer,Travel, Leisure and Tourism → B2B,Infrastructure
+
+### [Unusual](https://www.ycombinator.com/companies/unusual)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/cd15b298040da78745561fe92b10fb7b1c25f4d5.png → https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png
+- `one_liner`: Market to AI agents → Win your AI audience
+- `team_size`: 4 → 6
+
+### [SAMMY Labs](https://www.ycombinator.com/companies/sammy-labs)
+
+- `isHiring`: true → false
+
+### [QFEX](https://www.ycombinator.com/companies/qfex)
+
+- `team_size`: 14 → 21
+
+### [Paper Instruments](https://www.ycombinator.com/companies/paper-instruments)
+
+- `team_size`: 3 → 5
+
+### [Ditto Biosciences](https://www.ycombinator.com/companies/ditto-biosciences)
+
+- `team_size`: 4 → 3
+
+### [Floracene](https://www.ycombinator.com/companies/floracene)
+
+- `team_size`: 2 → 3
+
+### [Nodus Compute](https://www.ycombinator.com/companies/nodus-compute)
+
+- `demo_day_video_public`: false → true

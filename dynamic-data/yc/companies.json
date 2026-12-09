@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T09:56:21.941Z",
-  "count": 6414,
+  "fetchedAt": "2026-12-09T20:21:15.040Z",
+  "count": 6415,
   "companies": [
     {
       "id": 45321,
@@ -7851,7 +7851,7 @@
       ],
       "stage": "Early",
       "app_video_public": false,
-      "demo_day_video_public": false,
+      "demo_day_video_public": true,
       "app_answers": null,
       "question_answers": false,
       "url": "https://www.ycombinator.com/companies/nodus-compute"
@@ -17192,7 +17192,7 @@
       "all_locations": "New York City, NY, USA",
       "long_description": "Floracene lets any healthcare operator describe the internal tool they need and deploy it in one click - connected to production data, with read and write access scoped by the user. Think Lovable or Retool, except purpose-built for the needs of healthcare business that has no engineering team.\r\n\r\nThe bottleneck in healthcare isn't building anymore. Anyone can vibecode an 80% solution in an afternoon, custom to their own workflow, with people already on staff. The tool then dies locally on the builder’s computer, because IT (correctly) won't let anyone deploy a tool touching PHI without first-class authentication and permissioning. Our first customer had multiple employees who had each built useful tools and dashboards locally, but couldn’t actually share these with coworkers or connect to their core practice data. Within weeks of implementing Floracene, they were able to consolidate their BI tooling into Floracene and shipped 4 net-new to production.\r\n\r\nA staggering ~$200B is spent on administrative software in healthcare every year in the US. Tens of thousands of those companies still run core operations on spreadsheets, and we're at the top of the first inning of AI adoption.\r\n\r\nAsaph and Jonah met on the hospitals team at Palantir two years ago, and have each spent the last four years in the plumbing of US healthcare: claims, eligibility, and payor contracting. Asaph was an early PM at Garner. Jonah was a founding engineer at Metriport (YC S22) after starting his own fax-automation startup for fertility clinics.",
       "one_liner": "Vibecode + deploy HIPAA-compliant internal tools, no eng team needed",
-      "team_size": 2,
+      "team_size": 3,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -24743,7 +24743,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/53a6cd89169bae47c2b36df57db7197b466fab96.png",
       "website": "https://www.synphony.co/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Synphony Robotics trains and deploys robots for factories, processors, and other industrial facilities. Our product, Forte, works across robot hardware. We commit to 12 weeks from signing to deployment.\r\n\r\nOur robots are working in real facilities right now.\r\n\r\nCo-Founder & CEO: Neil S Gawande",
+      "long_description": "Synphony Robotics trains and deploys robots for factories, processors, and other industrial facilities. Our product, Forte, works across robot hardware. We commit to 12 weeks from signing to deployment.\r\n\r\nOur robots are working in real facilities right now.\r\n\r\nCo-Founder & CEO: Neil S Gawande\r\nCo-Founder & CBO: Sean Wu\r\nCo-Founder & CTO: Lucas Amlicke",
       "one_liner": "Train and deploy robots for any task in any embodiment, quickly.",
       "team_size": 15,
       "highlight_black": false,
@@ -30433,9 +30433,9 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0d5b227bb99dde80a75d7008740db6747b12af69.png",
       "website": "https://www.dittobio.com/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Ditto Bio discovers drugs for autoimmune diseases by harnessing parasite biology. Viruses, ticks, and worms have experimented over millions of years to create proteins that control the human immune system. We use AI to identify these proteins and engineer them into next-generation autoimmune therapies.\r\n\r\nOur team is three PhD scientists from UCSF, UCSD, and UC Berkeley who have worked together for 3+ years in biotech. We have deep expertise in parasite biology, computational biology, and software for AI-based protein structure prediction",
+      "long_description": "Ditto Bio discovers drugs for autoimmune diseases by harnessing parasite biology. Viruses, ticks, and worms have experimented over millions of years to create proteins that control the human immune system. We use AI to identify these proteins and engineer them into next-generation autoimmune therapies.\r\n\r\nWe are PhD scientists who have trained at UCSF, UCSD, and UC Berkeley and have worked together for 3+ years in biotech. We have deep expertise in parasite biology, computational biology, and software for AI-based protein structure prediction",
       "one_liner": "Evolutionary intelligence for autoimmune disease",
-      "team_size": 4,
+      "team_size": 3,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -43719,6 +43719,50 @@
       "url": "https://www.ycombinator.com/companies/luminal"
     },
     {
+      "id": 30803,
+      "name": "sotto",
+      "slug": "sotto",
+      "former_names": [
+        "Mobile Operator",
+        "Sotto"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bf528c0d9a195215a8a1af2433c51f6e80c5b81f.png",
+      "website": "https://sottoring.com",
+      "all_locations": "Shenzhen, Guangdong, China",
+      "long_description": "sotto is a ring you whisper to.\r\n\r\nTalk to Claude and ChatGPT without anyone hearing you.\r\n\r\nIn an open space, a coffee shop, wherever you are.",
+      "one_liner": "A ring you whisper to. It types wherever your cursor is.",
+      "team_size": 1,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "Consumer",
+      "subindustry": "Consumer",
+      "launched_at": 1754272215,
+      "tags": [
+        "Consumer",
+        "Consumer Products"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Summer 2025",
+      "status": "Active",
+      "industries": [
+        "Consumer"
+      ],
+      "regions": [
+        "China",
+        "East Asia"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/sotto"
+    },
+    {
       "id": 30802,
       "name": "Freya",
       "slug": "freya",
@@ -55146,9 +55190,9 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b0612dcacbdc26af352611e30ccd5d9b8e4dfc31.png",
       "website": "https://www.paperinstruments.com/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Paper Instruments post-trains LLMs to accelerate knowledge work.",
+      "long_description": "Paper Instruments trains open models for professional work. We make Ultramarine Work, an AI assistant for work built for over 130 jobs (https://www.paperinstruments.com/work), and Ultramarine 1 Flash, our open model for finance, law, consulting and operations (https://www.paperinstruments.com/models).",
       "one_liner": "Open-source frontier models for knowledge work",
-      "team_size": 3,
+      "team_size": 5,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -57393,7 +57437,7 @@
       "all_locations": "New York City, NY, USA",
       "long_description": "QFEX is the 24/7 exchange for traditional financial markets.\r\n\r\nWe let you trade US equities, commodities and FX pairs with (or without) leverages of up to 100x. On QFEX, UX comes first: brokerless market access, seamless integration with traditional payment rails, and ultra-efficient Perpetual Futures offered over all asset classes. Trading has never been simpler, cheaper or fairer than with QFEX.\r\n\r\nFounded by Quants and Engineers from Citadel & Tower Research who saw an opportunity to make markets how they always should have been, QFEX will eventually replace the entire $100 billion exchange and clearing industry.",
       "one_liner": "24/7 Global Stock Exchange",
-      "team_size": 14,
+      "team_size": 21,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -58040,7 +58084,7 @@
       "tags": [],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Winter 2025",
       "status": "Active",
@@ -66838,12 +66882,12 @@
       "former_names": [
         "Aditto"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cd15b298040da78745561fe92b10fb7b1c25f4d5.png",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/37529689dae4605d25132c2a4cc2940590e105af.png",
       "website": "https://unusual.ai",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "AI agents are the newest audience brands need to speak to, but go-to-market teams don't have the tools to understand how they form opinions or make decisions.\r\n\r\nUnusual helps brands in the Fortune 100 and scale-ups like Change.org and Astronomer drive more sales and win more market share by shifting how AI models perceive their offerings.\r\n\r\nWe work closely with every brand to (1) identify the root cause of AI misperception, (2) align on marketing, sales, and product strategies that appeal to agents, and (3) build infrastructure and content that makes their strongest proof more legible to agents.\r\n\r\nOur methodology centers on applying black-box interpretability techniques to AI agents like ChatGPT and Claude to understand how they form opinions about a brand and its competitors. Seeing the *why* behind each opinion gives us the ability to create targeted interventions that change them.",
-      "one_liner": "Market to AI agents",
-      "team_size": 4,
+      "long_description": "Unusual is a research-driven growth consultancy that helps companies build a program to win AI recommendations at scale. \r\n\r\nWinning AI recommendations requires more than visibility (AEO/GEO). It requires understanding how AI makes decisions and why it holds the beliefs that it does, and then giving agents the tools and infrastructure they need to engage with businesses. We help growth teams at Change.org, Remitly, and Monarch engage and convert agents at scale.\r\n\r\nOur methodology centers on applying black-box interpretability techniques to AI agents like ChatGPT and Claude to understand how they form opinions about a brand and its competitors. Seeing the *why* behind each opinion gives us the ability to create targeted interventions that change them.",
+      "one_liner": "Win your AI audience",
+      "team_size": 6,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -77972,38 +78016,39 @@
     },
     {
       "id": 29654,
-      "name": "Stardrift",
-      "slug": "stardrift",
+      "name": "Saffron",
+      "slug": "saffron-sh",
       "former_names": [
         "Kopfkino",
-        "Moonglow"
+        "Moonglow",
+        "Stardrift"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/509f2048cdd77eab05ee8a3d68e8bbc31e9d9af1.png",
-      "website": "https://stardrift.ai",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/12fb972ed68181641ef50822503baf6b741acff1.png",
+      "website": "https://saffron.sh",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Stardrift is an AI travel planner. We help our users find and book flights, hotels and activities for their vacations.",
-      "one_liner": "AI travel planner",
-      "team_size": 3,
+      "long_description": "Saffron is the code host for your team & agents: version control and code review in one place.",
+      "one_liner": "The code host for your team & agents",
+      "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
-      "industry": "Consumer",
-      "subindustry": "Consumer -> Travel, Leisure and Tourism",
+      "industry": "B2B",
+      "subindustry": "B2B -> Infrastructure",
       "launched_at": 1721868567,
       "tags": [
-        "Consumer",
-        "Travel",
+        "Developer Tools",
+        "Infrastructure",
         "AI"
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2024",
       "status": "Active",
       "industries": [
-        "Consumer",
-        "Travel, Leisure and Tourism"
+        "B2B",
+        "Infrastructure"
       ],
       "regions": [
         "United States of America",
@@ -78014,7 +78059,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/stardrift"
+      "url": "https://www.ycombinator.com/companies/saffron-sh"
     },
     {
       "id": 29653,
@@ -80624,8 +80669,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/380201f9cadb6a3d51cb0328080b2378d425269f.png",
       "website": "https://www.inspectmind.ai",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "An AI agent that catches issues in construction drawings before they become costly rework and project delays",
-      "one_liner": "AI agent for construction drawings review",
+      "long_description": "InspectMind reviews construction drawings, specifications and building codes the way a senior reviewer would, then flags every conflict, missing detail and code issue with the sheet and spot it's on.\r\n\r\nHome builders use us to check plans and deal packages before they commit to a land deal or start construction. We find the gaps, savings and change orders that would otherwise show up in the field. Architects, engineers and contractors use us for QA/QC before permit submittal and bid.\r\n\r\nMore than 600 companies have used InspectMind to review their drawings. We use several frontier AI models together and a library of code and spec knowledge, so a full plan set is reviewed in hours instead of weeks.",
+      "one_liner": "AI that catches costly errors in construction plans before they're…",
       "team_size": 6,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -86723,11 +86768,11 @@
         "Kiosk"
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/49003875f2b0e7d5e2b5e10ad67e7b43f3aeb43f.png",
-      "website": "https://www.beparallel.com/?utm_source=ycombinator&utm_medium=directory",
+      "website": "https://www.beparallel.com/",
       "all_locations": "Paris, Île-de-France, France",
-      "long_description": "We build AI agents that automate healthcare admin workflows. Our agents navigate legacy hospital software like humans (using mouse and keyboard) and automate end-to-end workflows (starting with medical coding), freeing medical professionals from manual tasks.",
-      "one_liner": "AI agents for healthcare admin",
-      "team_size": 15,
+      "long_description": "At Parallel, we build AI agents that run hospitals' hardest workflows\r\n\r\nWe build a platform of AI agents that take on the complex, repetitive workflows clogging hospitals, so doctors and staff can get back to patients.\r\n\r\nOur agents work directly on the systems hospitals already run, without heavy integration projects. That's our edge, and it's a hard technical problem.\r\nOur first agent automates medical coding.\r\n\r\nWe're in hypergrowth: seed and a $20M Series A led by Index Ventures closed in under a year, 800+ customers, a team of 40+ and an international expansion underway.\r\n\r\nAnd it's still day one! The architecture, the agent platform and the engineering culture are yours to shape.",
+      "one_liner": "AI agents that run hospitals' hardest workflows",
+      "team_size": 40,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -86735,13 +86780,13 @@
       "subindustry": "Healthcare -> Healthcare IT",
       "launched_at": 1707957478,
       "tags": [
-        "Healthcare",
+        "Health Tech",
         "Automation",
         "AI"
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Winter 2024",
       "status": "Active",
@@ -86753,7 +86798,7 @@
         "France",
         "Europe"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -87589,9 +87634,9 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/511c79fc4e10857bff72dd38626234991f19c62c.png",
       "website": "https://respan.ai",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Respan is an open-source AI gateway that helps companies run reliable AI applications at scale. Written in Rust and designed to be extended, it gives developers control over how their applications connect to models and providers. Respan combines the gateway with observability and evaluations so teams can understand agent behavior, resolve issues and improve quality in production. The platform processes over 10T tokens each month and supports more than 6.5M end users.",
-      "one_liner": "Open-source, extensible AI gateway with observability and evals",
-      "team_size": 17,
+      "long_description": "Respan is an AI research company building real-time foundation models and gateway infrastructure. \r\n\r\nSpan-03 is the first stateful perception model with unlimited memory. It watches streaming video, remembers what it sees and answers questions in plain language at five frames a second for $0.20 an hour, 400x cheaper than LLMs.\r\n\r\nSpan-02 is an open-weight decision model that takes a deadline and returns its best decision so far. It sits on the Pareto frontier of decision quality and latency. Span-01 ranks first on the Behavior Benchmark at 700x lower cost than GPT-6 Luna. \r\n\r\nRespan Gateway is one open-source API for 1,000+ models with observability and evals on every call. It has served 80T+ tokens for teams including Retell AI, Mem0 and AlphaSense. Respan is based in the San Francisco Bay Area and backed by Gradient and Y Combinator.",
+      "one_liner": "Real-time foundation models and gateway infrastructure",
+      "team_size": 16,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -87599,10 +87644,10 @@
       "subindustry": "B2B -> Infrastructure",
       "launched_at": 1711136962,
       "tags": [
-        "AIOps",
-        "Developer Tools",
-        "SaaS",
-        "Monitoring",
+        "Machine Learning",
+        "Computer Vision",
+        "Open Source",
+        "Infrastructure",
         "AI"
       ],
       "tags_highlighted": [],
@@ -87622,7 +87667,7 @@
         "Partly Remote"
       ],
       "stage": "Early",
-      "app_video_public": true,
+      "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
@@ -106145,15 +106190,15 @@
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/317b78e8b020f4585c1d370268635374dbd5c4a4.png",
       "website": "https://www.shekelmobility.com/",
-      "all_locations": "Lagos, LA, Nigeria; San Francisco, CA, USA",
-      "long_description": "Our platform helps car dealers find, finance and sell more cars in the $30B African used Car market.\r\n\r\nWe are building the largest auto dealership ecosystem ; powering $10Bn transactions annually\r\n\r\n",
-      "one_liner": "B2B marketplace for Auto Dealers in Africa",
-      "team_size": 18,
+      "all_locations": "Delaware City, DE, USA; San Francisco, CA, USA",
+      "long_description": "\r\nWe help dealers finance, import and sell cars — $300M+ in transactions across 2,400 dealers in Nigeria and Kenya.",
+      "one_liner": "Financial and trade infrastructure for Africa's car dealers",
+      "team_size": 30,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
-      "industry": "Fintech",
-      "subindustry": "Fintech",
+      "industry": "B2B",
+      "subindustry": "B2B -> Infrastructure",
       "launched_at": 1670346791,
       "tags": [
         "Fintech",
@@ -106167,12 +106212,11 @@
       "batch": "Winter 2023",
       "status": "Active",
       "industries": [
-        "Fintech"
+        "B2B",
+        "Infrastructure"
       ],
       "regions": [
-        "Nigeria",
         "United States of America",
-        "Africa",
         "America / Canada"
       ],
       "stage": "Early",
@@ -107083,7 +107127,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -107270,7 +107314,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Winter 2023",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "B2B",
         "Analytics"
@@ -116285,22 +116329,23 @@
     },
     {
       "id": 27167,
-      "name": "Blockscope",
-      "slug": "blockscope",
+      "name": "Substrate",
+      "slug": "substrateco",
       "former_names": [
-        "https://www.blockscope.co/"
+        "https://www.blockscope.co/",
+        "Blockscope"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3b82c758ebac11667f3da0075088a57d8d7852c8.png",
-      "website": "https://www.blockscope.co/",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1a7a0c5a77bec9b367d2cab271bad0a877233086.png",
+      "website": "https://substrateco.xyz/",
       "all_locations": "Toronto, ON, Canada",
-      "long_description": "Blockscope is a Web3 data platform that enables anyone interested in on-chain data to quickly spin up live or historical data pipelines (for blocks, event, transaction, wallets, token, NFTs, etc). Similar to AWS, users have access to variety of managed software services to analyze, interact with or inject captured data into their apps.\r\n\r\nOur platform is built around the core idea of off-loading the on-chain data that our customers need for their Web3 apps, and reliably storing them for quick access/use.\r\n\r\nWe offer products on top of the core data we index for our customers. Some of these services are contract analytics, wallet profiling, events & transactions database as a service, push notifications, webhooks, and developer tools.\r\n\r\nOur mission is to enable everyone to easily access and consume on-chain data!",
-      "one_liner": "Palantir for Web3",
+      "long_description": "Substrate is an open-source workspace where teams and AI agents work side by side. Messages, tasks, tables, routines, and apps all live in one connected workspace, and agents can act across all of them.\n\nMention an agent in a thread and it can turn the conversation into assigned tasks, log a customer call and schedule the follow-up, run a weekday blocker check, or build a working internal app or dashboard. The original thread stays attached to everything it creates, so every task and decision links back to the conversation it came from.\n\nBecause Substrate is open source, teams can self-host it, inspect it, and build their own agents on top of it.",
+      "one_liner": "Open-source agentic Slack: a workspace for you and your agents",
       "team_size": 4,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "B2B",
-      "subindustry": "B2B -> Infrastructure",
+      "subindustry": "B2B -> Productivity",
       "launched_at": 1657226714,
       "tags": [
         "Cryptocurrency"
@@ -116313,7 +116358,7 @@
       "status": "Active",
       "industries": [
         "B2B",
-        "Infrastructure"
+        "Productivity"
       ],
       "regions": [
         "Canada",
@@ -116324,7 +116369,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/blockscope"
+      "url": "https://www.ycombinator.com/companies/substrateco"
     },
     {
       "id": 27166,
@@ -129280,7 +129325,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Winter 2022",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "B2B",
         "Infrastructure"
@@ -129289,7 +129334,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -144238,7 +144283,7 @@
         "Exa Search",
         "Metaphor"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9a54e5c11b9f296fb3be7980c9aaaf6ddd2f0c8c.png",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d0c2bcdd36bc7779d0b9490c7a2c94f02027d877.png",
       "website": "https://exa.ai",
       "all_locations": "San Francisco, CA, USA",
       "long_description": "Exa is a search engine built for AIs. We enable developers to filter the internet's content with complex queries in order to bring the world's knowledge into their AI apps.",
@@ -148944,7 +148989,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2021",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "Healthcare",
         "Healthcare Services"
@@ -151887,8 +151932,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b4dd92fd129337a5cc1b3409b9d8bd4faa271160.png",
       "website": "https://alrighty.me",
       "all_locations": "New York City, NY, USA",
-      "long_description": "Alrighty is a Mac mail app that fixes email. Anyone with your address can reach you, so most inboxes fill up with cold outreach, sales pitches, newsletters nobody reads and privacy-policy updates, and the few emails that matter get buried. Alrighty gets that mail out of your way and lets the AI you already use keep track of the conversations that matter. It works with the Gmail, iCloud and Outlook accounts you already have, and every AI feature is one you choose to turn on.",
-      "one_liner": "Email that only shows you what matters.",
+      "long_description": "Alrighty is the smart inbox that only shows you what matters, on Mac, Windows and Linux. Anyone with your address can reach you, so most inboxes fill up with cold outreach, sales pitches, newsletters nobody reads and privacy-policy updates, and the few emails that matter get buried. Alrighty gets that mail out of your way and lets the AI you already use keep track of the conversations that matter. It works with the Gmail, iCloud and Outlook accounts you already have, and every AI feature is one you choose to turn on.",
+      "one_liner": "The smart inbox that only shows you what matters.",
       "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -170668,7 +170713,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -171419,20 +171464,22 @@
     },
     {
       "id": 22853,
-      "name": "Udhaar App",
-      "slug": "udhaar-app",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c65e57759d0ba9c7f2f132cd48a606ba9a1bb245.png",
-      "website": "https://udhaar.pk/",
+      "name": "Rupin",
+      "slug": "rupin",
+      "former_names": [
+        "Udhaar App"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0e6f5c8b9d88b44ea884df22e8e4434a4cdbbb7b.png",
+      "website": "https://rupin.pk/",
       "all_locations": "Karachi, Sindh, Pakistan; Sindh, Pakistan",
-      "long_description": "We are a simple book-keeping app, to help 30M micro SMEs run their finances digitally.\r\n\r\nI was visiting Pakistan. 1-day, asked our local store owner on plans for his next location. His response, 'never'. \r\n\r\nSince business operations & money flow are manual, he worked 16 hours / 7 days to minimize theft. Zero time with family. We got obsessed with identifying how we can help small business owners run their business and have a life. \r\n\r\nEverything in Pakistan is manual, store credit, sales, purchasing inventory, cash management, tax filings, payments, etc.\r\n\r\nThis idea got us hooked as it allows us to build a large company and have a huge impact on ~30M small businesses in Pakistan that contribute 74% of the overall GDP.\r\n\r\nExplosion in 4G adoption (91M 4G subscribers, 720% growth in 5 years), is helping drive product market fit:\r\ni. >1M downloads\r\nii. 4.6 star rating on Playstore & Appstore\r\niii. MAUs & GTV: get in touch :)",
-      "one_liner": "We're Khatabook / OkCredit for Pakistan",
-      "team_size": 32,
+      "long_description": "Rupin is a licensed wallet and banking platform built to run a small business end to end. It combines bank accounts, payments, bookkeeping and invoicing in one app, so every rupee collected, spent or owed shows up in real time, no manual reconciliation needed.\r\n\r\nRupin serves over 5 million businesses across Pakistan, from retail stores, pharmacies and restaurants to wholesalers, freelancers and professional practices such as clinics and law firms.\r\n\r\nRupin offers:\r\n- Bank Accounts: IBAN-based bank account with instant settlements. No hidden fees\r\n- Payments: send, receive and collect via QR, online, payment link or account details\r\n- Bookkeeping: track customer credit, see who owes you, send automated payment reminders\r\n- Invoicing: invoices and purchase orders with payment QR codes built in\r\n- P&L: real-time view of sales, expenses and profit\r\n- Point of Sale: bill, discount and record sales at checkout\r\n- Inventory: stock tracking with low-stock alerts\r\n- Staff Management: attendance, salaries, advances",
+      "one_liner": "Licensed wallet for SMEs in Pakistan, merging banking and bookkeeping.",
+      "team_size": 86,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "Fintech",
-      "subindustry": "Fintech -> Payments",
+      "subindustry": "Fintech",
       "launched_at": 1615201342,
       "tags": [
         "Fintech"
@@ -171444,8 +171491,7 @@
       "batch": "Winter 2021",
       "status": "Active",
       "industries": [
-        "Fintech",
-        "Payments"
+        "Fintech"
       ],
       "regions": [
         "Pakistan",
@@ -171458,7 +171504,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/udhaar-app"
+      "url": "https://www.ycombinator.com/companies/rupin"
     },
     {
       "id": 22850,
@@ -173859,7 +173905,7 @@
         "United Kingdom",
         "Europe"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -185936,7 +185982,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -203587,7 +203633,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1c02b41e587eed23f3ca35f6f7c921db840e8cbb.png",
       "website": "https://www.givelegacy.com",
       "all_locations": "New York City, NY, USA; Cambridge, MA, USA",
-      "long_description": "**TL;DR:** \r\n\r\nLegacy (YC S19) is a startup focused on the fast-growing field of fertility and family planning. Founded at Harvard, the company has now raised $40M from leading investors like FirstMark Capital, Bain Capital Ventures, Section 32, Tribe Capital, and even celebrities like Justin Bieber, The Weeknd, and others. \r\n\r\n**What we're doing**\r\n\r\nWe aim to change the outdated view that fertility is a \"women's issue\" by creating an accessible, affordable product for men & people with sperm. This includes everything from a mail-in kit for sperm testing & sperm freezing, personalized sperm improvement products, tele-health, DNA fragmentation analysis, supplements, and more.\r\n\r\n**Why are we the leader?** \r\n\r\nThe company was founded at Harvard by a team of healthcare and fertility experts. We obsess about talent density and have out-executed our competitors over the past few years. Beyond our D2C channel, we've also unlocked:\r\n\r\n1. Nationwide insurance coverage (10M+ lives)\r\n2. Military contracts (Including the Navy SEALs and 15M+ veterans)\r\n3. Employer offerings (Working with the top fertility benefit providers)\r\n\r\n**Tell me about the team** \r\n\r\nWe're a team of about 30, extremely diverse (majority female, majority immigrants, strong LGBQTIA+ representation, age range of 25-65), and very values driven. Our 5 values are customer centricity, reliability, kindness, openness, and winning. \r\n\r\nLearn more about our values here:\r\nhttps://khaled-legacy.medium.com/legacys-values-and-why-they-matter-db116539d3da\r\n\r\nLearn more about our workplace here:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nRead about our mission to humanize the path to parenthood:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nLearn more about sperm and why it matters here:\r\ndocsend.com/view/zkgk7ws",
+      "long_description": "Legacy (Give Legacy, Inc.) is a US male fertility company that offers at-home sperm testing and sperm freezing through mail-in kits. Services include semen analysis, post-vasectomy semen testing, sperm DNA fragmentation testing and long-term sperm freezing (cryopreservation).\r\n\r\nLegacy was founded at Harvard in 2018 to change the outdated view of fertility as a \"women's issue.\" before joining YC's S19 batch. \r\n\r\nLegacy runs its own andrology lab in Hoboken, New Jersey, which is CLIA-certified for high-complexity testing and COLA-accredited. Legacy holds New York State CLEP approval for semen analysis and sperm DNA fragmentation testing, and a New York State tissue bank license for sperm storage.\r\n\r\nCLIA ID: 31D2285605\r\nCOLA ID: 35243\r\nNY CLEP PFI: 6002\r\n\r\n**What sets Legacy apart**\r\n\r\n- 100,000 samples tested nationwide (we love sperm)\r\n- Trusted by the US military, from the Navy SEALs to veterans served through the VA\r\n- Covered by TRICARE and major insurers in all 50 states, and offered as a benefit by 500+ employers\r\n- The only validated mail-in sperm DNA fragmentation test in the US\r\n- Backed by $50M+ from investors like FirstMark, Bain Capital Ventures, Tribe Capital, and celebrities like Justin Bieber\r\n- Named a Y Combinator Top Company and one of Forbes' America's Best Startup Employers\r\n- Ranked among the Financial Times' Fastest Growing Companies and Business Insider's startups most likely to become unicorns\r\n- \"Default alive\", as a cash-flow positive company\r\n\r\n**Who we serve**\r\n\r\nLegacy works with hundreds of fertility clinics, VA clinics, and IVF centers across the US, in addition to serving the DOD through its new pilot cryopreservation program. Other clients include people trying to conceive, cancer patients, service members and the LGBTQIA+ community.\r\n\r\n--\r\n\r\nLearn more about our values here:\r\nhttps://khaled-legacy.medium.com/legacys-values-and-why-they-matter-db116539d3da\r\n\r\nLearn more about our workplace here:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nRead about our mission to humanize the path to parenthood:\r\nhttps://khaled-legacy.medium.com/how-and-why-legacy-is-reinventing-workplace-benefits-9e5fda6cb863\r\n\r\nLearn more about sperm and why it matters here:\r\ndocsend.com/view/zkgk7ws",
       "one_liner": "Legacy helps you test, improve, and freeze your sperm",
       "team_size": 35,
       "highlight_black": false,
@@ -207595,7 +207641,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2019",
       "status": "Active",
@@ -213963,7 +214009,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Winter 2019",
       "status": "Active",
@@ -214420,7 +214466,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Summer 2018",
       "status": "Active",
@@ -242209,10 +242255,10 @@
       "name": "Seneca Systems",
       "slug": "seneca-systems",
       "former_names": [],
-      "small_logo_thumb_url": "/company/thumb/missing.png",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/3c8713802e10b140f2aa94c64d409264b3844124.png",
       "website": "https://www.senecagov.com",
       "all_locations": "San Francisco, CA, USA; Redwood City, CA, USA",
-      "long_description": "Every day, incredible government workers serve the public without the resources—and appreciation—their important work deserves. These hard-working teams have to deal with communications arriving from too many channels, maze-like processes for fulfilling constituent requests, and a dangerous lack of visibility into constituent opinions on major issues and the work teams perform.   \n\nSoftware can help! But the vendor community has responded with hard-to-use, hard-to-implement, and hard-to-purchase private sector software rather than building something from the ground up. These outdated solutions fail to address government workers’ unique challenges. \n\nSeneca Systems was founded to address those challenges and strengthen the vital bond between government and people. Our Constituent Services Platform, Romulus, centralizes constituent communications, organizes service requests, and provides insights into constituent preferences and work performed. Built for governments by people who love government workers, Romulus enables government workers to get more done in less time, with less overhead, and to more constituent applause.",
+      "long_description": "Every day, incredible government workers serve the public without the resources—and appreciation—their important work deserves. These hard-working teams have to deal with communications arriving from too many channels, maze-like processes for fulfilling constituent requests, and a dangerous lack of visibility into constituent opinions on major issues and the work teams perform.   \r\n\r\nSoftware can help! But the vendor community has responded with hard-to-use, hard-to-implement, and hard-to-purchase private sector software rather than building something from the ground up. These outdated solutions fail to address government workers’ unique challenges. \r\n\r\nSeneca Systems was founded to address those challenges and strengthen the vital bond between government and people. Our Constituent Services Platform, Romulus, centralizes constituent communications, organizes service requests, and provides insights into constituent preferences and work performed. Built for governments by people who love government workers, Romulus enables government workers to get more done in less time, with less overhead, and to more constituent applause.",
       "one_liner": "Constituent system-of-record and service request management software…",
       "team_size": 11,
       "highlight_black": false,
@@ -245381,7 +245427,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -246338,7 +246384,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -249482,7 +249528,7 @@
         "Remote",
         "Fully Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -263965,7 +264011,7 @@
         "Remote",
         "Fully Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
