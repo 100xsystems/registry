@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T23:09:50.200Z",
-  "count": 6413,
+  "fetchedAt": "2026-12-09T03:06:56.931Z",
+  "count": 6414,
   "companies": [
     {
       "id": 45321,
@@ -20959,6 +20959,51 @@
       "url": "https://www.ycombinator.com/companies/revnu"
     },
     {
+      "id": 31526,
+      "name": "Uno Wallet",
+      "slug": "uno-wallet",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png",
+      "website": "https://myunowallet.com/",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "We are changing the way that people pay...",
+      "one_liner": "The AI mobile wallet that replaces Apple Pay",
+      "team_size": 2,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "Fintech",
+      "subindustry": "Fintech -> Payments",
+      "launched_at": 1779834493,
+      "tags": [
+        "Fintech",
+        "Payments",
+        "Consumer",
+        "Infrastructure",
+        "AI"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Spring 2026",
+      "status": "Active",
+      "industries": [
+        "Fintech",
+        "Payments"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": true,
+      "url": "https://www.ycombinator.com/companies/uno-wallet"
+    },
+    {
       "id": 31525,
       "name": "Arden",
       "slug": "arden",
@@ -24785,8 +24830,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6e3d9a7c1d8ec13bb1565520e7fc7a6ca3a8fa82.png",
       "website": "https://www.argalabs.com/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "We build environments to test your app and agents against the real world.\r\n\r\nDeploy your code/agent into a sandbox that runs against replicas of external services (Stripe, Slack, Google Drive, etc.). Twins support the same APIs, MCP tool calls & SDKs as the real software, and you can spin up thousands of instances in parallel and seed them using natural language. Run real workflows, surface edge cases, and observe how your code/agents actually behave before hitting production.",
-      "one_liner": "Real-world sandboxes to test and train AI agents",
+      "long_description": "We build the infrastructure to test and train long-running, multi-app. Our product, Pantheon, gives teams stateful replicas of the apps their agents use, on-demand tasks and executable graders distilled from production traces, and dedicated GPU clusters to test and train long-running, multi-app agents.",
+      "one_liner": "Full-stack infrastructure to test and train self-improving agents",
       "team_size": 6,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -24794,7 +24839,9 @@
       "industry": "B2B",
       "subindustry": "B2B",
       "launched_at": 1771902214,
-      "tags": [],
+      "tags": [
+        "AI"
+      ],
       "tags_highlighted": [],
       "top_company": false,
       "isHiring": false,
@@ -29382,10 +29429,10 @@
         "saiera",
         "sila"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/30eef975f26ed420159ac335c08eb8b950705ee2.png",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png",
       "website": "https://silahq.com",
       "all_locations": "",
-      "long_description": "Sila is the agent messenger for your company, where your team and AI agents work as one. Every team creates and runs agents that work around the clock achieving more ambitious goals. With no code required, Sila becomes the foundation your entire company grows on. Our mission: to bring superintelligence to every company in the world.",
+      "long_description": "AI is most powerful when it is shared and used together as a team, across your whole company.\r\n\r\nSila Intelligence is the AI deployment company that helps the companies put agents to work across every team. We combine a multiplayer agent workspace with forward-deployed engineers to give each company one unified layer of intelligence, where people and agents work side by side on the most ambitious goals.\r\n\r\nOur mission is to give every company superintelligence that works and grows alongside your people and mission.",
       "one_liner": "Agentic Messenger",
       "team_size": 2,
       "highlight_black": false,
@@ -50695,7 +50742,7 @@
       "all_locations": "San Francisco, CA, USA",
       "long_description": "Dedalus Labs builds persistent compute for AI agents. Our flagship product, Dedalus Machines, gives agents isolated computers where they can run software, keep files and state, and do useful work over time.\r\n\r\nWe build across virtualization, distributed storage, networking, scheduling, and orchestration. Our goal is to make persistent compute dependable and straightforward to use through APIs and developer tools, so developers can build agents that work with real software and maintain a working environment across sessions.",
       "one_liner": "Persistent computers for AI agents",
-      "team_size": 8,
+      "team_size": 6,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -79276,7 +79323,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2024",
       "status": "Active",
@@ -86936,16 +86983,17 @@
     },
     {
       "id": 29341,
-      "name": "GloGlo",
-      "slug": "gloglo",
+      "name": "Parabolic Bio",
+      "slug": "parabolic-bio",
       "former_names": [
         "Markprompt",
-        "14.ai"
+        "14.ai",
+        "GloGlo"
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bf27e2b5fff1afcb51538ca47d0ce384847305c2.png",
-      "website": "https://gloglo.com",
+      "website": "https://parabolic.bio",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "GloGlo is developing therapeutics that intercept autoimmune disease before the immune attack takes place.\r\n\r\nMichael has lived with T1D for 17 years, conducted mathematics PhD research at Cambridge, and built a 70-person ML team acquired by Sonos. Anil Bhushan is a leading autoimmune disease researcher, tenured UCSF professor and founder of Deciduous Therapeutics. Marie is a repeat founder who sold Workwell to Mitsui Fudosan.\r\n\r\nTheir AI platform has identified de novo protein designs now undergoing wet lab validation, with mouse studies planned for early 2027. Initial indications are T1D and lupus, followed by multiple sclerosis and rheumatoid arthritis.",
+      "long_description": "Parabolic Bio is developing therapeutics that intercept autoimmune disease before the immune attack takes place.\r\n\r\nMichael has lived with T1D for 17 years, conducted mathematics PhD research at Cambridge, and built a 70-person ML team acquired by Sonos. Anil Bhushan is a leading autoimmune disease researcher, tenured UCSF professor and founder of Deciduous Therapeutics. Marie is a repeat founder who sold Workwell to Mitsui Fudosan.\r\n\r\nTheir AI platform has identified de novo protein designs now undergoing wet lab validation, with mouse studies planned for early 2027. Initial indications are T1D and lupus, followed by multiple sclerosis and rheumatoid arthritis.",
       "one_liner": "Solving autoimmune diseases with AI, starting with type 1 diabetes.",
       "team_size": 3,
       "highlight_black": false,
@@ -86979,7 +87027,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/gloglo"
+      "url": "https://www.ycombinator.com/companies/parabolic-bio"
     },
     {
       "id": 29340,
@@ -87270,7 +87318,8 @@
       "subindustry": "B2B",
       "launched_at": 1709320242,
       "tags": [
-        "Consumer",
+        "Developer Tools",
+        "Generative AI",
         "Video",
         "AI"
       ],
@@ -170610,7 +170659,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -177840,7 +177889,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2020",
-      "status": "Active",
+      "status": "Inactive",
       "industries": [
         "Real Estate and Construction",
         "Housing and Real Estate"
@@ -193059,8 +193108,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/768c0b0d1a92b7adab11c2cc4c95cefa19ffdf27.png",
       "website": "https://www.signadot.com/",
       "all_locations": "San Francisco, CA, USA; Remote",
-      "long_description": "Signadot is a Kubernetes-native platform that empowers AI coding agents to verify code at scale. Combining fast, scalable ephemeral environments with a validation framework built for complex distributed systems, Signadot ensures high-velocity code generation results in safely merged pull requests.",
-      "one_liner": "Scalable validation infrastructure for AI agents",
+      "long_description": "Signadot is the verification platform for the software factory. It gives every coding agent a production-like environment to verify its code changes against the rest of the system before merge. Each environment runs in the cluster without duplicating the whole stack, so hundreds of changes can be verified in parallel.",
+      "one_liner": "The verification platform for software factories",
       "team_size": 8,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -201394,7 +201443,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2019",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "Real Estate and Construction"
       ],
@@ -218031,6 +218080,7 @@
       "launched_at": 1525133083,
       "tags": [
         "SaaS",
+        "Robotics",
         "Drones",
         "GovTech"
       ],
@@ -246269,7 +246319,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Winter 2016",
-      "status": "Active",
+      "status": "Acquired",
       "industries": [
         "Consumer",
         "Home and Personal"
@@ -246278,7 +246328,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -249422,7 +249472,7 @@
         "Remote",
         "Fully Remote"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,

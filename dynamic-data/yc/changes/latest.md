@@ -1,79 +1,71 @@
-# YC Company Changes for 2026-12-08
+# YC Company Changes for 2026-12-09
 
-- Previous total: 6414
-- Current total: 6413
-- Added: 0
-- Removed: 1
-- Updated: 15
+- Previous total: 6413
+- Current total: 6414
+- Added: 1
+- Removed: 0
+- Updated: 13
 
 
-## Removed Companies
+## Added Companies
 
-- Definite (Winter 2027)
+- [Uno Wallet](https://www.ycombinator.com/companies/uno-wallet) (Spring 2026) — The AI mobile wallet that replaces Apple Pay
 
 ## Updated Companies
 
-### [True Link](https://www.ycombinator.com/companies/true-link)
+### [PickTrace](https://www.ycombinator.com/companies/picktrace)
 
 - `stage`: Growth → Early
 
-### [Opentrons](https://www.ycombinator.com/companies/opentrons)
+### [Deako](https://www.ycombinator.com/companies/deako)
 
+- `status`: Active → Acquired
 - `stage`: Growth → Early
 
-### [Ready](https://www.ycombinator.com/companies/ready)
+### [Paladin](https://www.ycombinator.com/companies/paladin)
 
-- `isHiring`: true → false
+- `tags`: SaaS,Drones,GovTech → SaaS,Robotics,Drones,GovTech
 
-### [Embedded Labs](https://www.ycombinator.com/companies/embedded-labs)
-
-- `website`: https://getironleap.io/ → https://embeddedlabs.ai/
-
-### [Elementary](https://www.ycombinator.com/companies/elementary)
+### [Banner](https://www.ycombinator.com/companies/banner)
 
 - `status`: Active → Acquired
 
-### [Wand Solar](https://www.ycombinator.com/companies/wand-solar)
+### [Signadot](https://www.ycombinator.com/companies/signadot)
+
+- `one_liner`: Scalable validation infrastructure for AI agents → The verification platform for software factories
+
+### [Clau](https://www.ycombinator.com/companies/clau)
 
 - `status`: Active → Inactive
 
-### [Infinia](https://www.ycombinator.com/companies/infinia)
+### [Rinsed](https://www.ycombinator.com/companies/rinsed)
 
 - `stage`: Growth → Early
 
-### [Webhound](https://www.ycombinator.com/companies/webhound)
+### [LemonSlice](https://www.ycombinator.com/companies/lemonslice)
 
-- `status`: Active → Inactive
+- `tags`: Consumer,Video,AI → Developer Tools,Generative AI,Video,AI
 
-### [Superagent](https://www.ycombinator.com/companies/superagent)
+### [Parabolic Bio](https://www.ycombinator.com/companies/parabolic-bio)
 
-- `all_locations`: San Francisco, CA, USA → 
-- `one_liner`: Security for AI-native developers → Defend your software from attacks
-- `regions`: United States of America,America / Canada → Unspecified
+- `name`: GloGlo → Parabolic Bio
+- `slug`: gloglo → parabolic-bio
+- `former_names`: Markprompt,14.ai → Markprompt,14.ai,GloGlo
+- `website`: https://gloglo.com → https://parabolic.bio
 
-### [Kilvin](https://www.ycombinator.com/companies/kilvin)
+### [Theseus](https://www.ycombinator.com/companies/theseus)
 
-- `tags`: Developer Tools,Productivity,Data Engineering,Automation,AI → AIOps,Developer Tools,Collaboration,No-code,AI
+- `isHiring`: true → false
 
-### [Janet AI](https://www.ycombinator.com/companies/tryjanet)
+### [Dedalus Labs](https://www.ycombinator.com/companies/dedalus-labs)
 
-- `one_liner`: Agents that learn your company and work 24/7 → Your highest-intent leads every week and why
+- `team_size`: 8 → 6
 
-### [Radius](https://www.ycombinator.com/companies/radiusbrowser)
+### [Sila](https://www.ycombinator.com/companies/sila)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dbe7084af8a106e89b75c980e855e0e9ac2aaedf.png → https://bookface-images.s3.amazonaws.com/small_logos/d11338a776cf1f1ae3c4d2b3992f4c81149ee901.png
-- `website`: https://www.radiusbrowser.com → https://radius.computer/
-- `one_liner`: Code and browse in the same place → The super-app for work
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/30eef975f26ed420159ac335c08eb8b950705ee2.png → https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png
 
-### [Synphony](https://www.ycombinator.com/companies/synphony)
+### [Arga Labs](https://www.ycombinator.com/companies/arga-labs)
 
-- `tags`:  → Robotics
-
-### [Denta](https://www.ycombinator.com/companies/denta)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8126dcec05004e9a335df14d0116cf4774a61b06.png → https://bookface-images.s3.amazonaws.com/small_logos/c26bdd95eafb9b5942a1ad7fef0edf31f5aff974.png
-- `one_liner`: Fortune 500 Dental Benefits → Health Insurance for Startups
-
-### [Luca IQ](https://www.ycombinator.com/companies/luca-iq)
-
-- `isHiring`: false → true
+- `one_liner`: Real-world sandboxes to test and train AI agents → Full-stack infrastructure to test and train self-improving agents
+- `tags`:  → AI
