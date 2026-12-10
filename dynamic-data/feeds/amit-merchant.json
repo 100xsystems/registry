@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-02T10:12:29.089Z",
+  "updatedAt": "2026-12-10T22:14:50.307Z",
   "items": [
     {
       "guid": "amit-merchant::https://www.amitmerchant.com/webmcp-in-chrome-101/",
@@ -239,7 +239,15 @@
       "summary": "There’s an interesting conversation happening around software development these days.\nWe’ve reached a point where you can ask an AI coding agent to build something in a programming language you barely know. It can read the documentation, install dependencies, write the code, wire things together…",
       "author": "Amit Merchant",
       "publishedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "guid": "amit-merchant::https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/",
+      "title": "The Problem With Assuming a Timed-Out Process Is Dead",
+      "link": "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/",
+      "summary": "When working with child processes in Node.js, it’s quite common to put a timeout on a process. After all, you don’t want a process running indefinitely and consuming resources.\nSomething like this is usually enough:\n\nimport { spawn } from 'node:child_process';\n\nconst child = spawn('node',…",
+      "author": "Amit Merchant",
+      "publishedAt": "2026-12-10T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 29
+  "totalIndexed": 30
 }

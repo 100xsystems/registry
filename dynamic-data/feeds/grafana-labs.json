@@ -8,24 +8,8 @@
     "monitoring",
     "data-visualization"
   ],
-  "updatedAt": "2026-12-09T20:20:57.874Z",
+  "updatedAt": "2026-12-10T22:14:49.110Z",
   "items": [
-    {
-      "guid": "grafana-labs::https://grafana.com/grafana/dashboards/17307-3cx-dashboard/",
-      "title": "17307 3cx Dashboard",
-      "link": "https://grafana.com/grafana/dashboards/17307-3cx-dashboard/",
-      "summary": null,
-      "author": null,
-      "publishedAt": "2001-01-31T18:30:00.000Z"
-    },
-    {
-      "guid": "grafana-labs::https://grafana.com/grafana/dashboards/11384-4-oracle-simple-dashboard/",
-      "title": "11384 4 Oracle Simple Dashboard",
-      "link": "https://grafana.com/grafana/dashboards/11384-4-oracle-simple-dashboard/",
-      "summary": null,
-      "author": null,
-      "publishedAt": "2001-01-31T18:30:00.000Z"
-    },
     {
       "guid": "grafana-labs::https://grafana.com/grafana/dashboards/14153-dashboard-active-directory-global/",
       "title": "14153 Dashboard Active Directory Global",
@@ -80009,7 +79993,23 @@
       "summary": "Grafana 13.4 is here, delivering updates that make it easier to create, edit, and manage dashboards, whether you're building visualizations yourself or working with Grafana Assistant.\n\nBelow are just some of the highlights from this release. You can explore all the updates in the changelog or in…",
       "author": "Grafana Labs Team",
       "publishedAt": "2026-12-09T15:25:20.000Z"
+    },
+    {
+      "guid": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+      "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+      "link": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+      "summary": "LGTM, meet your model.\nWhether you're building a dashboard or investigating an incident, sometimes the hard part is knowing where to begin. But in today's AI era, you shouldn't have to dig around to understand which services are involved or what telemetry is available. That's why we built an open…",
+      "author": "Sean Porter",
+      "publishedAt": "2026-12-10T16:54:10.000Z"
+    },
+    {
+      "guid": "https://grafana.com/blog/introducing-gavel-1/",
+      "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+      "link": "https://grafana.com/blog/introducing-gavel-1/",
+      "summary": "Traditional system failures are often hard to miss, with floods of alerts and a cascade of user complaints. But that's not always the case with AI agents, which can confidently churn out bad responses without ever throwing an error. It's that quiet failure mode that presents a new challenge, one…",
+      "author": "Yasir Ekinci",
+      "publishedAt": "2026-12-10T16:54:05.000Z"
     }
   ],
-  "totalIndexed": 21951
+  "totalIndexed": 21953
 }

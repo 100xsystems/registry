@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-09T20:21:08.038Z",
+  "updatedAt": "2026-12-10T22:15:00.786Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -759,7 +759,15 @@
       "summary": "Sometimes, a comment states the obvious. It makes us wonder if we should have made that comment at all. Sometimes, though, I think what appears obvious is actually more a statement of hope. Maybe it's not true, but boy, don't we wish it were?\nreturn true;   //so, if we've made it to here, all was…",
       "author": "Remy Porter",
       "publishedAt": "2026-12-09T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/constant-static",
+      "title": "CodeSOD: Constant Static",
+      "link": "https://thedailywtf.com/articles/constant-static",
+      "summary": "Bryan sends us a bit of code that doesn't look too bad.\n    public static int ID = 0;\n    public static int SOME_OTHER_FIELD = 0;\n    //...\n\nThis is C#. Without more context, I have some questions about why a field like ID would be static inside of a class definition, but that doesn't look like a…",
+      "author": "Remy Porter",
+      "publishedAt": "2026-12-10T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 94
+  "totalIndexed": 95
 }

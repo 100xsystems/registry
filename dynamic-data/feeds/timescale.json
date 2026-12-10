@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-20T05:55:30.011Z",
+  "updatedAt": "2026-12-10T22:15:00.925Z",
   "items": [
     {
       "guid": "https://www.tigerdata.com/blog/whats-new-in-tiger-cloud",
@@ -223,7 +223,15 @@
       "summary": "Tiger Lake is generally available. Continuously sync Postgres tables and TimescaleDB hypertables to Apache Iceberg, without managing a replication pipeline.",
       "author": "Naveen Sukumar",
       "publishedAt": "2026-11-19T07:30:00.000Z"
+    },
+    {
+      "guid": "https://www.tigerdata.com/blog/fluid-storage-architecture-part1",
+      "title": "Fluid Storage: The Architecture Behind Fluid Services",
+      "link": "https://www.tigerdata.com/blog/fluid-storage-architecture-part1",
+      "summary": "How does Fluid Storage power Postgres branching? Part 1 explains the block storage architecture, direct data path, and high availability across cells.",
+      "author": "Samuel Gichohi",
+      "publishedAt": "2026-12-10T14:30:36.000Z"
     }
   ],
-  "totalIndexed": 27
+  "totalIndexed": 28
 }

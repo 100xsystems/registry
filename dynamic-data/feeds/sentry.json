@@ -8,7 +8,7 @@
     "debugging",
     "performance"
   ],
-  "updatedAt": "2026-12-09T20:20:58.043Z",
+  "updatedAt": "2026-12-10T22:14:49.841Z",
   "items": [
     {
       "guid": "https://blog.sentry.io/godot-dotnet-ga/",
@@ -577,7 +577,15 @@
       "summary": "Sentry's Godot SDK 2.4.0 adds automatic performance metrics. Trace a frame spike to its root cause yourself, or with an AI agent using Sentry MCP and Xo.",
       "author": null,
       "publishedAt": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "guid": "https://blog.sentry.io/nextjs-use-cache/",
+      "title": "Does your Next.js app really 'use cache'?",
+      "link": "https://blog.sentry.io/nextjs-use-cache/",
+      "summary": "The same 'use cache' function reused its result on a local Next.js server and ran on every request on Vercel. See the cause and how to check your own app.",
+      "author": null,
+      "publishedAt": "2026-12-10T09:00:00.000Z"
     }
   ],
-  "totalIndexed": 71
+  "totalIndexed": 72
 }

@@ -1,59 +1,83 @@
 # YC Company Changes for 2026-12-10
 
-- Previous total: 6416
+- Previous total: 6415
 - Current total: 6415
 - Added: 0
-- Removed: 1
-- Updated: 11
+- Removed: 0
+- Updated: 17
 
-
-## Removed Companies
-
-- Lumina (Winter 2022)
 
 ## Updated Companies
 
-### [True Link](https://www.ycombinator.com/companies/true-link)
+### [Zerocater](https://www.ycombinator.com/companies/zerocater)
 
-- `stage`: Early → Growth
+- `status`: Active → Acquired
+- `stage`: Growth → Early
 
-### [Encord](https://www.ycombinator.com/companies/encord)
+### [Vena Medical](https://www.ycombinator.com/companies/vena-medical)
 
-- `stage`: Early → Growth
+- `stage`: Growth → Early
 
-### [Openlayer](https://www.ycombinator.com/companies/openlayer)
+### [Tractian](https://www.ycombinator.com/companies/tractian)
 
-- `stage`: Early → Growth
+- `stage`: Growth → Early
 
-### [FrontPage](https://www.ycombinator.com/companies/frontpage)
+### [RMFG](https://www.ycombinator.com/companies/rmfg)
+
+- `team_size`: 9 → 25
+
+### [Olympus Auto](https://www.ycombinator.com/companies/olympus-auto)
+
+- `one_liner`: Iconic electric vehicles built with open-source EV platform → Next-gen electric vehicles with an open-source platform.
+
+### [BBy](https://www.ycombinator.com/companies/bby)
+
+- `tags`: Health Tech,Medical Devices,Healthcare → Health Tech,Medical Devices,Biotech,Healthcare
+
+### [Dr. Treat](https://www.ycombinator.com/companies/dr-treat)
+
+- `status`: Active → Inactive
+
+### [Fini](https://www.ycombinator.com/companies/fini)
+
+- `one_liner`: Fini | Automate 80% of enterprise support with AI agents → Fini AI is Cursor for customer support
+- `team_size`: 14 → 25
+- `tags`: Generative AI,Machine Learning,SaaS,B2B,AI → B2B,Customer Service,Customer Support,AI,Conversational AI
+
+### [Ariglad](https://www.ycombinator.com/companies/ariglad)
+
+- `status`: Active → Acquired
+
+### [Inlet](https://www.ycombinator.com/companies/inlet-2)
+
+- `all_locations`: New York City, NY, USA → 
+- `regions`: United States of America,America / Canada → Unspecified
+
+### [ParadeDB](https://www.ycombinator.com/companies/paradedb)
+
+- `team_size`: 11 → 12
+
+### [Corgi](https://www.ycombinator.com/companies/corgi)
+
+- `stage`: Growth → Early
+
+### [Corsair](https://www.ycombinator.com/companies/corsair)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/669230895e9a350309e4b696d01d846593838da1.png → https://bookface-images.s3.amazonaws.com/small_logos/65079743757b7a74c894e399a82a9f19d2ba970e.png
+
+### [Channel3](https://www.ycombinator.com/companies/channel3)
+
+- `isHiring`: true → false
+
+### [Silmaril](https://www.ycombinator.com/companies/silmaril)
 
 - `isHiring`: false → true
 
-### [Shaped](https://www.ycombinator.com/companies/shaped)
+### [Godpack](https://www.ycombinator.com/companies/godpack)
 
-- `stage`: Early → Growth
+- `one_liner`: Internet money. → Gamified shopping
 
-### [Parallel](https://www.ycombinator.com/companies/parallel)
+### [AgentWeb](https://www.ycombinator.com/companies/agentweb)
 
-- `stage`: Early → Growth
-
-### [Valkai](https://www.ycombinator.com/companies/valkai)
-
-- `stage`: Early → Growth
-
-### [Prox](https://www.ycombinator.com/companies/prox)
-
-- `one_liner`: Coming soon → Robotics deployment for critical industries.
-
-### [Soren](https://www.ycombinator.com/companies/soren)
-
-- `isHiring`: false → true
-
-### [Speko](https://www.ycombinator.com/companies/speko)
-
-- `one_liner`: AI Phone Agents for Business Calls → Complete Voice AI Platform
-
-### [LATO](https://www.ycombinator.com/companies/lato)
-
-- `website`: https://www.latolabs.io/ → https://www.lato.com/
-- `regions`: United States of America,America / Canada → United States of America,America / Canada,Remote,Partly Remote
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/310af8be6716bda42d3990b8a4fb00b6a0980776.png → https://bookface-images.s3.amazonaws.com/small_logos/3926d7d8d9dc348a5d9110f3fa88d2e9350fdae8.png
+- `one_liner`: we build reliable web infrastructure for agents → Reliable web infrastructure for agents

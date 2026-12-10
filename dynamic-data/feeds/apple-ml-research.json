@@ -8,7 +8,7 @@
     "ai",
     "research"
   ],
-  "updatedAt": "2026-12-07T18:53:39.946Z",
+  "updatedAt": "2026-12-10T22:14:49.136Z",
   "items": [
     {
       "guid": "environment-free",
@@ -553,7 +553,31 @@
       "summary": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend…",
       "author": null,
       "publishedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "guid": "unified-framework-probability-estimation",
+      "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+      "link": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+      "summary": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "knack-sample-efficient-learning",
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "link": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+      "summary": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "astra-bench",
+      "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+      "link": "https://machinelearning.apple.com/research/astra-bench",
+      "summary": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 68
+  "totalIndexed": 71
 }

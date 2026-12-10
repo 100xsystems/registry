@@ -8,7 +8,7 @@
     "linux",
     "cloud-native"
   ],
-  "updatedAt": "2026-12-09T20:20:58.098Z",
+  "updatedAt": "2026-12-10T22:14:50.045Z",
   "items": [
     {
       "guid": "redhat::https://www.redhat.com/ja/sitemap.xml",
@@ -2729,7 +2729,47 @@
       "summary": "In this blog:A cryptographically relevant quantum computer does not need to exist yet for organizations to have a post-quantum cryptography (PQC) problem. Sensitive data captured today can potentially be decrypted later. Security operations teams need policy, identity and compliance evidence. IT…",
       "author": null,
       "publishedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.redhat.com/en/blog/what-remediating-1000-novel-vulnerabilities-taught-us-about-era-ai-driven-threats",
+      "title": "What remediating 1,000+ novel vulnerabilities taught us about the era of AI-driven threats",
+      "link": "https://www.redhat.com/en/blog/what-remediating-1000-novel-vulnerabilities-taught-us-about-era-ai-driven-threats",
+      "summary": "When IBM and Red Hat announced in October that Lightwell had uncovered and backported fixes for more than 400 previously unknown vulnerabilities across enterprise Java, we weren’t just highlighting a metric. We validated something that system and Internet “plumbers” have suspected, if not outright…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.redhat.com/en/blog/vulnerability-management-reduces-real-risk",
+      "title": "Vulnerability management that reduces real risk",
+      "link": "https://www.redhat.com/en/blog/vulnerability-management-reduces-real-risk",
+      "summary": "The dashboard is green. But are we safer?Zero Common Vulnerabilities and Exposures (CVEs) sounds like a useful goal, and it certainly is simple and easy to explain on a slide. But it measures a scanner result, not whether the system is secure or protected. Zero CVE is an accounting activity, not a…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.redhat.com/en/blog/troubleshooting-selinux-ai",
+      "title": "Troubleshooting SELinux with AI",
+      "link": "https://www.redhat.com/en/blog/troubleshooting-selinux-ai",
+      "summary": "You know the situation: you deploy an application, change a few configuration options, and start troubleshooting. Why isn’t it working?An application can’t read a file, or a service fails to start. You check the audit log and discover that Security-Enhanced Linux (SELinux) is blocking the…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.redhat.com/en/blog/introducing-ai-skills-red-hat-ansible-automation-platform",
+      "title": "Introducing AI skills for Red Hat Ansible Automation Platform",
+      "link": "https://www.redhat.com/en/blog/introducing-ai-skills-red-hat-ansible-automation-platform",
+      "summary": "AI assistants are beginning to work alongside IT teams, not just answer their questions. With the MCP server for Red Hat Ansible Automation Platform, an AI assistant can connect to the platform, inherit the user’s role-based access controls (RBACs), and access only the capabilities the user is…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.redhat.com/en/blog/dell-red-hat-and-openai-collaborate-bring-codex-dell-ai-factory",
+      "title": "Dell, Red Hat, and OpenAI collaborate to bring Codex to Dell AI Factory",
+      "link": "https://www.redhat.com/en/blog/dell-red-hat-and-openai-collaborate-bring-codex-dell-ai-factory",
+      "summary": "Dell Technologies, Red Hat, and OpenAI are delivering a reference architecture that brings Codex to Dell AI Factory running inside a governed Red Hat OpenShift Dev Spaces workspace. Developers keep working through familiar Codex clients, while Dev Spaces provides standardized, isolated, and…",
+      "author": null,
+      "publishedAt": "2026-12-10T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 340
+  "totalIndexed": 345
 }
