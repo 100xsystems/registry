@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-09T20:20:58.004Z",
+  "updatedAt": "2026-12-10T02:28:11.799Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4353,7 +4353,23 @@
       "summary": "Thirteen small measurements this week, three of them on things that are new in PostgreSQL 18. I had to run two of them again, and I say why below.\nSetup\nPostgreSQL 18.6, built from source, default settings (work_mem 4MB, shared_buffers 128MB, random_page_cost 4). MacBook Air M5, 24 GB RAM. Same…",
       "author": null,
       "publishedAt": "2026-12-09T15:15:19.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9GW",
+      "title": "Elizabeth Garrett Christensen: Postgres 19: JIT Defaults Are Flip-Flopping",
+      "link": "https://postgr.es/p/9GW",
+      "summary": "Postgres 19 is turning JIT (just-in-time compilation) off by default. This has been turned on for new Postgres dbs since version 12. If you’re running a standard transactional db, this is probably a good thing. But not everyone’s database is the same. Let's talk a bit about JIT and what to know…",
+      "author": null,
+      "publishedAt": "2026-12-09T21:17:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9GG",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Allow autovacuum to use parallel vacuum workers.",
+      "link": "https://postgr.es/p/9GG",
+      "summary": "On 6th of April 2026, Masahiko Sawada committed patch: Allow autovacuum to use parallel vacuum workers.   Previously, autovacuum always disabled parallel vacuum regardless of the table's index count or configuration. This commit enables autovacuum workers to use parallel index vacuuming and index…",
+      "author": null,
+      "publishedAt": "2026-12-09T20:57:54.000Z"
     }
   ],
-  "totalIndexed": 543
+  "totalIndexed": 545
 }
