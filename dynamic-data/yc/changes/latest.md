@@ -1,36 +1,59 @@
 # YC Company Changes for 2026-12-10
 
 - Previous total: 6416
-- Current total: 6416
+- Current total: 6415
 - Added: 0
-- Removed: 0
-- Updated: 6
+- Removed: 1
+- Updated: 11
 
+
+## Removed Companies
+
+- Lumina (Winter 2022)
 
 ## Updated Companies
 
-### [10x Dental](https://www.ycombinator.com/companies/10x-dental)
+### [True Link](https://www.ycombinator.com/companies/true-link)
 
-- `team_size`: 4 → 5
+- `stage`: Early → Growth
 
-### [Valkai](https://www.ycombinator.com/companies/valkai)
+### [Encord](https://www.ycombinator.com/companies/encord)
 
-- `website`: https://www.getvalkai.com/ → https://www.valkai.com/
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [Multifactor](https://www.ycombinator.com/companies/multifactor)
+### [Openlayer](https://www.ycombinator.com/companies/openlayer)
+
+- `stage`: Early → Growth
+
+### [FrontPage](https://www.ycombinator.com/companies/frontpage)
 
 - `isHiring`: false → true
 
-### [Fort](https://www.ycombinator.com/companies/fort)
+### [Shaped](https://www.ycombinator.com/companies/shaped)
 
-- `isHiring`: true → false
+- `stage`: Early → Growth
 
-### [TrueMile](https://www.ycombinator.com/companies/truemile)
+### [Parallel](https://www.ycombinator.com/companies/parallel)
 
-- `one_liner`: AI agents for small trucking companies and independent truckers. → Instinct for small trucking companies and independent truckers.
-- `team_size`: 3 → 2
+- `stage`: Early → Growth
 
-### [Plyxl](https://www.ycombinator.com/companies/plyxl)
+### [Valkai](https://www.ycombinator.com/companies/valkai)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/1d468d354f426da820fcb703f4377d877510140e.png → https://bookface-images.s3.amazonaws.com/small_logos/3d98ead5cd6239952b003efe7971b53be6c33e2a.png
+- `stage`: Early → Growth
+
+### [Prox](https://www.ycombinator.com/companies/prox)
+
+- `one_liner`: Coming soon → Robotics deployment for critical industries.
+
+### [Soren](https://www.ycombinator.com/companies/soren)
+
+- `isHiring`: false → true
+
+### [Speko](https://www.ycombinator.com/companies/speko)
+
+- `one_liner`: AI Phone Agents for Business Calls → Complete Voice AI Platform
+
+### [LATO](https://www.ycombinator.com/companies/lato)
+
+- `website`: https://www.latolabs.io/ → https://www.lato.com/
+- `regions`: United States of America,America / Canada → United States of America,America / Canada,Remote,Partly Remote

@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-09T20:21:01.245Z",
+  "updatedAt": "2026-12-10T13:14:37.558Z",
   "items": [
     {
       "guid": "https://blog.jetbrains.com/?post_type=kotlin&p=721999",
@@ -367,7 +367,15 @@
       "summary": "Swift export is now in Beta, starting with Kotlin 2.5.0. It turns the shared Kotlin code of a Kotlin Multiplatform project into a Swift API, with no Objective-C layer in between. For iOS developers, shared code now looks like the rest of their Swift code: try await for suspending functions, for try…",
       "author": "Ekaterina Petrova",
       "publishedAt": "2026-12-09T16:00:03.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=kotlin&p=765012",
+      "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
+      "link": "https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/",
+      "summary": "This tutorial was written by an external contributor. Microservices are useful only when they can communicate. The usual starting point is synchronous HTTP: one service calls another, waits for a response, and continues with the result. This is easy to follow in a small application, but it also…",
+      "author": "Alina Dolgikh",
+      "publishedAt": "2026-12-10T11:25:05.000Z"
     }
   ],
-  "totalIndexed": 45
+  "totalIndexed": 46
 }

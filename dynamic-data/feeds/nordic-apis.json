@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-09T09:56:11.229Z",
+  "updatedAt": "2026-12-10T13:14:39.910Z",
   "items": [
     {
       "guid": "https://nordicapis.com/?p=23772",
@@ -383,7 +383,15 @@
       "summary": "In February 2025, Cisco Duo’s Hannah Mullman shared a blog post where she asked her partners at AppOmni and SGNL to create a scenario demonstrating the dangers of compromised authentication. The trio came up with a situation where some suspicious signs from an authenticated account could be…",
       "author": "J Simpson",
       "publishedAt": "2026-12-09T08:00:35.000Z"
+    },
+    {
+      "guid": "https://nordicapis.com/?p=24558",
+      "title": "When the API Says 200 but Means “No”",
+      "link": "https://nordicapis.com/when-the-api-says-200-but-means-no/",
+      "summary": "Most error-handling advice for API integrations rests on one assumption: The status code reports what happened. Retry on 5xx, fail fast on 4xx, back off exponentially, and let a circuit breaker take over when a dependency degrades. That assumption holds for most APIs most of the time. Where it…",
+      "author": "Lennart Svensson",
+      "publishedAt": "2026-12-10T08:00:00.000Z"
     }
   ],
-  "totalIndexed": 47
+  "totalIndexed": 48
 }
