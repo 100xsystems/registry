@@ -1,310 +1,102 @@
 {
   "date": "2026-12-10",
-  "fetchedAt": "2026-12-10T02:28:24.334Z",
-  "previousCount": 6415,
+  "fetchedAt": "2026-12-10T07:15:57.179Z",
+  "previousCount": 6416,
   "currentCount": 6416,
-  "added": [
+  "added": [],
+  "removed": [],
+  "updated": [
+    {
+      "id": 30250,
+      "name": "10x Dental",
+      "slug": "10x-dental",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/10x-dental",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 4,
+          "after": 5
+        }
+      ]
+    },
     {
       "id": 30280,
       "name": "Valkai",
       "slug": "valkai",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/121062e55a8bde25b1939ebfcb44d123ec566fa5.png",
-      "website": "https://www.getvalkai.com/",
-      "all_locations": "New York City, NY, USA",
-      "long_description": "Valkai deploys agent systems that accelerate the world's largest pharma, biotech, and medical device companies.",
-      "one_liner": "Valkai is an AI-powered workspace designed for life sciences teams",
-      "team_size": 17,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Healthcare",
-      "subindustry": "Healthcare",
-      "launched_at": 1796858758,
-      "tags": [
-        "Medical Devices",
-        "Biotech"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
       "batch": "Winter 2025",
-      "status": "Active",
-      "industries": [
-        "Healthcare"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Growth",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/valkai"
-    }
-  ],
-  "removed": [],
-  "updated": [
-    {
-      "id": 470,
-      "name": "StyleUP",
-      "slug": "styleup",
-      "batch": "Winter 2013",
-      "url": "https://www.ycombinator.com/companies/styleup",
+      "url": "https://www.ycombinator.com/companies/valkai",
       "changes": [
-        {
-          "field": "name",
-          "before": "StyleUp",
-          "after": "StyleUP"
-        },
-        {
-          "field": "former_names",
-          "before": [],
-          "after": [
-            "StyleUp"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 563,
-      "name": "True Link",
-      "slug": "true-link",
-      "batch": "Summer 2013",
-      "url": "https://www.ycombinator.com/companies/true-link",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 23781,
-      "name": "Openlayer",
-      "slug": "openlayer",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/openlayer",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 25913,
-      "name": "Aldro",
-      "slug": "aldro",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/aldro",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Trueplace",
-          "after": "Aldro"
-        },
-        {
-          "field": "slug",
-          "before": "trueplace",
-          "after": "aldro"
-        },
-        {
-          "field": "former_names",
-          "before": [
-            "Trueplace",
-            "Argo",
-            "Trueplace",
-            "Inden"
-          ],
-          "after": [
-            "Trueplace",
-            "Argo",
-            "Trueplace",
-            "Inden",
-            "Trueplace"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/8ac66a4d432434bcfa3584f3b5edb68a3103a350.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0bf2c617a66578356a7181be2d587de122658678.png"
-        },
         {
           "field": "website",
-          "before": "https://trueplace.ca/",
-          "after": "https://aldro.ai/"
+          "before": "https://www.getvalkai.com/",
+          "after": "https://www.valkai.com/"
         },
         {
-          "field": "one_liner",
-          "before": "Supercharging humans",
-          "after": "Accounting for small businesses "
-        },
-        {
-          "field": "industry",
-          "before": "Consumer",
-          "after": "B2B"
-        },
-        {
-          "field": "subindustry",
-          "before": "Consumer",
-          "after": "B2B -> Finance and Accounting"
-        },
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        },
-        {
-          "field": "industries",
-          "before": [
-            "Consumer"
-          ],
-          "after": [
-            "B2B",
-            "Finance and Accounting"
-          ]
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
         }
       ]
     },
     {
-      "id": 26661,
-      "name": "Stream",
-      "slug": "stream",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/stream",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The AI Claims Workbench automating insurance claims ",
-          "after": "AI for injury claims defense"
-        }
-      ]
-    },
-    {
-      "id": 29325,
-      "name": "Respan",
-      "slug": "respan",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/respan",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 29665,
-      "name": "Cloudglue",
-      "slug": "cloudglue",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/cloudglue",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 30057,
-      "name": "Luthor",
-      "slug": "luthor",
-      "batch": "Fall 2024",
-      "url": "https://www.ycombinator.com/companies/luthor",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/bb20b2bce4f5e0cb26cffa31072a6cc5d7bc7145.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0c687e9c53f69754b200d7b0e656e3d88e6966a6.png"
-        },
-        {
-          "field": "one_liner",
-          "before": "Real-time governance for enterprise communications",
-          "after": "Marketing compliance for regulated financial services"
-        }
-      ]
-    },
-    {
-      "id": 30720,
-      "name": "Autosana",
-      "slug": "autosana",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/autosana",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "AI agents for E2E testing across mobile & web",
-          "after": "AI infra to ship mobile apps at scale"
-        },
-        {
-          "field": "team_size",
-          "before": 5,
-          "after": 6
-        }
-      ]
-    },
-    {
-      "id": 30857,
-      "name": "Aspect",
-      "slug": "aspect-inc",
+      "id": 30896,
+      "name": "Multifactor",
+      "slug": "multifactor",
       "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/aspect-inc",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/815d0ff1058841ad5ec2314755cc2f91d92a6472.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d0d4faa7b1c690e60e92d7e44861ed40561befcf.png"
-        }
-      ]
-    },
-    {
-      "id": 30867,
-      "name": "Soren",
-      "slug": "soren",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/soren",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 31128,
-      "name": "Cumulus Labs",
-      "slug": "cumulus-labs",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/cumulus-labs",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The Fastest Multimodal Inference OS",
-          "after": "GPU cloud with custom inference SLAs"
-        }
-      ]
-    },
-    {
-      "id": 35457,
-      "name": "Kairox Systems",
-      "slug": "kairox-systems",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/kairox-systems",
+      "url": "https://www.ycombinator.com/companies/multifactor",
       "changes": [
         {
           "field": "isHiring",
           "before": false,
           "after": true
+        }
+      ]
+    },
+    {
+      "id": 31239,
+      "name": "Fort",
+      "slug": "fort",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/fort",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 35266,
+      "name": "TrueMile",
+      "slug": "truemile",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/truemile",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI agents for small trucking companies and independent truckers.",
+          "after": "Instinct for small trucking companies and independent truckers."
+        },
+        {
+          "field": "team_size",
+          "before": 3,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "id": 38358,
+      "name": "Plyxl",
+      "slug": "plyxl",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/plyxl",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/1d468d354f426da820fcb703f4377d877510140e.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/3d98ead5cd6239952b003efe7971b53be6c33e2a.png"
         }
       ]
     }

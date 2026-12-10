@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-10T02:28:11.799Z",
+  "updatedAt": "2026-12-10T07:15:42.143Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4369,7 +4369,31 @@
       "summary": "On 6th of April 2026, Masahiko Sawada committed patch: Allow autovacuum to use parallel vacuum workers.   Previously, autovacuum always disabled parallel vacuum regardless of the table's index count or configuration. This commit enables autovacuum workers to use parallel index vacuuming and index…",
       "author": null,
       "publishedAt": "2026-12-09T20:57:54.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9H4",
+      "title": "Aleksei Aleinikov: PostgreSQL Connection Pooling: PgBouncer, Pgpool-II, Odyssey & PgDog",
+      "link": "https://postgr.es/p/9H4",
+      "summary": "It is 03:14 UTC. Your Kubernetes HPA just scaled the API deployment from 8 pods to 60 pods during a traffic spike. Database CPU is sitting comfortably at 18%, disk IOPS are flat, and then every checkout pod starts throwing:\nFATAL: sorry, too many clients already\nSo an engineer bumps PostgreSQL…",
+      "author": null,
+      "publishedAt": "2026-12-10T05:45:10.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9GY",
+      "title": "Nikolay Samokhvalov: PostgresAI joins Supabase Trusted Partners: 1-click Postgres health analysis",
+      "link": "https://postgr.es/p/9GY",
+      "summary": "Supabase Postgres, without guessing: connect a project in 1 click, with no database password, and see what will break before production hits it.\nToday is Day 3 of PostgresAI Launch Week 2. On Monday we open-sourced our Postgres 17-19 agent skills, and yesterday we released PostgresAI Monitoring v4.…",
+      "author": null,
+      "publishedAt": "2026-12-09T14:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9GX",
+      "title": "Nikolay Samokhvalov: Cliffs & Walls: see Postgres hard limits and performance cliffs before production hits them",
+      "link": "https://postgr.es/p/9GX",
+      "summary": "Threshold alerts page you after an outage begins. Cliffs & Walls forecasts deterministic Postgres limits months ahead and flags armed performance cliffs before production traffic trips them.\nToday is Day 3 of PostgresAI Launch Week 2. On Day 1 we open-sourced our PostgreSQL 17-19 agent skills and…",
+      "author": null,
+      "publishedAt": "2026-12-09T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 545
+  "totalIndexed": 548
 }
