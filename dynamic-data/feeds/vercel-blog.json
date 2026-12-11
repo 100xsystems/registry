@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-10T22:14:59.582Z",
+  "updatedAt": "2026-12-11T23:06:39.004Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5786,7 +5786,31 @@
       "summary": "The Python SDK for  is now available. With Passport support, Python backends can read and verify the identity of visitors who sign in through Passport. It brings the helpers from  to Python, with async and sync versions of each function.Vercel Passport@vercel/passport\nRead the visitor’s identity in…",
       "author": "Ben Sabic",
       "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "title": "Two-factor authentication required for all Vercel accounts by January 20, 2027",
+      "link": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "summary": "Starting January 20, 2027, every Vercel account must enable two-factor authentication (2FA). Using 2FA significantly improves your account security and drastically reduces the chance of account takeover.\nWe will implement the requirement in stages ahead of the deadline, starting with Enterprise…",
+      "author": "Talha Tariq",
+      "publishedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "title": "Request Vercel Connect connectors for approval",
+      "link": "https://vercel.com/changelog/request-vercel-connect-connectors-for-approval",
+      "summary": "now supports connector requests, allowing you and your team to request and review connectors without changing who can create them.Vercel Connect\nA  shows which service your app needs, the scopes and triggers you’ve chosen, and why you’re requesting access. For project connectors, the reviewer can…",
+      "author": "Allen Zhou",
+      "publishedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+      "title": "GPT-6.3 Astra now available on AI Gateway",
+      "link": "https://vercel.com/changelog/gpt-6-3-astra-now-available-on-ai-gateway",
+      "summary": "from  is now available on . It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer unnecessary refusals than earlier Astra models.GPT-6.3 AstraOpenAIAI Gateway\nIn existing codebases, GPT-6.3 Astra…",
+      "author": "Zachary Chen",
+      "publishedAt": "2026-12-11T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 722
+  "totalIndexed": 725
 }

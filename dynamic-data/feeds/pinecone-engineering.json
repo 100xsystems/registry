@@ -8,7 +8,7 @@
     "vector-databases",
     "infrastructure"
   ],
-  "updatedAt": "2026-12-10T22:14:59.866Z",
+  "updatedAt": "2026-12-11T23:06:39.155Z",
   "items": [
     {
       "guid": "https://www.pinecone.io/blog/behind-the-benchmarking-pipeline/",
@@ -5001,7 +5001,15 @@
       "summary": "New pg_pinecone templates for Dokploy and CapRover deploy Postgres with Pinecone's vector search built in, using less memory than pgvector.",
       "author": null,
       "publishedAt": "2026-12-10T16:00:00.000Z"
+    },
+    {
+      "guid": "https://www.pinecone.io/blog/materialized-writes/",
+      "title": "Materialized writes: optimistic concurrency for bulk updates",
+      "link": "https://www.pinecone.io/blog/materialized-writes/",
+      "summary": "How Pinecone speculatively pre-materializes filtered mutations to raise default write limits 4x while keeping writes atomic and in order.",
+      "author": null,
+      "publishedAt": "2026-12-11T16:00:00.000Z"
     }
   ],
-  "totalIndexed": 624
+  "totalIndexed": 625
 }

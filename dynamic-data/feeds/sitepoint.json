@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-11T05:22:15.685Z",
+  "updatedAt": "2026-12-11T23:06:40.161Z",
   "items": [
     {
       "guid": "https://www.sitepoint.com/how-ai-and-apis-are-changing-everyday-development-work/",
@@ -3839,7 +3839,71 @@
       "summary": "Choose updateTag or revalidateTag in Next.js 16.5. Compare immediate expiration, stale-while-revalidate, webhook behavior, and cross-deployment remote caching.\nNext.js 16.5: updateTag vs revalidateTag for Remote Caches\n          on SitePoint.",
       "author": "SitePoint Team",
       "publishedAt": "2026-12-11T02:01:50.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/gemini-4-neon-pricing-limits-when-to-choose/",
+      "title": "Gemini 4 Neon Pricing, Context Limits and Model Choice",
+      "link": "https://www.sitepoint.com/gemini-4-neon-pricing-limits-when-to-choose/?utm_source=rss",
+      "summary": "Check current Gemini 4 Neon API pricing, thinking-token charges, context and output limits, and implicit caching. Use a small benchmark to decide when to use it.\nGemini 4 Neon Pricing, Context Limits and Model Choice\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:46:05.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/google-antigravity-agent-first-development-explained/",
+      "title": "Google Antigravity: How Agent-First Development Works",
+      "link": "https://www.sitepoint.com/google-antigravity-agent-first-development-explained/?utm_source=rss",
+      "summary": "Learn how Google Antigravity fits into a development workflow: choose the desktop app, CLI or IDE, assign bounded work, and verify the diff before approving.\nGoogle Antigravity: How Agent-First Development Works\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:45:59.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/migrate-gemini-cli-to-antigravity-cli/",
+      "title": "Migrate from Gemini CLI to Antigravity CLI",
+      "link": "https://www.sitepoint.com/migrate-gemini-cli-to-antigravity-cli/?utm_source=rss",
+      "summary": "Move from Gemini CLI to Antigravity CLI. Import extensions as plugins, move workspace skills, update MCP configuration, and verify the migration in a test workspace.\nMigrate from Gemini CLI to Antigravity CLI\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:45:54.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/gemini-4-neon-nodejs-function-calling-agent-loop/",
+      "title": "Build a Gemini 4 Neon Tool-Calling Loop in Node.js",
+      "link": "https://www.sitepoint.com/gemini-4-neon-nodejs-function-calling-agent-loop/?utm_source=rss",
+      "summary": "Use Gemini 4 Neon and the Google Gen AI SDK in Node.js to run a bounded tool-calling loop, validate read-only requests, and preserve the model's call IDs.\nBuild a Gemini 4 Neon Tool-Calling Loop in Node.js\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:45:50.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/translate-image-alt-text-javascript/",
+      "title": "Translate Image Alt Text with a JavaScript Language Switcher",
+      "link": "https://www.sitepoint.com/translate-image-alt-text-javascript/?utm_source=rss",
+      "summary": "Translate image alt text with JavaScript, update the document language, preserve empty alt text for decorative images, and verify the switch with a screen reader.\nTranslate Image Alt Text with a JavaScript Language Switcher\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:45:45.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/map-dependencies-call-paths-typescript-codebase/",
+      "title": "Map a Large TypeScript Codebase with a Dependency Graph",
+      "link": "https://www.sitepoint.com/map-dependencies-call-paths-typescript-codebase/?utm_source=rss",
+      "summary": "Map imports in a large TypeScript codebase with dependency-cruiser and Graphviz. Find cycles, trace dependents, and separate import paths from runtime calls.\nMap a Large TypeScript Codebase with a Dependency Graph\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:45:41.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/",
+      "title": "GitLab AI Context: Keep Issue Text from Steering Agents",
+      "link": "https://www.sitepoint.com/gitlab-issue-page-hidden-ai-instructions-prompt-injection/?utm_source=rss",
+      "summary": "GitLab embeds AI context in issue HTML. See what changed upstream and how to separate page content from authorization in coding agents that read issues.\nGitLab AI Context: Keep Issue Text from Steering Agents\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:45:37.000Z"
+    },
+    {
+      "guid": "https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/",
+      "title": "Keep Next.js Service Workers from Caching Auth Redirects",
+      "link": "https://www.sitepoint.com/nextjs-service-worker-cache-authentication-redirect/?utm_source=rss",
+      "summary": "Prevent stale login redirects in a Next.js PWA. Keep navigations out of Cache Storage, allow-list public assets, and test the transition from an old worker.\nKeep Next.js Service Workers from Caching Auth Redirects\n          on SitePoint.",
+      "author": "SitePoint Team",
+      "publishedAt": "2026-12-11T15:45:33.000Z"
     }
   ],
-  "totalIndexed": 479
+  "totalIndexed": 487
 }

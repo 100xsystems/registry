@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-11T13:52:43.998Z",
+  "updatedAt": "2026-12-11T23:06:28.399Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4465,7 +4465,31 @@
       "summary": "If you're not familiar – why-upgrade is a site that shows you aggregated and deduplicated changelog between any versions in PostgreSQL history (well, from 7.2). Anyway, as for new… Long live AI overlords 🙂 I used LLM (claude) to rewrite why-upgrade into typescript, based on idea that more people…",
       "author": null,
       "publishedAt": "2026-12-11T11:45:22.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hj",
+      "title": "Stéphane VAROQUI: Analytics in replication-manager 4.0.1 and on Cloud18",
+      "link": "https://postgr.es/p/9Hj",
+      "summary": "The index\nA 214-million-row TPC-C sales index, kept up to date by CDC in one copy per replication plugin.\nOne index definition, the same for every replication plugin: the sales join of four TPC-C tables at 700 warehouses, 14 columns, 214,256,667 rows (21,000,000 customers, 100,000 items).\nSELECT…",
+      "author": null,
+      "publishedAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hh",
+      "title": "Jimmy Angelakos: postgres.scot December 2026: Data Vault, PostgreSQL 19 & what's next for January 2027",
+      "link": "https://postgr.es/p/9Hh",
+      "summary": "Calum Miller and his talk, Data Vault in the age of AI\nOur last meetup of 2026 took place on Thursday, December 10th, at the University of Edinburgh's Old College. The evening started, as it should, with pizza, and with Slonik dressed for the season on the welcome slide.\n\nPizza first, and a festive…",
+      "author": null,
+      "publishedAt": "2026-12-11T14:41:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hi",
+      "title": "Pavlo Golub: DOAG 2026 [UNLOGGED]",
+      "link": "https://postgr.es/p/9Hi",
+      "summary": "The official logs are still processing, but the raw data is ready.\n This #UNLOGGED drop comes from DOAG 2026 in Nuremberg, an Oracle conference that keeps making room for Postgres.\n This uncompressed cut captures the hallway track, my talk on monitoring Postgres, a lot of good questions from people…",
+      "author": null,
+      "publishedAt": "2026-12-11T10:00:00.000Z"
     }
   ],
-  "totalIndexed": 557
+  "totalIndexed": 560
 }

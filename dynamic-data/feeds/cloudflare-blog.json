@@ -9,7 +9,7 @@
     "performance",
     "edge-computing"
   ],
-  "updatedAt": "2026-12-10T22:14:49.049Z",
+  "updatedAt": "2026-12-11T23:06:28.066Z",
   "items": [
     {
       "guid": "01KY2432VQPD5FTF2RARXXYQGH",
@@ -62626,7 +62626,23 @@
       "summary": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
       "author": "Neil Brown",
       "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "guid": "01M9GSE1413AYYV812NYZTW6EC",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "link": "https://blog.cloudflare.com/pq-your-domain/",
+      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "author": "Sharon Goldberg",
+      "publishedAt": "2026-12-11T15:59:41.000Z"
+    },
+    {
+      "guid": "01M9EA2X45CQ4D8QQMSFJHDW67",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "link": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "author": "Sven Sauleau",
+      "publishedAt": "2026-12-11T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 7827
+  "totalIndexed": 7829
 }
