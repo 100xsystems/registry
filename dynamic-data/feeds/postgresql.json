@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-11T08:46:59.282Z",
+  "updatedAt": "2026-12-11T13:52:43.998Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4457,7 +4457,15 @@
       "summary": "Find unused, duplicate and bloated PostgreSQL indexes, spot missing ones and choose between B-tree, GIN, GiST and BRIN, with queries tested on PostgreSQL 18.",
       "author": null,
       "publishedAt": "2026-12-11T07:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hf",
+      "title": "Hubert 'depesz' Lubaczewski: New why-upgrade.depesz.com",
+      "link": "https://postgr.es/p/9Hf",
+      "summary": "If you're not familiar – why-upgrade is a site that shows you aggregated and deduplicated changelog between any versions in PostgreSQL history (well, from 7.2). Anyway, as for new… Long live AI overlords 🙂 I used LLM (claude) to rewrite why-upgrade into typescript, based on idea that more people…",
+      "author": null,
+      "publishedAt": "2026-12-11T11:45:22.000Z"
     }
   ],
-  "totalIndexed": 556
+  "totalIndexed": 557
 }
