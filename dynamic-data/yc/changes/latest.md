@@ -1,83 +1,68 @@
-# YC Company Changes for 2026-12-10
+# YC Company Changes for 2026-12-11
 
 - Previous total: 6415
 - Current total: 6415
 - Added: 0
 - Removed: 0
-- Updated: 17
+- Updated: 13
 
 
 ## Updated Companies
 
-### [Zerocater](https://www.ycombinator.com/companies/zerocater)
-
-- `status`: Active → Acquired
-- `stage`: Growth → Early
-
-### [Vena Medical](https://www.ycombinator.com/companies/vena-medical)
+### [MTailor](https://www.ycombinator.com/companies/mtailor)
 
 - `stage`: Growth → Early
 
-### [Tractian](https://www.ycombinator.com/companies/tractian)
+### [Signadot](https://www.ycombinator.com/companies/signadot)
 
+- `team_size`: 8 → 10
+
+### [Topkey](https://www.ycombinator.com/companies/topkey)
+
+- `all_locations`: San Francisco, CA, USA → Austin, TX, USA
+
+### [Openlayer](https://www.ycombinator.com/companies/openlayer)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/35b3b987d05aeeeea2e5ed41eb9bc474ea3d6529.png → https://bookface-images.s3.amazonaws.com/small_logos/e4bcde17a1c35fc1fa8968cd91793167f71bb07c.png
+- `one_liner`: The fastest way to ship airtight AI → The complete AI governance platform.
+- `team_size`: 24 → 25
+- `tags`: AIOps,Developer Tools,Generative AI,Machine Learning,AI → AIOps,Developer Tools,B2B,DevOps,AI
 - `stage`: Growth → Early
 
-### [RMFG](https://www.ycombinator.com/companies/rmfg)
+### [Aviator](https://www.ycombinator.com/companies/aviator)
 
-- `team_size`: 9 → 25
+- `one_liner`: Google-level engineering productivity suite → Code review, merge queue and releases for teams shipping with AI…
 
-### [Olympus Auto](https://www.ycombinator.com/companies/olympus-auto)
+### [Struct](https://www.ycombinator.com/companies/struct-ai)
 
-- `one_liner`: Iconic electric vehicles built with open-source EV platform → Next-gen electric vehicles with an open-source platform.
+- `one_liner`: Struct keeps prod running → Agent-native observability, 10x cheaper & 20x faster than Datadog
 
-### [BBy](https://www.ycombinator.com/companies/bby)
+### [Magnitude](https://www.ycombinator.com/companies/magnitude)
 
-- `tags`: Health Tech,Medical Devices,Healthcare → Health Tech,Medical Devices,Biotech,Healthcare
+- `one_liner`: Run open models as fast as your hardware allows → Run powerful open models on the hardware you already own
 
-### [Dr. Treat](https://www.ycombinator.com/companies/dr-treat)
+### [Cumulus Labs](https://www.ycombinator.com/companies/cumulus-labs)
 
-- `status`: Active → Inactive
+- `one_liner`: GPU cloud with custom inference SLAs → GPU cloud with SOTA inference SLAs
+- `regions`: United States of America,America / Canada,Remote,Partly Remote → United States of America,America / Canada
 
-### [Fini](https://www.ycombinator.com/companies/fini)
+### [Sila](https://www.ycombinator.com/companies/sila)
 
-- `one_liner`: Fini | Automate 80% of enterprise support with AI agents → Fini AI is Cursor for customer support
-- `team_size`: 14 → 25
-- `tags`: Generative AI,Machine Learning,SaaS,B2B,AI → B2B,Customer Service,Customer Support,AI,Conversational AI
+- `one_liner`: Agentic Messenger → 
 
-### [Ariglad](https://www.ycombinator.com/companies/ariglad)
+### [Databuddy](https://www.ycombinator.com/companies/databuddy)
 
-- `status`: Active → Acquired
+- `team_size`: 1 → 2
 
-### [Inlet](https://www.ycombinator.com/companies/inlet-2)
+### [Standard Signal](https://www.ycombinator.com/companies/standard-signal)
 
-- `all_locations`: New York City, NY, USA → 
-- `regions`: United States of America,America / Canada → Unspecified
+- `one_liner`: Hedge fund where AI researches and executes every trade end-to-end → Quant hedge fund where AI researches and executes every trade…
+- `tags`:  → Generative AI,Reinforcement Learning,Finance,Trading,AI
 
-### [ParadeDB](https://www.ycombinator.com/companies/paradedb)
-
-- `team_size`: 11 → 12
-
-### [Corgi](https://www.ycombinator.com/companies/corgi)
-
-- `stage`: Growth → Early
-
-### [Corsair](https://www.ycombinator.com/companies/corsair)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/669230895e9a350309e4b696d01d846593838da1.png → https://bookface-images.s3.amazonaws.com/small_logos/65079743757b7a74c894e399a82a9f19d2ba970e.png
-
-### [Channel3](https://www.ycombinator.com/companies/channel3)
-
-- `isHiring`: true → false
-
-### [Silmaril](https://www.ycombinator.com/companies/silmaril)
+### [Shiraz AI](https://www.ycombinator.com/companies/shiraz-ai)
 
 - `isHiring`: false → true
 
-### [Godpack](https://www.ycombinator.com/companies/godpack)
+### [Avout](https://www.ycombinator.com/companies/avout)
 
-- `one_liner`: Internet money. → Gamified shopping
-
-### [AgentWeb](https://www.ycombinator.com/companies/agentweb)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/310af8be6716bda42d3990b8a4fb00b6a0980776.png → https://bookface-images.s3.amazonaws.com/small_logos/3926d7d8d9dc348a5d9110f3fa88d2e9350fdae8.png
-- `one_liner`: we build reliable web infrastructure for agents → Reliable web infrastructure for agents
+- `isHiring`: false → true
