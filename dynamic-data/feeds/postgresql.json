@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-12T09:00:21.860Z",
+  "updatedAt": "2026-12-12T21:52:38.716Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4505,7 +4505,15 @@
       "summary": "A manual review of table security is done by reading. A consultant or an engineer opens the Row-Level Security (RLS) policies, the grants and some of the functions, and writes down a conclusion such as \"tenant isolation is enforced on the invoices table\". The client receives that sentence in a…",
       "author": null,
       "publishedAt": "2026-12-12T06:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hm",
+      "title": "Jan Kristof Nidzwetzki: Tracing PostgreSQL Production Builds with eBPF and DWARF",
+      "link": "https://postgr.es/p/9Hm",
+      "summary": "Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can be challenging due to compiler optimizations and missing debug symbols. For a…",
+      "author": null,
+      "publishedAt": "2026-12-12T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 562
+  "totalIndexed": 563
 }
