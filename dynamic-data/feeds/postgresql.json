@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-12T05:11:47.655Z",
+  "updatedAt": "2026-12-12T09:00:21.860Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4497,7 +4497,15 @@
       "summary": "We built Postgres database branching and copy-on-write (CoW) clones in 2019. Today we are opening DBLab 5 (beta) and DBLab Cloud (beta) so every developer and parallel AI coding agent gets an isolated, production-like Postgres branch in seconds.\nToday is Day 5 of PostgresAI Launch Week 2. Earlier…",
       "author": null,
       "publishedAt": "2026-12-11T14:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hl",
+      "title": "Munaf Khatri: A manual RLS review is an opinion. Nobody can rerun it.",
+      "link": "https://postgr.es/p/9Hl",
+      "summary": "A manual review of table security is done by reading. A consultant or an engineer opens the Row-Level Security (RLS) policies, the grants and some of the functions, and writes down a conclusion such as \"tenant isolation is enforced on the invoices table\". The client receives that sentence in a…",
+      "author": null,
+      "publishedAt": "2026-12-12T06:00:00.000Z"
     }
   ],
-  "totalIndexed": 561
+  "totalIndexed": 562
 }
