@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-11T23:06:28.399Z",
+  "updatedAt": "2026-12-12T05:11:47.655Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4489,7 +4489,15 @@
       "summary": "The official logs are still processing, but the raw data is ready.\n This #UNLOGGED drop comes from DOAG 2026 in Nuremberg, an Oracle conference that keeps making room for Postgres.\n This uncompressed cut captures the hallway track, my talk on monitoring Postgres, a lot of good questions from people…",
       "author": null,
       "publishedAt": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hk",
+      "title": "Nikolay Samokhvalov: DBLab 5 beta and DBLab Cloud: git worktree for Postgres",
+      "link": "https://postgr.es/p/9Hk",
+      "summary": "We built Postgres database branching and copy-on-write (CoW) clones in 2019. Today we are opening DBLab 5 (beta) and DBLab Cloud (beta) so every developer and parallel AI coding agent gets an isolated, production-like Postgres branch in seconds.\nToday is Day 5 of PostgresAI Launch Week 2. Earlier…",
+      "author": null,
+      "publishedAt": "2026-12-11T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 560
+  "totalIndexed": 561
 }
