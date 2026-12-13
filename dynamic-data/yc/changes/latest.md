@@ -4,27 +4,23 @@
 - Current total: 6416
 - Added: 0
 - Removed: 0
-- Updated: 5
+- Updated: 2
 
 
 ## Updated Companies
 
-### [HappyRobot](https://www.ycombinator.com/companies/happyrobot)
+### [Eden](https://www.ycombinator.com/companies/edenhq)
 
-- `one_liner`: Intelligence that runs your operations.  → Putting AI agents to work across enterprises
+- `name`: Quotain → Eden
+- `slug`: quotain → edenhq
+- `former_names`: Eden → Eden,Quotain
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/37a5e96e86c6ccc42f303588c30f27f31a1fad2d.png → https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png
+- `website`: https://quotain.com → https://www.edenhq.com/
+- `one_liner`: AI sales roleplay built from your real deals → AI deployment for regulated industries
+- `subindustry`: B2B -> Sales → B2B
+- `tags`: Sales,Sales Enablement,AI → B2B,Enterprise,AI
+- `industries`: B2B,Sales → B2B
 
-### [Metorial](https://www.ycombinator.com/companies/metorial)
+### [RightNow](https://www.ycombinator.com/companies/rightnow)
 
-- `one_liner`: Open-source MCP gateway for AI enablement: MCP servers and Skills for… → MCP gateway and AI control plane: MCP servers, Claude Skills and AI…
-
-### [Haladir](https://www.ycombinator.com/companies/haladir)
-
-- `one_liner`: Operational Intelligence for Global Logistics → Deploying Frontier AI Into the Core of Global Logistics
-
-### [Archangel Health](https://www.ycombinator.com/companies/archangel-health)
-
-- `tags`: Health Tech → Machine Learning,Reinforcement Learning,Health Tech,Healthcare,Data Labeling
-
-### [Plyxl](https://www.ycombinator.com/companies/plyxl)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f65701b7b3ec652f67244e65092f71115afeeba0.png → https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png
+- `one_liner`: Automated GPU kernel tuning and hosting for any AI model → GPU kernel optimization for any Hugging Face model

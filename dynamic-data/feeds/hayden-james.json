@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-10T13:14:45.086Z",
+  "updatedAt": "2026-12-13T07:14:17.358Z",
   "items": [
     {
       "guid": "https://linuxblog.io/?p=20337",
@@ -343,7 +343,15 @@
       "summary": "My 2027 list of 50 observability and monitoring solutions, cleared of retired tools and refreshed with Prometheus, SigNoz, Dash0 and more.\nContinue reading...",
       "author": "Hayden James",
       "publishedAt": "2026-12-10T12:07:04.000Z"
+    },
+    {
+      "guid": "https://haydenjames.io/?p=11407",
+      "title": "Disable cron emails (solution)",
+      "link": "https://linuxblog.io/disable-cron-emails/",
+      "summary": "Cron sends you an email whenever a job prints anything. If a job writes to stdout or stderr, cron mails that output (the familiar \"Cron Daemon\" emails) to the crontab owner, or to the address in MAILTO if you've set one.\nContinue reading...",
+      "author": "Hayden James",
+      "publishedAt": "2026-12-13T05:59:56.000Z"
     }
   ],
-  "totalIndexed": 42
+  "totalIndexed": 43
 }

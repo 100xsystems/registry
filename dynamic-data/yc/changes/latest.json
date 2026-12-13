@@ -1,86 +1,94 @@
 {
   "date": "2026-12-13",
-  "fetchedAt": "2026-12-13T03:57:59.294Z",
+  "fetchedAt": "2026-12-13T07:14:25.123Z",
   "previousCount": 6416,
   "currentCount": 6416,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 29069,
-      "name": "HappyRobot",
-      "slug": "happyrobot",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/happyrobot",
+      "id": 30739,
+      "name": "Eden",
+      "slug": "edenhq",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/edenhq",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "Intelligence that runs your operations. ",
-          "after": "Putting AI agents to work across enterprises"
-        }
-      ]
-    },
-    {
-      "id": 30960,
-      "name": "Metorial",
-      "slug": "metorial",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/metorial",
-      "changes": [
+          "field": "name",
+          "before": "Quotain",
+          "after": "Eden"
+        },
+        {
+          "field": "slug",
+          "before": "quotain",
+          "after": "edenhq"
+        },
+        {
+          "field": "former_names",
+          "before": [
+            "Eden"
+          ],
+          "after": [
+            "Eden",
+            "Quotain"
+          ]
+        },
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/37a5e96e86c6ccc42f303588c30f27f31a1fad2d.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png"
+        },
+        {
+          "field": "website",
+          "before": "https://quotain.com",
+          "after": "https://www.edenhq.com/"
+        },
         {
           "field": "one_liner",
-          "before": "Open-source MCP gateway for AI enablement: MCP servers and Skills for…",
-          "after": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…"
-        }
-      ]
-    },
-    {
-      "id": 31030,
-      "name": "Haladir",
-      "slug": "haladir",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/haladir",
-      "changes": [
+          "before": "AI sales roleplay built from your real deals",
+          "after": "AI deployment for regulated industries"
+        },
         {
-          "field": "one_liner",
-          "before": "Operational Intelligence for Global Logistics",
-          "after": "Deploying Frontier AI Into the Core of Global Logistics"
-        }
-      ]
-    },
-    {
-      "id": 36181,
-      "name": "Archangel Health",
-      "slug": "archangel-health",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/archangel-health",
-      "changes": [
+          "field": "subindustry",
+          "before": "B2B -> Sales",
+          "after": "B2B"
+        },
         {
           "field": "tags",
           "before": [
-            "Health Tech"
+            "Sales",
+            "Sales Enablement",
+            "AI"
           ],
           "after": [
-            "Machine Learning",
-            "Reinforcement Learning",
-            "Health Tech",
-            "Healthcare",
-            "Data Labeling"
+            "B2B",
+            "Enterprise",
+            "AI"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B",
+            "Sales"
+          ],
+          "after": [
+            "B2B"
           ]
         }
       ]
     },
     {
-      "id": 38358,
-      "name": "Plyxl",
-      "slug": "plyxl",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/plyxl",
+      "id": 31591,
+      "name": "RightNow",
+      "slug": "rightnow",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/rightnow",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f65701b7b3ec652f67244e65092f71115afeeba0.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png"
+          "field": "one_liner",
+          "before": "Automated GPU kernel tuning and hosting for any AI model",
+          "after": "GPU kernel optimization for any Hugging Face model"
         }
       ]
     }
