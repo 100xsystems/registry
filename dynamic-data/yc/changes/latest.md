@@ -4,23 +4,29 @@
 - Current total: 6416
 - Added: 0
 - Removed: 0
-- Updated: 2
+- Updated: 5
 
 
 ## Updated Companies
 
-### [Eden](https://www.ycombinator.com/companies/edenhq)
+### [Nourish](https://www.ycombinator.com/companies/nourish)
 
-- `name`: Quotain → Eden
-- `slug`: quotain → edenhq
-- `former_names`: Eden → Eden,Quotain
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/37a5e96e86c6ccc42f303588c30f27f31a1fad2d.png → https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png
-- `website`: https://quotain.com → https://www.edenhq.com/
-- `one_liner`: AI sales roleplay built from your real deals → AI deployment for regulated industries
-- `subindustry`: B2B -> Sales → B2B
-- `tags`: Sales,Sales Enablement,AI → B2B,Enterprise,AI
-- `industries`: B2B,Sales → B2B
+- `stage`: Early → Growth
 
-### [RightNow](https://www.ycombinator.com/companies/rightnow)
+### [Recover](https://www.ycombinator.com/companies/recover)
 
-- `one_liner`: Automated GPU kernel tuning and hosting for any AI model → GPU kernel optimization for any Hugging Face model
+- `stage`: Early → Growth
+
+### [Valkai](https://www.ycombinator.com/companies/valkai)
+
+- `one_liner`: Valkai is an AI-powered workspace designed for life sciences teams → Valkai builds agent systems for the life sciences
+
+### [Wato](https://www.ycombinator.com/companies/wato)
+
+- `one_liner`: The control point for AI agents at work. → Lab building environments and models for real infrastructure work
+- `tags`:  → Next-gen Network Security,Security,Open Source,Infrastructure,AI
+
+### [Taan.ai](https://www.ycombinator.com/companies/taanai)
+
+- `team_size`: 0 → 5
+- `tags`: Generative AI → Generative AI,Music,Infrastructure
