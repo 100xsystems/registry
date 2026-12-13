@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-13T07:14:17.358Z",
+  "updatedAt": "2026-12-13T21:09:55.966Z",
   "items": [
     {
       "guid": "https://linuxblog.io/?p=20337",
@@ -351,7 +351,15 @@
       "summary": "Cron sends you an email whenever a job prints anything. If a job writes to stdout or stderr, cron mails that output (the familiar \"Cron Daemon\" emails) to the crontab owner, or to the address in MAILTO if you've set one.\nContinue reading...",
       "author": "Hayden James",
       "publishedAt": "2026-12-13T05:59:56.000Z"
+    },
+    {
+      "guid": "https://haydenjames.io/?p=7675",
+      "title": "Linux benchmark scripts and tools",
+      "link": "https://linuxblog.io/linux-benchmark-scripts-tools/",
+      "summary": "These Linux benchmark scripts and tools give you a quick Linux performance test of a server's CPU, memory, disk and network. Most of the all-in-one scripts print the CPU model, core count and frequency, run a short CPU test, check disk I/O, and then download test files from locations around the…",
+      "author": "Hayden James",
+      "publishedAt": "2026-12-13T20:21:54.000Z"
     }
   ],
-  "totalIndexed": 43
+  "totalIndexed": 44
 }
