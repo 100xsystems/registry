@@ -1,73 +1,42 @@
 {
-  "date": "2026-12-13",
-  "fetchedAt": "2026-12-13T21:10:12.470Z",
+  "date": "2026-12-14",
+  "fetchedAt": "2026-12-14T03:20:51.633Z",
   "previousCount": 6416,
   "currentCount": 6416,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 1025,
-      "name": "Goodybag",
-      "slug": "goodybag",
-      "batch": "Winter 2016",
-      "url": "https://www.ycombinator.com/companies/goodybag",
+      "id": 28864,
+      "name": "Outset",
+      "slug": "outset",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/outset",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "/company/thumb/missing.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/6c552141b451ea3d90e7c16a9b391783be35d37c.png"
+          "field": "one_liner",
+          "before": "AI-powered user interviews",
+          "after": "The AI platform for understanding and simulating customers"
         }
       ]
     },
     {
-      "id": 1615,
-      "name": "CocuSocial",
-      "slug": "cocusocial",
-      "batch": "Summer 2017",
-      "url": "https://www.ycombinator.com/companies/cocusocial",
+      "id": 28929,
+      "name": "Bretton AI",
+      "slug": "bretton-ai",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/bretton-ai",
       "changes": [
         {
-          "field": "regions",
-          "before": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 22045,
-      "name": "Nephrogen",
-      "slug": "nephrogen",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/nephrogen",
-      "changes": [
+          "field": "one_liner",
+          "before": "AI-native operations for the banks",
+          "after": "Frontier AI for Financial Services"
+        },
         {
-          "field": "all_locations",
-          "before": "New York City, NY, USA",
-          "after": "Philadelphia, PA, USA"
-        }
-      ]
-    },
-    {
-      "id": 23432,
-      "name": "Recover",
-      "slug": "recover",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/recover",
-      "changes": [
+          "field": "team_size",
+          "before": 34,
+          "after": 55
+        },
         {
           "field": "stage",
           "before": "Growth",
@@ -76,285 +45,52 @@
       ]
     },
     {
-      "id": 24053,
-      "name": "ODWEN",
-      "slug": "odwen",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/odwen",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Delhi, DL, India",
-          "after": "Hyderabad, Telangana, India; Delhi, DL, India"
-        }
-      ]
-    },
-    {
-      "id": 24346,
-      "name": "MindFi",
-      "slug": "mindfi",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/mindfi",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Transforming Mental Health for Corporate Asia",
-          "after": "A modern mental health platform for global and distributed teams"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Machine Learning",
-            "Mental Health Tech",
-            "B2B",
-            "HR Tech",
-            "Health & Wellness"
-          ],
-          "after": [
-            "Mental Health Tech",
-            "B2B",
-            "HR Tech",
-            "Health & Wellness",
-            "AI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 24787,
-      "name": "Squire.ai",
-      "slug": "squire-ai",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/squire-ai",
-      "changes": [
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "Canada",
-            "America / Canada",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United States of America",
-            "Canada",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 27671,
-      "name": "Miracle",
-      "slug": "miracle",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/miracle",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 28114,
-      "name": "rex.fit",
-      "slug": "rex-fit",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/rex-fit",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "Uster, ZH, Switzerland"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "Switzerland",
-            "Europe"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 28205,
-      "name": "Modulari-T",
-      "slug": "modulari-t",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/modulari-t",
-      "changes": [
-        {
-          "field": "regions",
-          "before": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "America / Canada"
-          ],
-          "after": [
-            "Canada",
-            "United States of America",
-            "America / Canada"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 29137,
-      "name": "Opensteer",
-      "slug": "opensteer",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/opensteer",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Los Angeles, CA, USA; Remote",
-          "after": "New York City, NY, USA; Remote"
-        }
-      ]
-    },
-    {
-      "id": 30353,
-      "name": "Axal",
-      "slug": "axal",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/axal",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 31156,
-      "name": "Ventura",
-      "slug": "ventura",
+      "id": 31177,
+      "name": "Prana",
+      "slug": "prana-health",
       "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/ventura",
+      "url": "https://www.ycombinator.com/companies/prana-health",
       "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/c6fd6b3bc7fb91c70acd850ce7a537f0e519187f.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/03b1e4c36196a5eff300db8a344a7bcd32303a5e.png"
+        },
         {
           "field": "team_size",
-          "before": 2,
+          "before": 4,
           "after": 7
         }
       ]
     },
     {
-      "id": 32583,
-      "name": "Graphify Labs",
-      "slug": "graphify-labs",
+      "id": 33316,
+      "name": "Tracer",
+      "slug": "tracer",
       "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/graphify-labs",
+      "url": "https://www.ycombinator.com/companies/tracer",
       "changes": [
         {
           "field": "all_locations",
           "before": "San Francisco, CA, USA",
-          "after": "London, England, United Kingdom"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United Kingdom",
-            "Europe",
-            "Remote",
-            "Partly Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 35157,
-      "name": "Nitroduck",
-      "slug": "nitroduck",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/nitroduck",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Brno, South Moravian Region, Czechia",
-          "after": "San Francisco, CA, USA"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Czechia",
-            "Europe"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 35191,
-      "name": "Munito AI",
-      "slug": "munito-ai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/munito-ai",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Paris, Île-de-France, France; Remote",
           "after": "San Francisco, CA, USA; Remote"
         },
         {
+          "field": "one_liner",
+          "before": "Combining open-source AI models for better answers at lower cost",
+          "after": "Building the next generation of post-training technology"
+        },
+        {
           "field": "regions",
           "before": [
-            "France",
-            "Europe",
-            "Remote",
-            "Fully Remote"
+            "United States of America",
+            "America / Canada"
           ],
           "after": [
             "United States of America",
             "America / Canada",
             "Remote",
             "Fully Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 37434,
-      "name": "Ascenix",
-      "slug": "ascenix",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/ascenix",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Toronto, ON, Canada",
-          "after": "San Francisco, CA, USA"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Canada",
-            "America / Canada"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
           ]
         }
       ]

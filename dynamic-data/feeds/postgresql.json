@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-13T21:09:44.352Z",
+  "updatedAt": "2026-12-14T03:20:36.403Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4529,7 +4529,23 @@
       "summary": "On 30 November, the Prague PostgreSQL Meetup Group met, organized by Gülçin Yıldırım Jelínek, Mayur B., Radim Marek. \nDevrim Gündüz and Mehmet Ince delivered a talk. \nOn 1 December, the Belgian PostgreSQL Meetup Group met, organized by Boriss Mejias and Stefan Fercot.\nSebastiaan Mannem and Raoul De…",
       "author": null,
       "publishedAt": "2026-12-13T15:24:10.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hq",
+      "title": "Chris van Eijk: Hibernate 6 to 7: which PostgreSQL exceptions changed",
+      "link": "https://postgr.es/p/9Hq",
+      "summary": "Thirty-four PostgreSQL errors through Hibernate 6.6 and 7.4: ten change class, and Spring's JPA layer turns permission denied into JpaSystemException.",
+      "author": null,
+      "publishedAt": "2026-12-13T22:30:12.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hp",
+      "title": "Radim Marek: The (SELECT ...) in your RLS policy",
+      "link": "https://postgr.es/p/9Hp",
+      "summary": "Row-Level Security isn't a feature most PostgreSQL users reach for every day. Personally I know only a handful of cases where it's used successfully. Because it's interesting and relatively niche, it attracts a fair bit of cargo-culting. One piece of advice shows up in both Supabase's RLS guide and…",
+      "author": null,
+      "publishedAt": "2026-12-13T21:45:37.000Z"
     }
   ],
-  "totalIndexed": 565
+  "totalIndexed": 567
 }
