@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-15T01:08:18.009Z",
+  "updatedAt": "2026-12-15T09:32:54.574Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4593,7 +4593,31 @@
       "summary": "Introduction\nBy most metrics, Python is perhaps the most widely-used programming language on the planet these days.  It’s versatile, it’s got lots of libraries for compatibility, and as far as I know it’s the first language most schools teach students these days.  When it comes to simple scripting…",
       "author": null,
       "publishedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hz",
+      "title": "fahri cap: How to find blocking queries in PostgreSQL 18: lock waits, deadlocks and blocking chains",
+      "link": "https://postgr.es/p/9Hz",
+      "summary": "A query that normally takes milliseconds sits there for ten seconds, then finishes as if nothing happened. Or an UPDATE never returns, the connection pool fills up, and the application starts timing out. Often the database is not slow at all: the query is waiting for a lock that another session…",
+      "author": null,
+      "publishedAt": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hx",
+      "title": "Frank Glück: PostgreSQL Compared: What the Free Database Can Really Do",
+      "link": "https://postgr.es/p/9Hx",
+      "summary": "PostgreSQL compared with Oracle, SQL Server, MySQL and Db2: licenses, SQL features, transactions and limits in clear, easy-to-read comparison tables.",
+      "author": null,
+      "publishedAt": "2026-12-15T07:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hy",
+      "title": "Wellingtone Luvonga: Failover and Split-Brain Prevention: Life Without repmgr or Patroni",
+      "link": "https://postgr.es/p/9Hy",
+      "summary": "For decades, PostgreSQL High Availability (HA) relied on dedicated Distributed Consensus Stores (DCS) and external agents. Tools like Patroni (using \n\t\t\tConsul, \n\t\t\tetcd, or \n\t\t\tZooKeeper) or repmgr (using SSH and polling) became the industry standard.\nWhen moving PostgreSQL to Kubernetes, database…",
+      "author": null,
+      "publishedAt": "2026-12-15T04:00:17.000Z"
     }
   ],
-  "totalIndexed": 573
+  "totalIndexed": 576
 }

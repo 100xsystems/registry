@@ -1,519 +1,193 @@
 {
   "date": "2026-12-15",
-  "fetchedAt": "2026-12-15T01:08:36.902Z",
+  "fetchedAt": "2026-12-15T09:33:05.840Z",
   "previousCount": 6417,
   "currentCount": 6417,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 968,
-      "name": "Halolife",
-      "slug": "halolife",
-      "batch": "Summer 2015",
-      "url": "https://www.ycombinator.com/companies/halolife",
-      "changes": [
-        {
-          "field": "website",
-          "before": "http://halolife.com",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 1455,
-      "name": "Sleep Reset",
-      "slug": "sleep-reset",
-      "batch": "Winter 2017",
-      "url": "https://www.ycombinator.com/companies/sleep-reset",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Acquired"
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 1622,
-      "name": "Value Voting",
-      "slug": "value-voting",
-      "batch": "Summer 2017",
-      "url": "https://www.ycombinator.com/companies/value-voting",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://www.valuevoting.com",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 1790,
-      "name": "BioRender",
-      "slug": "biorender",
-      "batch": "Winter 2018",
-      "url": "https://www.ycombinator.com/companies/biorender",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "'Figma/Canva for scientists’",
-          "after": "Visual source of truth for science and medicine"
-        }
-      ]
-    },
-    {
-      "id": 12036,
-      "name": "Probably Genetic",
-      "slug": "probably-genetic",
-      "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/probably-genetic",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 12047,
-      "name": "AuroraQ",
-      "slug": "auroraq",
-      "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/auroraq",
-      "changes": [
-        {
-          "field": "website",
-          "before": "http://auroraq.com",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 13104,
-      "name": "Letterdrop",
-      "slug": "letterdrop",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/letterdrop",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 13109,
-      "name": "Taiv",
-      "slug": "taiv",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/taiv",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 13332,
-      "name": "PostEra",
-      "slug": "postera",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/postera",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 22260,
-      "name": "Clover",
-      "slug": "clover",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/clover",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://cloverapp.co",
-          "after": ""
-        }
-      ]
-    },
-    {
-      "id": 24391,
-      "name": "CoLoop",
-      "slug": "coloop",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/coloop",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 25913,
-      "name": "Aldro",
-      "slug": "aldro",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/aldro",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 26019,
-      "name": "AYC Fund",
-      "slug": "ayc-fund",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/ayc-fund",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        },
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 26730,
-      "name": "Champ",
-      "slug": "champ",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/champ",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 26869,
-      "name": "Sytex",
-      "slug": "sytex",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/sytex",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/911263357a6383968942bb9fe2d9288aa036b92e.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/0595b5ecdd47539ff1dc20bc02d580ec6b278fcc.png"
-        }
-      ]
-    },
-    {
-      "id": 27696,
-      "name": "Novelcare",
-      "slug": "novelcare",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/novelcare",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 27839,
-      "name": "Cosine",
-      "slug": "cosine",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/cosine",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/4e00745e7a3c3ee63862572e35ef2d37f8197af5.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/6c9b95b543b97267492096cd80d7e86a7c524d05.png"
-        },
-        {
-          "field": "one_liner",
-          "before": "Fully Agentic SWE",
-          "after": "Sovereign AI models and agents for regulated industries"
-        },
-        {
-          "field": "team_size",
-          "before": 12,
-          "after": 35
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Developer Tools",
-            "Generative AI",
-            "Machine Learning",
-            "NLP",
-            "AI"
-          ],
-          "after": [
-            "Generative AI",
-            "Machine Learning",
-            "AI"
-          ]
-        },
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United Kingdom",
-            "Europe",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United Kingdom",
-            "Europe"
-          ]
-        },
-        {
-          "field": "demo_day_video_public",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 28744,
-      "name": "Docket",
-      "slug": "docket-2",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/docket-2",
+      "id": 22983,
+      "name": "Flowmingo",
+      "slug": "flowmingo",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/flowmingo",
       "changes": [
         {
           "field": "name",
-          "before": "Reworkd",
-          "after": "Docket"
+          "before": "Homebase",
+          "after": "Flowmingo"
         },
         {
           "field": "slug",
-          "before": "reworkd",
-          "after": "docket-2"
+          "before": "homebase",
+          "after": "flowmingo"
         },
         {
           "field": "former_names",
           "before": [
-            "Reworkd",
-            "Reworkd AI"
+            "Princep Pte Ltd."
           ],
           "after": [
-            "Reworkd",
-            "Reworkd AI",
-            "Reworkd"
+            "Princep Pte Ltd.",
+            "Homebase"
           ]
         },
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b0530c04819d4d4e9f06ad3bb6fed6b85f152baf.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/40f593ffbf87115d864ecfbdee92baad6860322a.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/dbe69802647a00dd3a26f28417de31d3ca744e23.png"
         },
         {
           "field": "website",
-          "before": "https://reworkd.ai",
-          "after": ""
+          "before": "http://www.gethomebase.com/",
+          "after": "https://flowmingo.ai/"
         },
         {
           "field": "one_liner",
-          "before": "The simplest way to extract web data at scale",
-          "after": ""
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Generative AI",
-            "B2B",
-            "Open Source",
-            "AI"
-          ],
-          "after": [
-            "B2B",
-            "AI"
-          ]
-        },
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 28826,
-      "name": "Talc",
-      "slug": "talc",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/talc",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 29103,
-      "name": "Inconvo",
-      "slug": "inconvo",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/inconvo",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 29201,
-      "name": "Legora",
-      "slug": "legora",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/legora",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 29287,
-      "name": "Paradigm",
-      "slug": "paradigm",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/paradigm",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "A reimagined workspace with AI at its core",
-          "after": "The knowledge layer for financial firms"
-        },
-        {
-          "field": "team_size",
-          "before": 8,
-          "after": 12
-        }
-      ]
-    },
-    {
-      "id": 29317,
-      "name": "CloudCruise",
-      "slug": "cloudcruise",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/cloudcruise",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The developer platform for fast and reliable browser agents",
-          "after": "The developer platform for deterministic computer use"
-        }
-      ]
-    },
-    {
-      "id": 29378,
-      "name": "Tensorfuse",
-      "slug": "tensorfuse",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/tensorfuse",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Whip",
-          "after": "Tensorfuse"
-        },
-        {
-          "field": "slug",
-          "before": "whip",
-          "after": "tensorfuse"
-        },
-        {
-          "field": "former_names",
-          "before": [
-            "10K",
-            "TensorFuse",
-            "Tensorfuse"
-          ],
-          "after": [
-            "10K",
-            "TensorFuse",
-            "Tensorfuse",
-            "Whip"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/67c055fb6b37674bee00462ed6a2c2e6292f35b1.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/179dd2b4b95fea4caeb4b10b756ce196f2672ac5.png"
-        },
-        {
-          "field": "website",
-          "before": "https://whip.run/",
-          "after": "https://tensorfuse.io/"
-        },
-        {
-          "field": "one_liner",
-          "before": "A social feed for interactive AI Creations",
-          "after": "Agent swarms for hill-climbing science and R&D problems"
+          "before": "Personalized rent-to-own real estate financing using technology in SEA",
+          "after": "Free yet powerful AI interviewer & ATS that comes with free candidates"
         },
         {
           "field": "industry",
-          "before": "Consumer",
+          "before": "Real Estate and Construction",
           "after": "B2B"
         },
         {
           "field": "subindustry",
-          "before": "Consumer -> Social",
+          "before": "Real Estate and Construction -> Housing and Real Estate",
+          "after": "B2B -> Recruiting and Talent"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Fintech",
+            "Proptech"
+          ],
+          "after": [
+            "SaaS",
+            "B2B",
+            "Recruiting",
+            "HR Tech",
+            "AI"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "Real Estate and Construction",
+            "Housing and Real Estate"
+          ],
+          "after": [
+            "B2B",
+            "Recruiting and Talent"
+          ]
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Singapore",
+            "Vietnam",
+            "Southeast Asia"
+          ],
+          "after": [
+            "Singapore",
+            "Vietnam",
+            "Southeast Asia",
+            "Remote",
+            "Partly Remote"
+          ]
+        },
+        {
+          "field": "question_answers",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 24206,
+      "name": "Hyperbrowser",
+      "slug": "hyperbrowser",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/hyperbrowser",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 28807,
+      "name": "Pointhound",
+      "slug": "pointhound",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/pointhound",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 29646,
+      "name": "Corgi",
+      "slug": "corgi",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/corgi",
+      "changes": [
+        {
+          "field": "tags",
+          "before": [
+            "Fintech",
+            "Insurance",
+            "AI"
+          ],
+          "after": [
+            "Fintech",
+            "Finance",
+            "Insurance",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30876,
+      "name": "Velum Labs",
+      "slug": "velum-labs",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/velum-labs",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The OS for data quality across any stack",
+          "after": "Ultra-fast AI inference in your own cloud."
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B",
           "after": "B2B -> Infrastructure"
         },
         {
           "field": "tags",
           "before": [
-            "Social",
-            "Social Network",
-            "AI"
+            "Machine Learning",
+            "Data Engineering"
           ],
           "after": [
-            "Infrastructure",
+            "Machine Learning",
             "AI"
           ]
         },
         {
           "field": "industries",
           "before": [
-            "Consumer",
-            "Social"
+            "B2B"
           ],
           "after": [
             "B2B",
@@ -523,290 +197,11 @@
       ]
     },
     {
-      "id": 29444,
-      "name": "Vista Power",
-      "slug": "vista-power",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/vista-power",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 29751,
-      "name": "Macbox",
-      "slug": "macbox",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/macbox",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Opslane",
-          "after": "Macbox"
-        },
-        {
-          "field": "slug",
-          "before": "opslane",
-          "after": "macbox"
-        },
-        {
-          "field": "former_names",
-          "before": [
-            "TBD",
-            "Opslane",
-            "Octopipe"
-          ],
-          "after": [
-            "TBD",
-            "Opslane",
-            "Octopipe",
-            "Opslane"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/2f632f905565346c94d60925b5fcc1728cf28368.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/93383af9af78e1ef2e1d839b949626a7df39fdf8.png"
-        },
-        {
-          "field": "website",
-          "before": "https://opslane.com",
-          "after": "https://macbox.ai"
-        },
-        {
-          "field": "one_liner",
-          "before": "AI Code Review tool that runs your app",
-          "after": "A Mac cloud for coding agents"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Developer Tools",
-            "Open Source",
-            "Enterprise",
-            "DevOps",
-            "AI"
-          ],
-          "after": [
-            "Developer Tools",
-            "DevOps",
-            "Infrastructure",
-            "AI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 30024,
-      "name": "Crouton",
-      "slug": "crouton",
-      "batch": "Fall 2024",
-      "url": "https://www.ycombinator.com/companies/crouton",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The living map of your organization",
-          "after": "The first platform for forward-deployed ops"
-        }
-      ]
-    },
-    {
-      "id": 30440,
-      "name": "Sim",
-      "slug": "sim",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/sim",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Build autonomous AI agents for enterprise systems",
-          "after": "Translate company workflows into background agents"
-        }
-      ]
-    },
-    {
-      "id": 30598,
-      "name": "GETASAP",
-      "slug": "getasap",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/getasap",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/642bff7a1b26de3309aed7fc5200498a8dca5180.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/904c5fda827e4867b1bd9597727bcb8d738106e6.png"
-        }
-      ]
-    },
-    {
-      "id": 30739,
-      "name": "Jevonian",
-      "slug": "jevonian",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/jevonian",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Eden",
-          "after": "Jevonian"
-        },
-        {
-          "field": "slug",
-          "before": "edenhq",
-          "after": "jevonian"
-        },
-        {
-          "field": "former_names",
-          "before": [
-            "Eden",
-            "Quotain"
-          ],
-          "after": [
-            "Eden",
-            "Quotain",
-            "Eden"
-          ]
-        },
-        {
-          "field": "website",
-          "before": "https://www.edenhq.com/",
-          "after": "https://www.jevonian.com/"
-        }
-      ]
-    },
-    {
-      "id": 31257,
-      "name": "Atlia",
-      "slug": "atlia",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/atlia",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "San Diego, CA, USA"
-        }
-      ]
-    },
-    {
-      "id": 31299,
-      "name": "Wayco",
-      "slug": "wayco",
+      "id": 31248,
+      "name": "BeeSafe AI",
+      "slug": "beesafe-ai",
       "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/wayco",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://wayco.ai",
-          "after": "https://casehelp.com/"
-        },
-        {
-          "field": "team_size",
-          "before": 5,
-          "after": 4
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B -> Infrastructure",
-          "after": "B2B -> Legal"
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B",
-            "Infrastructure"
-          ],
-          "after": [
-            "B2B",
-            "Legal"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31329,
-      "name": "primitive",
-      "slug": "primitive",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/primitive",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 31442,
-      "name": "AICE",
-      "slug": "aice",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/aice",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 5,
-          "after": 10
-        }
-      ]
-    },
-    {
-      "id": 31493,
-      "name": "Plena Health",
-      "slug": "plena-health",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/plena-health",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 31511,
-      "name": "Arzana",
-      "slug": "arzana",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/arzana",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/4785fcf24308f1fcad59fe3eda9fea668524c25f.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/7f5c5f58137b685964885cb5b5bbb2e43b20cfda.png"
-        },
-        {
-          "field": "team_size",
-          "before": 13,
-          "after": 15
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 32168,
-      "name": "Synapse Semiconductor",
-      "slug": "synapse-semiconductor",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/synapse-semiconductor",
+      "url": "https://www.ycombinator.com/companies/beesafe-ai",
       "changes": [
         {
           "field": "isHiring",
@@ -816,44 +211,44 @@
       ]
     },
     {
-      "id": 32522,
-      "name": "Peer",
-      "slug": "peer",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/peer",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://peer-freight.com",
-          "after": "https://peerfreight.ai"
-        }
-      ]
-    },
-    {
-      "id": 33936,
-      "name": "Conifer",
-      "slug": "conifer",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/conifer",
+      "id": 31513,
+      "name": "CharacterQuilt",
+      "slug": "characterquilt",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/characterquilt",
       "changes": [
         {
           "field": "all_locations",
           "before": "San Francisco, CA, USA",
-          "after": "Princeton, NJ, USA"
+          "after": "New York City, NY, USA"
         }
       ]
     },
     {
-      "id": 35092,
-      "name": "Biomes",
-      "slug": "biomes",
+      "id": 37104,
+      "name": "Axiomat",
+      "slug": "axiomat",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/biomes",
+      "url": "https://www.ycombinator.com/companies/axiomat",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Deploying AI & Monetizing Data",
-          "after": "Autonomous Data Vendor"
+          "before": "The formal verification layer for enterprise AI",
+          "after": "AI that never hallucinates."
+        }
+      ]
+    },
+    {
+      "id": 43144,
+      "name": "Opsis",
+      "slug": "opsis",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/opsis",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Autocomplete everywhere that knows your work",
+          "after": "Autocomplete. Everything."
         }
       ]
     }

@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-11T23:06:39.004Z",
+  "updatedAt": "2026-12-15T09:33:02.880Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5810,7 +5810,31 @@
       "summary": "from  is now available on . It is the latest Astra model for coding, engineering, and professional work, with improved frontend design, better follow-through on long projects, and fewer unnecessary refusals than earlier Astra models.GPT-6.3 AstraOpenAIAI Gateway\nIn existing codebases, GPT-6.3 Astra…",
       "author": "Zachary Chen",
       "publishedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "title": "Vercel Agent can now clean up Vercel Flags",
+      "link": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags",
+      "summary": "can now clean up rolled-out flags by opening a pull request that removes the flag from your code.Vercel Agent\nRun  to list stale flags with a reason for each. Then run  to check whether a flag is ready to remove, and add  to have Vercel Agent open the pull request for you to review and merge.vercel…",
+      "author": "Luis Meyer",
+      "publishedAt": "2026-12-14T17:18:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "title": "Vercel Terraform provider supports OIDC token exchange",
+      "link": "https://vercel.com/changelog/vercel-terraform-provider-supports-oidc-token-exchange",
+      "summary": "You can now run Terraform against Vercel without storing a long-lived Vercel API token. With version 5.32.1 or later, the  supports exchanging an OIDC token issued to your workload, such as a GitHub Actions job, for a short-lived Vercel access token.Vercel Terraform provider\nTo authenticate with…",
+      "author": "Luc Leray",
+      "publishedAt": "2026-12-14T16:49:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "title": "Test connections from Secure Compute networks",
+      "link": "https://vercel.com/changelog/test-connections-from-secure-compute-networks",
+      "summary": "You can now run DNS resolution and TCP connection tests on your  network directly from the Vercel dashboard.Secure Compute\nPreviously, you had to deploy a workload inside your Secure Compute network to check whether it could reach a service. Now, when you start a test in the dashboard, Vercel runs…",
+      "author": "Miroslav Simulcik",
+      "publishedAt": "2026-12-14T13:00:00.000Z"
     }
   ],
-  "totalIndexed": 725
+  "totalIndexed": 728
 }

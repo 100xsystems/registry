@@ -8,7 +8,7 @@
     "performance",
     "cloud"
   ],
-  "updatedAt": "2026-12-10T22:15:00.470Z",
+  "updatedAt": "2026-12-15T09:33:04.014Z",
   "items": [
     {
       "guid": "https://www.mongodb.com/company/blog/news/10-years-mongodb-atlas-built-for-whats-next",
@@ -785,7 +785,39 @@
       "summary": "What could your application do with more room to grow, without a matching increase in infrastructure cost?\nIn benchmarks comparing MongoDB 9.0 on Gen2 infrastructure with MongoDB 8.0 on Gen1 infrastructure, MongoDB 9.0 outperformed MongoDB 8.0. Across six different workloads, MongoDB 9.0 on Gen2…",
       "author": null,
       "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "guid": "https://www.mongodb.com/company/research/how-to-test-mongodb-drivers-conform-to-a-dozen-specs",
+      "title": "How to test that a dozen MongoDB drivers, in a dozen languages, conform to a dozen specs",
+      "link": "https://www.mongodb.com/company/research/how-to-test-mongodb-drivers-conform-to-a-dozen-specs",
+      "summary": "At MongoDB, we develop a dozen client libraries (\"drivers\") in a dozen programming languages. A few drivers are wrappers around shared cores written in C or Java, but mostly they're rewrites in their target languages: the JavaScript Driver is pure JavaScript, the Rust Driver is pure Rust, and so…",
+      "author": null,
+      "publishedAt": "2026-12-14T20:56:14.000Z"
+    },
+    {
+      "guid": "https://www.mongodb.com/company/research/introducing-aptmql-bench-text-to-mql-benchmark",
+      "title": "Introducing AptMQL-Bench: A Text-to-MQL Benchmark",
+      "link": "https://www.mongodb.com/company/research/introducing-aptmql-bench-text-to-mql-benchmark",
+      "summary": "Large language models increasingly sit between people and their data, whether answering questions in a chat interface or acting as agents that query databases directly. Either way, the model must reliably translate a request into the query language the database speaks. \nFor SQL, progress on this…",
+      "author": null,
+      "publishedAt": "2026-12-14T20:50:59.000Z"
+    },
+    {
+      "guid": "https://www.mongodb.com/company/research/beyond-text-editing-source-code-algebra-for-coding-agents",
+      "title": "Beyond Text Editing: Source Code Algebra for Coding Agents",
+      "link": "https://www.mongodb.com/company/research/beyond-text-editing-source-code-algebra-for-coding-agents",
+      "summary": "At MongoDB, we've always understood the importance of supporting developers as they evolve their code and data. Now our researchers are rethinking one of the most basic assumptions in software development: that source code should be edited as text.\nSource code algebra is a new way of modifying a…",
+      "author": null,
+      "publishedAt": "2026-12-14T20:49:44.000Z"
+    },
+    {
+      "guid": "https://www.mongodb.com/company/blog/innovation/auditing-ai-assisted-ev-lease-decisions",
+      "title": "Auditing AI-Assisted EV Lease Decisions with MongoDB",
+      "link": "https://www.mongodb.com/company/blog/innovation/auditing-ai-assisted-ev-lease-decisions",
+      "summary": "In the past few years, leasing has become the main way dealers sell electric vehicles. Cox Automotive data show the EV lease share rising from about 15% in 2022 to 67% by March 2025, well above the roughly 25% typical for the industry. Edmunds recorded lease penetration between 67% and 74% of…",
+      "author": null,
+      "publishedAt": "2026-12-14T15:00:00.000Z"
     }
   ],
-  "totalIndexed": 97
+  "totalIndexed": 101
 }
