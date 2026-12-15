@@ -1,137 +1,75 @@
 {
   "date": "2026-12-15",
-  "fetchedAt": "2026-12-15T13:36:26.632Z",
-  "previousCount": 6417,
+  "fetchedAt": "2026-12-15T18:33:31.653Z",
+  "previousCount": 6416,
   "currentCount": 6416,
   "added": [],
-  "removed": [
-    {
-      "id": 31367,
-      "name": "Standard Gaussian",
-      "slug": "standard-gaussian",
-      "former_names": [
-        "Andustry",
-        "Standard Gaussian",
-        "Andustry"
-      ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9778771a5d790c8f95eaa5d5c9133478794b49da.png",
-      "website": "http://standardgaussian.com/",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "",
-      "one_liner": "World models for finance",
-      "team_size": 3,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Fintech",
-      "subindustry": "Fintech",
-      "launched_at": 1773916364,
-      "tags": [],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Spring 2026",
-      "status": "Active",
-      "industries": [
-        "Fintech"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada",
-        "Remote",
-        "Partly Remote"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/standard-gaussian"
-    }
-  ],
+  "removed": [],
   "updated": [
     {
-      "id": 1455,
-      "name": "Sleep Reset",
-      "slug": "sleep-reset",
-      "batch": "Winter 2017",
-      "url": "https://www.ycombinator.com/companies/sleep-reset",
+      "id": 22953,
+      "name": "Enode",
+      "slug": "enode",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/enode",
       "changes": [
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 13109,
-      "name": "Taiv",
-      "slug": "taiv",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/taiv",
-      "changes": [
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/d173e80b5b8cf1006b5c3b5baa37e052acecc8c5.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/33a09f2968d286df3329cfea5f712f8f08f22dae.png"
+        },
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 26019,
-      "name": "AYC Fund",
-      "slug": "ayc-fund",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/ayc-fund",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 27692,
-      "name": "Rollstack",
-      "slug": "rollstack-2",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/rollstack-2",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 29201,
-      "name": "Legora",
-      "slug": "legora",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/legora",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 29294,
-      "name": "Octolane AI",
-      "slug": "octolane-ai",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/octolane-ai",
-      "changes": [
+          "field": "website",
+          "before": "http://www.enode.com",
+          "after": "https://enode.com"
+        },
         {
           "field": "one_liner",
-          "before": "Revenue Superintelligence",
-          "after": "Self-driving AI CRM"
+          "before": "Energy Orchestration Platform",
+          "after": "Orchestrating energy for the next grid"
+        },
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 30052,
+      "name": "ISSEN",
+      "slug": "issen",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/issen",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://issen.com",
+          "after": "https://www.issen.com"
+        },
+        {
+          "field": "one_liner",
+          "before": "AI realtime voice companion for language learning",
+          "after": "AI voice tutor for speaking practice in 50+ languages"
+        },
+        {
+          "field": "team_size",
+          "before": 1,
+          "after": 2
+        }
+      ]
+    },
+    {
+      "id": 30119,
+      "name": "Canvas",
+      "slug": "canvas",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/canvas",
+      "changes": [
+        {
+          "field": "status",
+          "before": "Active",
+          "after": "Inactive"
         }
       ]
     }
