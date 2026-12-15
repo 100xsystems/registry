@@ -8,7 +8,7 @@
     "debugging",
     "performance"
   ],
-  "updatedAt": "2026-12-10T22:14:49.841Z",
+  "updatedAt": "2026-12-15T01:08:18.572Z",
   "items": [
     {
       "guid": "https://blog.sentry.io/godot-dotnet-ga/",
@@ -585,7 +585,15 @@
       "summary": "The same 'use cache' function reused its result on a local Next.js server and ran on every request on Vercel. See the cause and how to check your own app.",
       "author": null,
       "publishedAt": "2026-12-10T09:00:00.000Z"
+    },
+    {
+      "guid": "https://blog.sentry.io/using-application-metrics-to-understand-product-adoption/",
+      "title": "Using Application Metrics to understand product adoption",
+      "link": "https://blog.sentry.io/using-application-metrics-to-understand-product-adoption/",
+      "summary": "Find where people drop out of a signup, checkout, or form with one Sentry gauge, then watch the replays of the people who stopped to see why.",
+      "author": null,
+      "publishedAt": "2026-12-14T09:00:00.000Z"
     }
   ],
-  "totalIndexed": 72
+  "totalIndexed": 73
 }

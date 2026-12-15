@@ -9,7 +9,7 @@
     "performance",
     "edge-computing"
   ],
-  "updatedAt": "2026-12-11T23:06:28.066Z",
+  "updatedAt": "2026-12-15T01:08:17.731Z",
   "items": [
     {
       "guid": "01KY2432VQPD5FTF2RARXXYQGH",
@@ -62642,7 +62642,23 @@
       "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
       "author": "Sven Sauleau",
       "publishedAt": "2026-12-11T14:00:00.000Z"
+    },
+    {
+      "guid": "01M9KZC2XCV7V0ACEXN93AHMQF",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "author": "Halsey Bertenthal",
+      "publishedAt": "2026-12-14T17:16:25.000Z"
+    },
+    {
+      "guid": "01M9KRMJE5AXC1NN572CAWY64K",
+      "title": "Programmable Flow Protection is now generally available",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "author": "Massi Gori",
+      "publishedAt": "2026-12-14T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 7829
+  "totalIndexed": 7831
 }

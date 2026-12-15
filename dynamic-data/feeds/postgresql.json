@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-14T03:20:36.403Z",
+  "updatedAt": "2026-12-15T01:08:18.009Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4545,7 +4545,55 @@
       "summary": "Row-Level Security isn't a feature most PostgreSQL users reach for every day. Personally I know only a handful of cases where it's used successfully. Because it's interesting and relatively niche, it attracts a fair bit of cargo-culting. One piece of advice shows up in both Supabase's RLS guide and…",
       "author": null,
       "publishedAt": "2026-12-13T21:45:37.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hv",
+      "title": "Hubert 'depesz' Lubaczewski: Missed in PostgreSQL 19 : Add EXPLAIN (IO)",
+      "link": "https://postgr.es/p/9Hv",
+      "summary": "On 7th of April 2026, Tomas Vondra committed patch: Add EXPLAIN (IO) infrastructure with BitmapHeapScan support   Allows collecting details about AIO / prefetch for scan nodes backed by a ReadStream. This may be enabled by a new \"IO\" option in EXPLAIN, and it shows information about the prefetch…",
+      "author": null,
+      "publishedAt": "2026-12-14T19:34:32.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hu",
+      "title": "Jimmy Angelakos: radar + radar-analyst: diagnosing PostgreSQL from one zip file",
+      "link": "https://postgr.es/p/9Hu",
+      "summary": "At PGConf.EU 2026 in Valencia, I presented radar + radar-analyst: Agentless Diagnostic Snapshots for PostgreSQL, and the recording is now on my YouTube channel.\nDuring the Q&A, someone asked whether there was a blog post on how we put guardrails around the LLM in radar-analyst: what we tried, and…",
+      "author": null,
+      "publishedAt": "2026-12-14T18:59:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ht",
+      "title": "Robert Haas: 'Tis The Season To Submit for pgconf.dev",
+      "link": "https://postgr.es/p/9Ht",
+      "summary": "I know, I know: it’s just about time for your Christmas or other end-of-year\nvacation, and thinking of something to submit for\n2027.pgconf.dev is way too much work.\nBesides, practically all you’ve done for the last six months is fix bugs\ndiscovered by LLMs, often with patches written by LLMs, so…",
+      "author": null,
+      "publishedAt": "2026-12-14T17:39:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hr",
+      "title": "Semyon Binev: Inside LogIndex, Part II: Locks on the Replica Read Path and How We Removed Them",
+      "link": "https://postgr.es/p/9Hr",
+      "summary": "Every page a replica serves goes through a short decision path: does this page still need redo, and from where? In the upstream PolarDB code, the numbers that answered it sat behind spinlocks. This article takes the three locks on that path apart and shows how Awide Polar removed them, seqlock and…",
+      "author": null,
+      "publishedAt": "2026-12-14T13:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hw",
+      "title": "Ryan Booz: Capturing Production Query Plans in Postgres: auto_explain for SQL Server DBAs",
+      "link": "https://postgr.es/p/9Hw",
+      "summary": "In the first post in this series, we discussed one of the major differences between SQL Server and Postgres with regards to diagnosing query issues after the fact. Specifically we talked about how you need to make some choices ahead of time in Postgres to ensure the metrics and query plans you need…",
+      "author": null,
+      "publishedAt": "2026-12-14T12:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Hs",
+      "title": "Richard Yen: When Python Sets the Pace in a Postgres Benchmark",
+      "link": "https://postgr.es/p/9Hs",
+      "summary": "Introduction\nBy most metrics, Python is perhaps the most widely-used programming language on the planet these days.  It’s versatile, it’s got lots of libraries for compatibility, and as far as I know it’s the first language most schools teach students these days.  When it comes to simple scripting…",
+      "author": null,
+      "publishedAt": "2026-12-14T06:00:00.000Z"
     }
   ],
-  "totalIndexed": 567
+  "totalIndexed": 573
 }
