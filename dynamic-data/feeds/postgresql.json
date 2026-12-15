@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-15T09:32:54.574Z",
+  "updatedAt": "2026-12-15T13:36:16.721Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4617,7 +4617,15 @@
       "summary": "For decades, PostgreSQL High Availability (HA) relied on dedicated Distributed Consensus Stores (DCS) and external agents. Tools like Patroni (using \n\t\t\tConsul, \n\t\t\tetcd, or \n\t\t\tZooKeeper) or repmgr (using SSH and polling) became the industry standard.\nWhen moving PostgreSQL to Kubernetes, database…",
       "author": null,
       "publishedAt": "2026-12-15T04:00:17.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HA",
+      "title": "Zsolt Parragi: Bug wars: Attack of the Coding Agents",
+      "link": "https://postgr.es/p/9HA",
+      "summary": "In my previous post I presented multiple graphs about the sudden changes happening on the mailing lists.\nI keep going back and looking at them, and all I can say is:\n\n\nDiscussion about the problem of bug reports started earlier:\nbug tracking was one of the first features we considered adding after…",
+      "author": null,
+      "publishedAt": "2026-12-15T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 576
+  "totalIndexed": 577
 }

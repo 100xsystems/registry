@@ -1,254 +1,137 @@
 {
   "date": "2026-12-15",
-  "fetchedAt": "2026-12-15T09:33:05.840Z",
+  "fetchedAt": "2026-12-15T13:36:26.632Z",
   "previousCount": 6417,
-  "currentCount": 6417,
+  "currentCount": 6416,
   "added": [],
-  "removed": [],
+  "removed": [
+    {
+      "id": 31367,
+      "name": "Standard Gaussian",
+      "slug": "standard-gaussian",
+      "former_names": [
+        "Andustry",
+        "Standard Gaussian",
+        "Andustry"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9778771a5d790c8f95eaa5d5c9133478794b49da.png",
+      "website": "http://standardgaussian.com/",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "",
+      "one_liner": "World models for finance",
+      "team_size": 3,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "Fintech",
+      "subindustry": "Fintech",
+      "launched_at": 1773916364,
+      "tags": [],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Spring 2026",
+      "status": "Active",
+      "industries": [
+        "Fintech"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada",
+        "Remote",
+        "Partly Remote"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/standard-gaussian"
+    }
+  ],
   "updated": [
     {
-      "id": 22983,
-      "name": "Flowmingo",
-      "slug": "flowmingo",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/flowmingo",
+      "id": 1455,
+      "name": "Sleep Reset",
+      "slug": "sleep-reset",
+      "batch": "Winter 2017",
+      "url": "https://www.ycombinator.com/companies/sleep-reset",
       "changes": [
         {
-          "field": "name",
-          "before": "Homebase",
-          "after": "Flowmingo"
-        },
-        {
-          "field": "slug",
-          "before": "homebase",
-          "after": "flowmingo"
-        },
-        {
-          "field": "former_names",
-          "before": [
-            "Princep Pte Ltd."
-          ],
-          "after": [
-            "Princep Pte Ltd.",
-            "Homebase"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/40f593ffbf87115d864ecfbdee92baad6860322a.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/dbe69802647a00dd3a26f28417de31d3ca744e23.png"
-        },
-        {
-          "field": "website",
-          "before": "http://www.gethomebase.com/",
-          "after": "https://flowmingo.ai/"
-        },
-        {
-          "field": "one_liner",
-          "before": "Personalized rent-to-own real estate financing using technology in SEA",
-          "after": "Free yet powerful AI interviewer & ATS that comes with free candidates"
-        },
-        {
-          "field": "industry",
-          "before": "Real Estate and Construction",
-          "after": "B2B"
-        },
-        {
-          "field": "subindustry",
-          "before": "Real Estate and Construction -> Housing and Real Estate",
-          "after": "B2B -> Recruiting and Talent"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Fintech",
-            "Proptech"
-          ],
-          "after": [
-            "SaaS",
-            "B2B",
-            "Recruiting",
-            "HR Tech",
-            "AI"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "Real Estate and Construction",
-            "Housing and Real Estate"
-          ],
-          "after": [
-            "B2B",
-            "Recruiting and Talent"
-          ]
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Singapore",
-            "Vietnam",
-            "Southeast Asia"
-          ],
-          "after": [
-            "Singapore",
-            "Vietnam",
-            "Southeast Asia",
-            "Remote",
-            "Partly Remote"
-          ]
-        },
-        {
-          "field": "question_answers",
-          "before": false,
-          "after": true
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 24206,
-      "name": "Hyperbrowser",
-      "slug": "hyperbrowser",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/hyperbrowser",
+      "id": 13109,
+      "name": "Taiv",
+      "slug": "taiv",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/taiv",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 28807,
-      "name": "Pointhound",
-      "slug": "pointhound",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/pointhound",
+      "id": 26019,
+      "name": "AYC Fund",
+      "slug": "ayc-fund",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/ayc-fund",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 29646,
-      "name": "Corgi",
-      "slug": "corgi",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/corgi",
+      "id": 27692,
+      "name": "Rollstack",
+      "slug": "rollstack-2",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/rollstack-2",
       "changes": [
         {
-          "field": "tags",
-          "before": [
-            "Fintech",
-            "Insurance",
-            "AI"
-          ],
-          "after": [
-            "Fintech",
-            "Finance",
-            "Insurance",
-            "AI"
-          ]
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 30876,
-      "name": "Velum Labs",
-      "slug": "velum-labs",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/velum-labs",
+      "id": 29201,
+      "name": "Legora",
+      "slug": "legora",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/legora",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 29294,
+      "name": "Octolane AI",
+      "slug": "octolane-ai",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/octolane-ai",
       "changes": [
         {
           "field": "one_liner",
-          "before": "The OS for data quality across any stack",
-          "after": "Ultra-fast AI inference in your own cloud."
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B",
-          "after": "B2B -> Infrastructure"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Machine Learning",
-            "Data Engineering"
-          ],
-          "after": [
-            "Machine Learning",
-            "AI"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B"
-          ],
-          "after": [
-            "B2B",
-            "Infrastructure"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31248,
-      "name": "BeeSafe AI",
-      "slug": "beesafe-ai",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/beesafe-ai",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 31513,
-      "name": "CharacterQuilt",
-      "slug": "characterquilt",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/characterquilt",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "New York City, NY, USA"
-        }
-      ]
-    },
-    {
-      "id": 37104,
-      "name": "Axiomat",
-      "slug": "axiomat",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/axiomat",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "The formal verification layer for enterprise AI",
-          "after": "AI that never hallucinates."
-        }
-      ]
-    },
-    {
-      "id": 43144,
-      "name": "Opsis",
-      "slug": "opsis",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/opsis",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Autocomplete everywhere that knows your work",
-          "after": "Autocomplete. Everything."
+          "before": "Revenue Superintelligence",
+          "after": "Self-driving AI CRM"
         }
       ]
     }
