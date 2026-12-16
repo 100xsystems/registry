@@ -8,7 +8,7 @@
     "ai",
     "research"
   ],
-  "updatedAt": "2026-12-10T22:14:49.136Z",
+  "updatedAt": "2026-12-16T23:40:32.975Z",
   "items": [
     {
       "guid": "environment-free",
@@ -577,7 +577,15 @@
       "summary": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context…",
       "author": null,
       "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "guid": "photopeel-layer-decomposition",
+      "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+      "link": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "summary": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds…",
+      "author": null,
+      "publishedAt": "2026-12-16T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 71
+  "totalIndexed": 72
 }

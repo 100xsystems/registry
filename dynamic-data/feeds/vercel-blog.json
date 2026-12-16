@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-16T20:49:10.669Z",
+  "updatedAt": "2026-12-16T23:40:35.977Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5898,7 +5898,47 @@
       "summary": "is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.Raven 1 from LangChain\nWith a 5M-token context window, it…",
       "author": "Jerilyn Zheng",
       "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "title": "Agent Plugins 1.1 brings portable hooks to agents",
+      "link": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "summary": "1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients.Agent Plugins\nVersion 1.1 launches with support in , , , , and .ChatGPT and…",
+      "author": "Jonathan Hefner",
+      "publishedAt": "2026-12-16T21:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+      "title": "Vercel Flags now shows SDK key usage",
+      "link": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage",
+      "summary": "now shows recent flag evaluations for each SDK key in the dashboard and Vercel CLI. Check a key’s usage before revoking it to avoid disrupting applications that still rely on it.Vercel Flags\nWith Vercel CLI  or later, run this from a linked project directory, replacing  with the full  from…",
+      "author": "Luis Meyer",
+      "publishedAt": "2026-12-16T12:33:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+      "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+      "link": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+      "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf.\nLegal plays a central role in earning that trust, and today we're welcoming  to lead the team as our Chief Legal Officer.Mark Mildenberger\nMark joins us after more…",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+      "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
+      "link": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
+      "summary": "We now use  signing keys by default when issuing and renewing  on Vercel. This move from RSA-2048 to P-384 is part of .ECDSA P-384TLS certificates for custom domainsour response to the NSA’s guidance on post-quantum cryptography\nBrowsers use these certificates to verify your site’s identity during…",
+      "author": "Joe Haddad",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+      "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
+      "link": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
+      "summary": "is now available on AI Gateway, with improved image and long-context handling.Jev 1.16 from TypeSafe AI\nThe model is 50% off through December 31, 2026. Pay $0.021 per million input tokens during the 50% off period , with output free. Jev 1.16 supports  and .Zero Data RetentionNo Training\nJev 1.16…",
+      "author": "Jerilyn Zheng",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 736
+  "totalIndexed": 741
 }
