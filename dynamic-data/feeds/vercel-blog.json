@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-16T02:06:05.715Z",
+  "updatedAt": "2026-12-16T20:49:10.669Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5866,7 +5866,39 @@
       "summary": "The Workflow SDK now lets you limit how many workflow runs access a shared resource at once with . Runs using the same key wait their turn instead of all hitting the same account or service at once.experimental_lock()\nOn Vercel, the limit is shared across workflows within a project and environment.…",
       "author": "Elliot Dauber",
       "publishedAt": "2026-12-15T07:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "title": "HarnessAgent v2 adds durable execution",
+      "link": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+      "summary": "The AI SDK’s  v2 is now available, with native support for durable execution. With a durable backend, runs can recover from crashes and transient errors, and sessions can continue across processes.HarnessAgent\nv2 includes adapters for Claude Code, Codex, fx, OpenCode, and Pi, plus a new AI SDK…",
+      "author": "Felix Arntz",
+      "publishedAt": "2026-12-16T07:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "title": "Patching the Linux kernel for 99% faster build cache initialization",
+      "link": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI .are measured in milliseconds\nThe faster we turn code into a live URL, the faster you…",
+      "author": "Janos Szathmary",
+      "publishedAt": "2026-12-16T03:02:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+      "title": "You can now sign in to Vercel with your Claude account",
+      "link": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
+      "summary": "You can now sign in to Vercel with your Claude account. \nTo sign in, add the Vercel plugin in Claude, then sign up or sign in to Vercel with your Claude account as you connect. \nSigning in and approving the connection are separate steps, so after you sign in, Vercel asks you to approve the…",
+      "author": "George Karagkiaouris",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "title": "Raven 1 now available on AI Gateway for free",
+      "link": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "summary": "is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results.Raven 1 from LangChain\nWith a 5M-token context window, it…",
+      "author": "Jerilyn Zheng",
+      "publishedAt": "2026-12-16T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 732
+  "totalIndexed": 736
 }

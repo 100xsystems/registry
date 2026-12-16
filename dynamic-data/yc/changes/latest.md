@@ -1,35 +1,68 @@
 # YC Company Changes for 2026-12-16
 
-- Previous total: 6416
+- Previous total: 6417
 - Current total: 6417
-- Added: 1
+- Added: 0
 - Removed: 0
-- Updated: 4
+- Updated: 11
 
-
-## Added Companies
-
-- [calmea](https://www.ycombinator.com/companies/calmea) (Winter 2027) — Making every bed on earth monitor your health.
 
 ## Updated Companies
 
-### [Typewise](https://www.ycombinator.com/companies/typewise)
+### [MBX](https://www.ycombinator.com/companies/mbx)
 
-- `team_size`: 12 → 20
-- `isHiring`: false → true
+- `website`: http://us.memebox.com → http://mbx.co
+- `tags`: Beauty → Beauty,Consumer Products
+- `stage`: Growth → Early
+- `demo_day_video_public`: true → false
 
-### [Relate](https://www.ycombinator.com/companies/relate)
+### [Checkr](https://www.ycombinator.com/companies/checkr)
 
-- `status`: Active → Inactive
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/211825b572def7bbe7c182d84f166129bc978b6b.png → https://bookface-images.s3.amazonaws.com/small_logos/da5f33b542206c684974f22ae41cd2c7e29677f0.png
 
-### [Jevonian](https://www.ycombinator.com/companies/jevonian)
+### [Fieldguide](https://www.ycombinator.com/companies/fieldguide)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/d391bd9aaa208499226fb5ea66c6b0942ce580b3.png → https://bookface-images.s3.amazonaws.com/small_logos/d4fcca8d719970bcf351731f4c600444f8772551.png
+- `team_size`: 200 → 250
+- `stage`: Growth → Early
 
-### [Lab0](https://www.ycombinator.com/companies/lab0)
+### [Salient](https://www.ycombinator.com/companies/salient)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/e54ac65b683433835143a5b5da2159a7c9445255.png → https://bookface-images.s3.amazonaws.com/small_logos/fca09729e91c3e88ec8c4f8f851fee558096a326.png
-- `all_locations`: Bengaluru, KA, India → San Francisco, CA, USA
-- `one_liner`: Agent harness for ERP implementations → AI agents and accelerators for ERP implementations
-- `tags`: SaaS,B2B,Enterprise,AI → B2B,Enterprise,Enterprise Software,AI
-- `regions`: India,South Asia → United States of America,America / Canada
+- `team_size`: 40 → 90
+- `stage`: Growth → Early
+
+### [Forfeit](https://www.ycombinator.com/companies/forfeit)
+
+- `name`: Overlord → Forfeit
+- `slug`: overlord → forfeit
+- `former_names`: Forfeit → Forfeit,Overlord
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/6794908867671327914d0ac60da63f7da4549e15.png → https://bookface-images.s3.amazonaws.com/small_logos/049beea0492bf4c74484095f7567de3f0b53d3cf.png
+- `website`: https://www.overlord.app/ → https://www.forfeit.app/
+- `one_liner`: AI Accountability Partner → App that takes your money if you don't complete your habits
+
+### [Onshore](https://www.ycombinator.com/companies/onshore)
+
+- `team_size`: 60 → 86
+- `stage`: Growth → Early
+
+### [Kobalt Labs](https://www.ycombinator.com/companies/kobalt-labs)
+
+- `one_liner`: AI-powered risk and compliance for financial institutions → AI-powered risk and compliance for finance and enterprise
+- `team_size`: 15 → 18
+- `tags`: Banking as a Service,Fintech,Compliance,Neobank → Banking as a Service,Fintech,Compliance,Enterprise Software
+- `stage`: Growth → Early
+
+### [dili](https://www.ycombinator.com/companies/dili)
+
+- `stage`: Growth → Early
+
+### [Clearly AI](https://www.ycombinator.com/companies/clearly-ai)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/9c287d41c131d5c10886a84c3cd7fd46b393f7af.png → https://bookface-images.s3.amazonaws.com/small_logos/6e9bc6694788cfb667362c470b6c2a67c129cee6.png
+
+### [Tenet Industries](https://www.ycombinator.com/companies/tenet-industries)
+
+- `one_liner`: AI-automated factory for PCBAs → Most customer-friendly PCB Assembly & EMS company
+
+### [Aseon Labs](https://www.ycombinator.com/companies/aseon-labs)
+
+- `website`: https://www.aseonlabs.com/ → https://aseon.com/

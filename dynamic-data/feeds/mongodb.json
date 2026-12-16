@@ -8,7 +8,7 @@
     "performance",
     "cloud"
   ],
-  "updatedAt": "2026-12-16T16:55:53.827Z",
+  "updatedAt": "2026-12-16T20:49:11.034Z",
   "items": [
     {
       "guid": "https://www.mongodb.com/company/blog/news/10-years-mongodb-atlas-built-for-whats-next",
@@ -841,7 +841,15 @@
       "summary": "MongoDB Atlas continuously checks your clusters for data corruption, the rare cases where copies of your data stop matching because of a hardware fault. Today, MongoDB is extending the existing inter-node data validation capabilities to encompass clusters using Encryption at Rest (EAR) with…",
       "author": null,
       "publishedAt": "2026-12-16T15:00:00.000Z"
+    },
+    {
+      "guid": "https://www.mongodb.com/company/blog/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
+      "title": "Move Your Emergent App From Vibe-Coded Prototype to Your Own MongoDB Atlas Cluster",
+      "link": "https://www.mongodb.com/company/blog/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
+      "summary": "With Emergent, you can now move a published app to a dedicated MongoDB Atlas cluster in your own Atlas organization without rewriting its data layer, and Emergent copies the data, creates the database user, and sets up network access for you. When you start building on Emergent, the managed MongoDB…",
+      "author": null,
+      "publishedAt": "2026-12-16T19:57:33.000Z"
     }
   ],
-  "totalIndexed": 104
+  "totalIndexed": 105
 }

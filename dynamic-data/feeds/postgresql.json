@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-16T16:55:46.851Z",
+  "updatedAt": "2026-12-16T20:49:00.773Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4657,7 +4657,15 @@
       "summary": "How we stopped writes, proved the target had all changes, switched traffic and kept a way back, and how an anti-wraparound vacuum on the largest table turned a short window into a long night.\nKey Takeaways\nProve the target has caught up with an LSN, not a feeling. After writes stop, note the…",
       "author": null,
       "publishedAt": "2026-12-16T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HK",
+      "title": "Jeremy Schneider: pg_duckdb COPY Parquet Out of Memory Error",
+      "link": "https://postgr.es/p/9HK",
+      "summary": "Lot of time lately with pg_duckdb postgres extension. Great extension. Easy to run on CloudNativePG:\nhttps://cnpg-extensions.github.io/extensions/pg-duckdb\nI’ve exported TB of data from postgres into S3 parquet files. Turns out DuckDB can be a major resource hog.\nTLDR: After much pain, I now have a…",
+      "author": null,
+      "publishedAt": "2026-12-16T20:04:28.000Z"
     }
   ],
-  "totalIndexed": 581
+  "totalIndexed": 582
 }
