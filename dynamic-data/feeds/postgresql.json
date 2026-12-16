@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-16T05:36:27.152Z",
+  "updatedAt": "2026-12-16T16:55:46.851Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4649,7 +4649,15 @@
       "summary": "Your pager fires at 02:40 UTC. You SSH into the database bastion, run patronictl list, and breathe a sigh of relief: node pg2 stepped down cleanly, pg3 is already marked Leader | running with zero replication lag, and CPU across the cluster sits under 10%.\nThen you open the API error dashboard.…",
       "author": null,
       "publishedAt": "2026-12-16T04:09:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HJ",
+      "title": "Uche Nnodim: Cutover Night, and the Vacuum Nobody Planned For (Part 3)",
+      "link": "https://postgr.es/p/9HJ",
+      "summary": "How we stopped writes, proved the target had all changes, switched traffic and kept a way back, and how an anti-wraparound vacuum on the largest table turned a short window into a long night.\nKey Takeaways\nProve the target has caught up with an LSN, not a feeling. After writes stop, note the…",
+      "author": null,
+      "publishedAt": "2026-12-16T15:00:00.000Z"
     }
   ],
-  "totalIndexed": 580
+  "totalIndexed": 581
 }

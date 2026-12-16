@@ -8,7 +8,7 @@
     "edge-computing",
     "javascript"
   ],
-  "updatedAt": "2026-12-10T22:14:49.639Z",
+  "updatedAt": "2026-12-16T16:55:46.556Z",
   "items": [
     {
       "guid": "1WYEYtVwQSo4H3jKHTcKmO",
@@ -61393,7 +61393,15 @@
       "summary": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
       "author": "Dina Kozlov",
       "publishedAt": "2026-12-10T14:02:57.000Z"
+    },
+    {
+      "guid": "01M9Y4A7T21ECY8XCR6D5JX4TQ",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "author": "Eric Falcão",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 7673
+  "totalIndexed": 7674
 }

@@ -9,7 +9,7 @@
     "performance",
     "edge-computing"
   ],
-  "updatedAt": "2026-12-15T01:08:17.731Z",
+  "updatedAt": "2026-12-16T16:55:46.129Z",
   "items": [
     {
       "guid": "01KY2432VQPD5FTF2RARXXYQGH",
@@ -62658,7 +62658,31 @@
       "summary": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
       "author": "Massi Gori",
       "publishedAt": "2026-12-14T14:00:00.000Z"
+    },
+    {
+      "guid": "01M9XX5NJ8NNKGBV1F4T5F9V3H",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "author": "Lai Yi Ohlsen",
+      "publishedAt": "2026-12-16T14:01:07.000Z"
+    },
+    {
+      "guid": "01M9Y4A7T21ECY8XCR6D5JX4TQ",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "author": "Eric Falcão",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
+    },
+    {
+      "guid": "01M9XTXXDZWVABSFD09CHG3BWB",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "author": "Anant Jain",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 7831
+  "totalIndexed": 7834
 }

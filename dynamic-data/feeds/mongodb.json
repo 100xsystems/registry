@@ -8,7 +8,7 @@
     "performance",
     "cloud"
   ],
-  "updatedAt": "2026-12-16T02:06:06.603Z",
+  "updatedAt": "2026-12-16T16:55:53.827Z",
   "items": [
     {
       "guid": "https://www.mongodb.com/company/blog/news/10-years-mongodb-atlas-built-for-whats-next",
@@ -833,7 +833,15 @@
       "summary": "There's an arms race in database research. Every year, papers have more and more benchmarks. Researchers are spending more effort, writing more words, and making more charts about benchmarking. This has gone far past the point of diminishing returns: much of this work is wasted effort that takes…",
       "author": null,
       "publishedAt": "2026-12-15T16:06:14.000Z"
+    },
+    {
+      "guid": "https://www.mongodb.com/company/blog/technical/atlas-extends-data-validation-customer-managed-keys",
+      "title": "MongoDB Atlas Extends Data Validation to Customer-Managed Keys",
+      "link": "https://www.mongodb.com/company/blog/technical/atlas-extends-data-validation-customer-managed-keys",
+      "summary": "MongoDB Atlas continuously checks your clusters for data corruption, the rare cases where copies of your data stop matching because of a hardware fault. Today, MongoDB is extending the existing inter-node data validation capabilities to encompass clusters using Encryption at Rest (EAR) with…",
+      "author": null,
+      "publishedAt": "2026-12-16T15:00:00.000Z"
     }
   ],
-  "totalIndexed": 103
+  "totalIndexed": 104
 }
