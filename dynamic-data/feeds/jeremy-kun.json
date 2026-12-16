@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-07T18:53:42.939Z",
+  "updatedAt": "2026-12-16T02:06:01.408Z",
   "items": [
     {
       "guid": "https://www.jeremykun.com/2011/06/20/featured-posts/",
@@ -495,7 +495,15 @@
       "summary": "In the Portland art museum, the artist Wally Dion has a piece that is a quilt made of old circuitboards.\nIt’s quite beautiful to see in person. The other day I had an afternoon out with my daughter, who promptly fell asleep on the drive downtown. So I put her in the stroller and ducked into the…",
       "author": null,
       "publishedAt": "2026-12-07T06:16:29.000Z"
+    },
+    {
+      "guid": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "title": "Computing an inverse modulo a power of two",
+      "link": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "summary": "Problem: Compute the modular inverse of a number modulo a power of two.\nSolution: (in Python)\ndef inverse_mod_pow2(a: int, k: int) -> int: \"\"\"Return x in [0, 2^k) with a*x ≡ 1 (mod 2^k). Requires odd a, k >= 1.\"\"\" if k < 1 or a % 2 == 0: raise ValueError() # use mask to quickly reduce mod 2^k mask…",
+      "author": null,
+      "publishedAt": "2026-12-15T20:50:55.000Z"
     }
   ],
-  "totalIndexed": 61
+  "totalIndexed": 62
 }
