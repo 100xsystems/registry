@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-17T12:42:42.325Z",
+  "updatedAt": "2026-12-17T17:41:06.854Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4689,7 +4689,23 @@
       "summary": "Historically, the list of settings and metrics to check in a Postgres tune-up hasn’t changed drastically from one major release to the next, even when the optimal values did: check shared_buffers and work_mem, look at autovacuum, add the missing indexes. Postgres 18 and 19 change how that tuning…",
       "author": null,
       "publishedAt": "2026-12-17T05:30:30.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HX",
+      "title": "SHRIDHAR KHANAL: PostgreSQL as PID 1: Why a Process It Never Started Can Reset Every Connection (Part 2)",
+      "link": "https://postgr.es/p/9HX",
+      "summary": "What this covers: How a process that PostgreSQL never started can become a child of the postmaster in a container, why its death resets every connection, how to reproduce it with Docker, and how one flag prevents it.\nA PostgreSQL server running in a container can log these two lines and then go…",
+      "author": null,
+      "publishedAt": "2026-12-17T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HY",
+      "title": "Ahsan Hadi: No More Maintenance Windows: REPACK CONCURRENTLY in PostgreSQL 19",
+      "link": "https://postgr.es/p/9HY",
+      "summary": "Every DBA who has run Postgres for more than a year has had this conversation with themselves at 2am: the table is bloated, VACUUM FULL will fix it, but VACUUM FULL also takes an ACCESS EXCLUSIVE lock for the entire operation. On a large table, that means minutes, sometimes longer, of the…",
+      "author": null,
+      "publishedAt": "2026-12-17T14:41:30.000Z"
     }
   ],
-  "totalIndexed": 585
+  "totalIndexed": 587
 }

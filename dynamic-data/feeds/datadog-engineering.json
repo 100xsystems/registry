@@ -8,7 +8,7 @@
     "monitoring",
     "infrastructure"
   ],
-  "updatedAt": "2026-12-16T20:49:10.602Z",
+  "updatedAt": "2026-12-17T17:41:14.669Z",
   "items": [
     {
       "guid": "https://www.datadoghq.com/blog/engineering/jfr-cpu-time-profiling/",
@@ -30089,7 +30089,23 @@
       "summary": "Use Datadog AI Gateway tool policies to review which AI agent tool calls would break your rules and block those calls before agents can act on them.",
       "author": null,
       "publishedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/engineering/measuring-agent-experience/",
+      "title": "How we measured whether our CI/CD tooling was ready for AI agents",
+      "link": "https://www.datadoghq.com/blog/engineering/measuring-agent-experience/",
+      "summary": "Learn how Datadog evaluated whether AI agents could use its Software Delivery MCP tools to complete developer tasks and how the results guided improvements to tool descriptions, errors, and available actions.",
+      "author": null,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/monitor-tensormesh-inference/",
+      "title": "Monitor Tensormesh Platform inference with Datadog",
+      "link": "https://www.datadoghq.com/blog/monitor-tensormesh-inference/",
+      "summary": "Monitor Tensormesh inference latency, cache hit rates, GPU utilization, and Kubernetes health in Datadog to investigate performance bottlenecks.",
+      "author": null,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 3760
+  "totalIndexed": 3762
 }

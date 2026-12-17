@@ -1,78 +1,53 @@
 # YC Company Changes for 2026-12-17
 
-- Previous total: 6417
-- Current total: 6418
+- Previous total: 6418
+- Current total: 6419
 - Added: 1
 - Removed: 0
-- Updated: 16
+- Updated: 9
 
 
 ## Added Companies
 
-- [Bindwell](https://www.ycombinator.com/companies/bindwell) (Winter 2025) — Solving molecular discovery
+- [Pancake](https://www.ycombinator.com/companies/pancake) (Winter 2027) — The GTM data warehouse for agents
 
 ## Updated Companies
 
-### [MBX](https://www.ycombinator.com/companies/mbx)
+### [Canary Technologies](https://www.ycombinator.com/companies/canary-technologies)
 
-- `stage`: Early → Growth
+- `one_liner`: Modernizing the hospitality tech stack.  → The hospitality AI platform powering 20,000+ hotels worldwide
+- `team_size`: 150 → 450
+- `stage`: Growth → Early
 
-### [OneChronos](https://www.ycombinator.com/companies/onechronos)
+### [Creizer](https://www.ycombinator.com/companies/creizer)
 
-- `stage`: Early → Growth
+- `status`: Active → Inactive
 
-### [D-ID](https://www.ycombinator.com/companies/d-id)
-
-- `stage`: Early → Growth
-
-### [Kovi](https://www.ycombinator.com/companies/kovi)
-
-- `stage`: Early → Growth
-
-### [Angle Health](https://www.ycombinator.com/companies/angle-health)
-
-- `stage`: Early → Growth
-
-### [Daedalus](https://www.ycombinator.com/companies/daedalus)
-
-- `stage`: Early → Growth
-
-### [CarbonChain](https://www.ycombinator.com/companies/carbonchain)
+### [AirMyne](https://www.ycombinator.com/companies/airmyne)
 
 - `isHiring`: true → false
 
-### [Fieldguide](https://www.ycombinator.com/companies/fieldguide)
+### [Open](https://www.ycombinator.com/companies/open)
 
-- `stage`: Early → Growth
+- `all_locations`: Amman, Amman Governorate, Jordan → San Francisco, CA, USA; Remote
+- `regions`: Jordan,Middle East and North Africa,Remote,Partly Remote → United States of America,America / Canada,Remote,Fully Remote
 
-### [Salient](https://www.ycombinator.com/companies/salient)
+### [Glasskube](https://www.ycombinator.com/companies/glasskube)
 
-- `stage`: Early → Growth
+- `isHiring`: false → true
 
-### [Onshore](https://www.ycombinator.com/companies/onshore)
+### [Bucket Robotics](https://www.ycombinator.com/companies/bucket-robotics)
 
-- `stage`: Early → Growth
+- `isHiring`: true → false
 
-### [Kobalt Labs](https://www.ycombinator.com/companies/kobalt-labs)
+### [Icarus](https://www.ycombinator.com/companies/icarus)
 
-- `stage`: Early → Growth
+- `team_size`: 50 → 70
 
-### [dili](https://www.ycombinator.com/companies/dili)
+### [Hub Labs](https://www.ycombinator.com/companies/hub-labs)
 
-- `stage`: Early → Growth
+- `isHiring`: true → false
 
-### [Revyl](https://www.ycombinator.com/companies/revyl)
+### [Eden Robotics](https://www.ycombinator.com/companies/eden-robotics)
 
-- `team_size`: 16 → 13
-
-### [Freebuff](https://www.ycombinator.com/companies/freebuff)
-
-- `stage`: Early → Growth
-
-### [TrainLoop](https://www.ycombinator.com/companies/trainloop)
-
-- `stage`: Early → Growth
-
-### [Glen](https://www.ycombinator.com/companies/glen)
-
-- `team_size`: 4 → 5
+- `isHiring`: true → false
