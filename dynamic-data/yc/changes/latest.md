@@ -1,55 +1,78 @@
 # YC Company Changes for 2026-12-17
 
 - Previous total: 6417
-- Current total: 6417
-- Added: 0
+- Current total: 6418
+- Added: 1
 - Removed: 0
-- Updated: 8
+- Updated: 16
 
+
+## Added Companies
+
+- [Bindwell](https://www.ycombinator.com/companies/bindwell) (Winter 2025) — Solving molecular discovery
 
 ## Updated Companies
 
+### [MBX](https://www.ycombinator.com/companies/mbx)
+
+- `stage`: Early → Growth
+
 ### [OneChronos](https://www.ycombinator.com/companies/onechronos)
 
-- `one_liner`: The Smart Market Powering The Future → High-fidelity markets for finance and the agentic economy.
-- `team_size`: 75 → 90
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [D-ID](https://www.ycombinator.com/companies/d-id)
 
-- `stage`: Growth → Early
-
-### [Ajaib](https://www.ycombinator.com/companies/ajaib)
-
-- `all_locations`: Jakarta, Jakarta, Indonesia; Remote → Jakarta, Jakarta, Indonesia
-- `one_liner`: Consumer fintech for Indonesia → Consumer fintech for Southeast Asia
-- `team_size`: 300 → 500
-- `subindustry`: Fintech -> Banking and Exchange → Fintech
-- `tags`: Fintech,Consumer → Fintech,Crypto / Web3,Consumer,Investing
-- `tags_highlighted`:  → Crypto / Web3
-- `industries`: Fintech,Banking and Exchange → Fintech
-- `regions`: Indonesia,Southeast Asia,Remote,Fully Remote → Indonesia,Southeast Asia,Remote,Partly Remote
+- `stage`: Early → Growth
 
 ### [Kovi](https://www.ycombinator.com/companies/kovi)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
+
+### [Angle Health](https://www.ycombinator.com/companies/angle-health)
+
+- `stage`: Early → Growth
 
 ### [Daedalus](https://www.ycombinator.com/companies/daedalus)
 
-- `status`: Active → Inactive
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [LegalOS](https://www.ycombinator.com/companies/legalos)
+### [CarbonChain](https://www.ycombinator.com/companies/carbonchain)
 
 - `isHiring`: true → false
 
-### [Sponge](https://www.ycombinator.com/companies/sponge)
+### [Fieldguide](https://www.ycombinator.com/companies/fieldguide)
 
-- `website`: https://paysponge.com/ → https://sandboost.com/
-- `one_liner`: Financial infrastructure for the agent economy → Infrastructure for CAD agent factories
+- `stage`: Early → Growth
 
-### [BAYMACHINES](https://www.ycombinator.com/companies/baymachines)
+### [Salient](https://www.ycombinator.com/companies/salient)
 
-- `name`: BayMachines → BAYMACHINES
-- `former_names`: qomplement → qomplement,BayMachines
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/70731d8a2f5b4d190c35770847f519b1ff172965.png → https://bookface-images.s3.amazonaws.com/small_logos/4a5e59ae07f0135cf42d6480a5688f6ccd971258.png
+- `stage`: Early → Growth
+
+### [Onshore](https://www.ycombinator.com/companies/onshore)
+
+- `stage`: Early → Growth
+
+### [Kobalt Labs](https://www.ycombinator.com/companies/kobalt-labs)
+
+- `stage`: Early → Growth
+
+### [dili](https://www.ycombinator.com/companies/dili)
+
+- `stage`: Early → Growth
+
+### [Revyl](https://www.ycombinator.com/companies/revyl)
+
+- `team_size`: 16 → 13
+
+### [Freebuff](https://www.ycombinator.com/companies/freebuff)
+
+- `stage`: Early → Growth
+
+### [TrainLoop](https://www.ycombinator.com/companies/trainloop)
+
+- `stage`: Early → Growth
+
+### [Glen](https://www.ycombinator.com/companies/glen)
+
+- `team_size`: 4 → 5

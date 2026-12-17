@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-16T20:49:00.773Z",
+  "updatedAt": "2026-12-17T12:42:42.325Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4665,7 +4665,31 @@
       "summary": "Lot of time lately with pg_duckdb postgres extension. Great extension. Easy to run on CloudNativePG:\nhttps://cnpg-extensions.github.io/extensions/pg-duckdb\nI’ve exported TB of data from postgres into S3 parquet files. Turns out DuckDB can be a major resource hog.\nTLDR: After much pain, I now have a…",
       "author": null,
       "publishedAt": "2026-12-16T20:04:28.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HW",
+      "title": "Henrietta Dombrovskaya: My Interview on Buzz Cast",
+      "link": "https://postgr.es/p/9HW",
+      "summary": "This interview was recorded about a month ago. That radio station has nothing to do with Postgres, but I really enjoyed recording this interview, and I really like how it turned out. I hope you enjoy it, too!",
+      "author": null,
+      "publishedAt": "2026-12-17T12:06:03.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HV",
+      "title": "Frank Glück: Millions of SEC Filings in PostgreSQL: Architecture of a High-Performance Financial Data Platform",
+      "link": "https://postgr.es/p/9HV",
+      "summary": "Financial database architecture: how Inside-Filings processes millions of SEC filings, financial statements and insider data with PostgreSQL.",
+      "author": null,
+      "publishedAt": "2026-12-17T07:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HU",
+      "title": "Lukas Fittl: PostgreSQL Best Practices: Performance Tuning for Postgres 18, 19 and Future Releases",
+      "link": "https://postgr.es/p/9HU",
+      "summary": "Historically, the list of settings and metrics to check in a Postgres tune-up hasn’t changed drastically from one major release to the next, even when the optimal values did: check shared_buffers and work_mem, look at autovacuum, add the missing indexes. Postgres 18 and 19 change how that tuning…",
+      "author": null,
+      "publishedAt": "2026-12-17T05:30:30.000Z"
     }
   ],
-  "totalIndexed": 582
+  "totalIndexed": 585
 }
