@@ -1,53 +1,48 @@
 # YC Company Changes for 2026-12-17
 
-- Previous total: 6418
+- Previous total: 6419
 - Current total: 6419
-- Added: 1
+- Added: 0
 - Removed: 0
 - Updated: 9
 
 
-## Added Companies
-
-- [Pancake](https://www.ycombinator.com/companies/pancake) (Winter 2027) — The GTM data warehouse for agents
-
 ## Updated Companies
 
-### [Canary Technologies](https://www.ycombinator.com/companies/canary-technologies)
+### [Eight Sleep](https://www.ycombinator.com/companies/eight-sleep)
 
-- `one_liner`: Modernizing the hospitality tech stack.  → The hospitality AI platform powering 20,000+ hotels worldwide
-- `team_size`: 150 → 450
 - `stage`: Growth → Early
 
-### [Creizer](https://www.ycombinator.com/companies/creizer)
-
-- `status`: Active → Inactive
-
-### [AirMyne](https://www.ycombinator.com/companies/airmyne)
-
-- `isHiring`: true → false
-
-### [Open](https://www.ycombinator.com/companies/open)
-
-- `all_locations`: Amman, Amman Governorate, Jordan → San Francisco, CA, USA; Remote
-- `regions`: Jordan,Middle East and North Africa,Remote,Partly Remote → United States of America,America / Canada,Remote,Fully Remote
-
-### [Glasskube](https://www.ycombinator.com/companies/glasskube)
+### [Whalesync](https://www.ycombinator.com/companies/whalesync)
 
 - `isHiring`: false → true
 
-### [Bucket Robotics](https://www.ycombinator.com/companies/bucket-robotics)
+### [Sprites](https://www.ycombinator.com/companies/sprites)
 
-- `isHiring`: true → false
+- `one_liner`: The proactive agent that achieves growth goals for businesses, fully… → The AI ads agent that makes and runs your ads on every platform
+- `isHiring`: false → true
 
-### [Icarus](https://www.ycombinator.com/companies/icarus)
+### [Chowdeck](https://www.ycombinator.com/companies/chowdeck)
 
-- `team_size`: 50 → 70
+- `stage`: Growth → Early
+
+### [Sira](https://www.ycombinator.com/companies/sira)
+
+- `team_size`: 4 → 6
+
+### [Koyal](https://www.ycombinator.com/companies/koyal)
+
+- `one_liner`: Agentic AI Filmmaking Platform → The AI Film Company
+- `team_size`: 5 → 12
+
+### [Mirabelle](https://www.ycombinator.com/companies/mirabelle)
+
+- `website`: https://meetmirabelle.com → https://mirabelle.com
 
 ### [Hub Labs](https://www.ycombinator.com/companies/hub-labs)
 
-- `isHiring`: true → false
+- `isHiring`: false → true
 
-### [Eden Robotics](https://www.ycombinator.com/companies/eden-robotics)
+### [Plyxl](https://www.ycombinator.com/companies/plyxl)
 
-- `isHiring`: true → false
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dd36d97345ac8468902deb517be97763b3be58ec.png → https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png

@@ -8,7 +8,7 @@
     "architecture",
     "aws"
   ],
-  "updatedAt": "2026-12-07T18:53:48.085Z",
+  "updatedAt": "2026-12-17T21:40:18.476Z",
   "items": [
     {
       "guid": "79195fa586925a9b62c134acc83bb06b7b67a778",
@@ -609,7 +609,15 @@
       "summary": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are…",
       "author": "Shashwat Priyadarshy",
       "publishedAt": "2026-12-07T14:43:57.000Z"
+    },
+    {
+      "guid": "55bf2044edd4890ffb2a9a14c9d418b8c4c17b44",
+      "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
+      "link": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/",
+      "summary": "Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities from the workflows that use them. This post walks through the architecture and shows how specification-driven composition generates standardized…",
+      "author": "Andrei Maksimov",
+      "publishedAt": "2026-12-17T18:37:53.000Z"
     }
   ],
-  "totalIndexed": 75
+  "totalIndexed": 76
 }

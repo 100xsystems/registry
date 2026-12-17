@@ -8,7 +8,7 @@
     "ide",
     "programming-languages"
   ],
-  "updatedAt": "2026-12-17T17:41:14.709Z",
+  "updatedAt": "2026-12-17T21:40:18.384Z",
   "items": [
     {
       "guid": "https://blog.jetbrains.com/?post_type=rscpp&p=725420",
@@ -2033,7 +2033,15 @@
       "summary": "2026 was the year we began bringing IntelliJ IDEA’s Java and Kotlin intelligence beyond the IDE. 2027 will be the year we take it further: not just to more editors, but especially to agents. Learn more about the JetBrains IDEs strategy for 2027. Today, we have a Christmas present for a small, but…",
       "author": "Marco Behler",
       "publishedAt": "2026-12-17T12:16:39.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=junie&p=768480",
+      "title": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+      "link": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+      "summary": "A couple of weeks ago, we shared how we got Inkling-2-Mini running with a 500K-token context window on a 16 GB GPU. Now we’ve brought Qwen4-35B-A3B (35B total parameters, 3B active) and Inkling-2-Mini down to 12 GB NVIDIA GPUs – with up to a 500K-token context window and full FP8 coding quality.…",
+      "author": "Vladimir Sotnikov",
+      "publishedAt": "2026-12-17T17:18:42.000Z"
     }
   ],
-  "totalIndexed": 253
+  "totalIndexed": 254
 }

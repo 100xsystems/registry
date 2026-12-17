@@ -8,7 +8,7 @@
     "monitoring",
     "infrastructure"
   ],
-  "updatedAt": "2026-12-17T17:41:14.669Z",
+  "updatedAt": "2026-12-17T21:40:18.373Z",
   "items": [
     {
       "guid": "https://www.datadoghq.com/blog/engineering/jfr-cpu-time-profiling/",
@@ -30105,7 +30105,31 @@
       "summary": "Monitor Tensormesh inference latency, cache hit rates, GPU utilization, and Kubernetes health in Datadog to investigate performance bottlenecks.",
       "author": null,
       "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/",
+      "title": "Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models",
+      "link": "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/",
+      "summary": "Learn how Datadog built Bound, an agentic formal verification system that models running code and checks it against what the software should do, and how it uncovered high-severity vulnerabilities in FastMCP, LiteLLM, and the Datadog Agent.",
+      "author": null,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/continuous-profiler-reliability-testing/",
+      "title": "How we make Continuous Profiler reliable in production",
+      "link": "https://www.datadoghq.com/blog/continuous-profiler-reliability-testing/",
+      "summary": "Learn how we test Continuous Profiler inside running applications to catch crashes, verify profile accuracy, and measure profiling overhead.",
+      "author": null,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/datadog-byoc-for-apm/",
+      "title": "Process and store traces in your cloud account with Datadog BYOC for APM",
+      "link": "https://www.datadoghq.com/blog/datadog-byoc-for-apm/",
+      "summary": "Use Datadog BYOC for APM to apply existing cloud spending commitments to eligible tracing infrastructure costs and troubleshoot services in Datadog APM.",
+      "author": null,
+      "publishedAt": "2026-12-17T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 3762
+  "totalIndexed": 3765
 }
