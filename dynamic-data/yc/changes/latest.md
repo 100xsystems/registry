@@ -1,48 +1,55 @@
-# YC Company Changes for 2026-12-16
+# YC Company Changes for 2026-12-17
 
 - Previous total: 6417
 - Current total: 6417
 - Added: 0
 - Removed: 0
-- Updated: 9
+- Updated: 8
 
 
 ## Updated Companies
 
-### [Angle Health](https://www.ycombinator.com/companies/angle-health)
+### [OneChronos](https://www.ycombinator.com/companies/onechronos)
 
-- `one_liner`: Health Insurance for Startups → AI-Native Healthcare Benefits & Insurance
+- `one_liner`: The Smart Market Powering The Future → High-fidelity markets for finance and the agentic economy.
+- `team_size`: 75 → 90
 - `stage`: Growth → Early
 
-### [Conduit](https://www.ycombinator.com/companies/conduit-ai)
+### [D-ID](https://www.ycombinator.com/companies/d-id)
 
-- `team_size`: 15 → 24
+- `stage`: Growth → Early
 
-### [Superunit](https://www.ycombinator.com/companies/superunit)
+### [Ajaib](https://www.ycombinator.com/companies/ajaib)
 
-- `isHiring`: false → true
+- `all_locations`: Jakarta, Jakarta, Indonesia; Remote → Jakarta, Jakarta, Indonesia
+- `one_liner`: Consumer fintech for Indonesia → Consumer fintech for Southeast Asia
+- `team_size`: 300 → 500
+- `subindustry`: Fintech -> Banking and Exchange → Fintech
+- `tags`: Fintech,Consumer → Fintech,Crypto / Web3,Consumer,Investing
+- `tags_highlighted`:  → Crypto / Web3
+- `industries`: Fintech,Banking and Exchange → Fintech
+- `regions`: Indonesia,Southeast Asia,Remote,Fully Remote → Indonesia,Southeast Asia,Remote,Partly Remote
 
-### [Cifrato](https://www.ycombinator.com/companies/cifrato)
+### [Kovi](https://www.ycombinator.com/companies/kovi)
 
-- `isHiring`: false → true
+- `stage`: Growth → Early
 
-### [Cotool](https://www.ycombinator.com/companies/cotool)
+### [Daedalus](https://www.ycombinator.com/companies/daedalus)
 
-- `tags`: SaaS,Compliance,Security,Cybersecurity → SaaS,B2B,Security,Cybersecurity
+- `status`: Active → Inactive
+- `stage`: Growth → Early
 
-### [Prana](https://www.ycombinator.com/companies/prana-health)
+### [LegalOS](https://www.ycombinator.com/companies/legalos)
 
-- `isHiring`: false → true
+- `isHiring`: true → false
 
-### [Lab0](https://www.ycombinator.com/companies/lab0)
+### [Sponge](https://www.ycombinator.com/companies/sponge)
 
-- `one_liner`: AI agents and accelerators for ERP implementations → AI accelerators for enterprise ERP implementations
+- `website`: https://paysponge.com/ → https://sandboost.com/
+- `one_liner`: Financial infrastructure for the agent economy → Infrastructure for CAD agent factories
 
-### [Aernata](https://www.ycombinator.com/companies/aernata)
+### [BAYMACHINES](https://www.ycombinator.com/companies/baymachines)
 
-- `one_liner`: Making clean fuels out of CO2. → Making clean fuels out of captured air.
-- `team_size`: 2 → 3
-
-### [Gradon](https://www.ycombinator.com/companies/gradon)
-
-- `isHiring`: false → true
+- `name`: BayMachines → BAYMACHINES
+- `former_names`: qomplement → qomplement,BayMachines
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/70731d8a2f5b4d190c35770847f519b1ff172965.png → https://bookface-images.s3.amazonaws.com/small_logos/4a5e59ae07f0135cf42d6480a5688f6ccd971258.png
