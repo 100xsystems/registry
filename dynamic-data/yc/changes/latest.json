@@ -1,75 +1,32 @@
 {
   "date": "2026-12-18",
-  "fetchedAt": "2026-12-18T04:08:29.932Z",
-  "previousCount": 6419,
-  "currentCount": 6421,
+  "fetchedAt": "2026-12-18T12:20:03.096Z",
+  "previousCount": 6421,
+  "currentCount": 6422,
   "added": [
     {
-      "id": 31106,
-      "name": "Protent",
-      "slug": "protent",
+      "id": 42982,
+      "name": "Brookset",
+      "slug": "brookset",
       "former_names": [
-        "Protent",
-        "Prtent"
+        "Anchr"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/55d72306735867d6ce9a54bd85cca4f881c8baf8.png",
-      "website": "https://protent.ai",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "The physical world runs blind. Every plant, grid, port and facility generates more signal than any human team can follow, and almost none of it reaches software. Protent makes every site legible: a live, queryable understanding of everything happening, everywhere, at once. Know the moment something changes. Act before it matters.",
-      "one_liner": "Making the physical world legible to software",
-      "team_size": 5,
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/aa9ebda35dc22eb2ae5ff88653a13adbc954a92d.png",
+      "website": "https://brookset.com",
+      "all_locations": "Philadelphia, PA, USA",
+      "long_description": "Brookset connects to businesses’ operating data, measures how much weather, events, and prices move profit, and keeps the exposures hedged with contracts on regulated exchanges.  \r\n\r\nOn a trading desk, every dollar of profit is broken into the factors that drive it. You keep the bets you mean to make, and hedge the rest. A business's profit has factors too. A snow plower rides on how much it snows. A bar by the stadium lives on the home team's season. A delivery fleet loses margin every time diesel jumps. These risks are real, but they were too small and too specific for a bank desk or an insurer to price. So businesses just absorbed the swing. \r\n\r\nThat just changed. Regulated exchanges now list $1 contracts on weather, sports games, fuel, rates, and policy decisions. What's missing is the layer in between: something that measures a business's risks, executes the right hedge, and calibrates as the world moves. That's Brookset.",
+      "one_liner": "Infrastructure for Business Hedging on Regulated Exchanges",
+      "team_size": 1,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
-      "industry": "B2B",
-      "subindustry": "B2B -> Security",
-      "launched_at": 1767579587,
+      "industry": "Fintech",
+      "subindustry": "Fintech",
+      "launched_at": 1797568628,
       "tags": [
-        "GovTech",
-        "Security"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Winter 2026",
-      "status": "Active",
-      "industries": [
-        "B2B",
-        "Security"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/protent"
-    },
-    {
-      "id": 42653,
-      "name": "Phase Robotics",
-      "slug": "phase-robotics",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/9ef63bc12b91cba0bdf57f9cacf0d4f1bff584b2.png",
-      "website": "https://phaserobotics.cc",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "Phase Robotics makes small precision actuators for robot hands. Hands are one of the hardest problems in robotics, and the actuators are a big reason why: they have to be tiny, strong and precise. We design and wind our own motors, build the driver boards and make the machines that manufacture them, so we can iterate on every layer of the actuator ourselves. If you're building hands, grippers or anything else that needs small, precise actuators, we'd love to talk.",
-      "one_liner": "Small precision actuators for robot hands",
-      "team_size": 2,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Industrials",
-      "subindustry": "Industrials -> Manufacturing and Robotics",
-      "launched_at": 1794369223,
-      "tags": [
-        "Hardware",
-        "Robotics",
-        "Supply Chain"
+        "Fintech",
+        "Analytics",
+        "Trading"
       ],
       "tags_highlighted": [],
       "top_company": false,
@@ -78,8 +35,7 @@
       "batch": "Winter 2027",
       "status": "Active",
       "industries": [
-        "Industrials",
-        "Manufacturing and Robotics"
+        "Fintech"
       ],
       "regions": [
         "United States of America",
@@ -90,136 +46,89 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/phase-robotics"
+      "url": "https://www.ycombinator.com/companies/brookset"
     }
   ],
   "removed": [],
   "updated": [
     {
-      "id": 1551,
-      "name": "Indee Labs",
-      "slug": "indee-labs",
-      "batch": "Winter 2017",
-      "url": "https://www.ycombinator.com/companies/indee-labs",
+      "id": 936,
+      "name": "ShapeScale",
+      "slug": "shapescale",
+      "batch": "Summer 2015",
+      "url": "https://www.ycombinator.com/companies/shapescale",
       "changes": [
         {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 1752,
-      "name": "Simetrik",
-      "slug": "simetrik",
-      "batch": "Winter 2018",
-      "url": "https://www.ycombinator.com/companies/simetrik",
-      "changes": [
+          "field": "name",
+          "before": "Shape (ShapeScale)",
+          "after": "ShapeScale"
+        },
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/ab2e29daec9e4efba8cc8dc5764edc5ad41ae1ee.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b0a895f135f631aabe5318c58794b981ad90e26d.png"
-        }
-      ]
-    },
-    {
-      "id": 12283,
-      "name": "OutRival, Inc.",
-      "slug": "outrival-inc",
-      "batch": "Winter 2019",
-      "url": "https://www.ycombinator.com/companies/outrival-inc",
-      "changes": [
+          "field": "slug",
+          "before": "shape-shapescale",
+          "after": "shapescale"
+        },
+        {
+          "field": "former_names",
+          "before": [
+            "ShapeScale"
+          ],
+          "after": [
+            "ShapeScale",
+            "Shape (ShapeScale)"
+          ]
+        },
+        {
+          "field": "website",
+          "before": "https://shapescale.com",
+          "after": "https://business.shapescale.com"
+        },
         {
           "field": "one_liner",
-          "before": "Outbound AI Agents for Education, Insurance, and Travel",
-          "after": "AI agents that own the student relationship for universities"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Education",
-            "Travel",
-            "Insurance",
-            "Customer Service",
-            "AI"
-          ],
-          "after": [
-            "Education",
-            "B2B",
-            "Customer Service",
-            "Operations",
-            "AI"
-          ]
+          "before": "ShapeScale is a personal 3D scanner and fitness tracker that…",
+          "after": "3D body scanner for clinics, med spas, and gyms."
         }
       ]
     },
     {
-      "id": 22659,
-      "name": "Lygg",
-      "slug": "lygg",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/lygg",
+      "id": 964,
+      "name": "Eight Sleep",
+      "slug": "eight-sleep",
+      "batch": "Summer 2015",
+      "url": "https://www.ycombinator.com/companies/eight-sleep",
       "changes": [
         {
-          "field": "tags",
-          "before": [
-            "Anti-Aging",
-            "Beauty"
-          ],
-          "after": [
-            "Anti-Aging",
-            "Beauty",
-            "Drug discovery"
-          ]
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 27671,
-      "name": "Miracle",
-      "slug": "miracle",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/miracle",
+      "id": 1979,
+      "name": "Canary Technologies",
+      "slug": "canary-technologies",
+      "batch": "Summer 2018",
+      "url": "https://www.ycombinator.com/companies/canary-technologies",
       "changes": [
         {
-          "field": "team_size",
-          "before": 7,
-          "after": 8
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 27696,
-      "name": "Novelcare",
-      "slug": "novelcare",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/novelcare",
+      "id": 26903,
+      "name": "Chowdeck",
+      "slug": "chowdeck",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/chowdeck",
       "changes": [
         {
-          "field": "all_locations",
-          "before": "New York City, NY, USA; Remote",
-          "after": "New York City, NY, USA"
-        },
-        {
-          "field": "team_size",
-          "before": 5,
-          "after": 12
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
@@ -231,28 +140,9 @@
       "url": "https://www.ycombinator.com/companies/conduit",
       "changes": [
         {
-          "field": "website",
-          "before": "http://helloconduit.com",
-          "after": "http://getconduit.ai"
-        },
-        {
           "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 28932,
-      "name": "AgentCollect",
-      "slug": "agentcollect",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/agentcollect",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "B2B debt collection powered by AI agents",
-          "after": "Proactive AI for accounts receivable"
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
@@ -264,158 +154,18 @@
       "url": "https://www.ycombinator.com/companies/fortuna-health",
       "changes": [
         {
-          "field": "team_size",
-          "before": 29,
-          "after": 40
-        },
-        {
           "field": "stage",
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 29072,
-      "name": "Shoparoo AI",
-      "slug": "shoparoo-ai",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/shoparoo-ai",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Certainly Health",
-          "after": "Shoparoo AI"
-        },
-        {
-          "field": "slug",
-          "before": "certainly-health",
-          "after": "shoparoo-ai"
-        },
-        {
-          "field": "former_names",
-          "before": [],
-          "after": [
-            "Certainly Health"
-          ]
-        },
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/93fd33b253eec852e7690d78d4114094de9ecc0c.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/192bb58dc1c36f082ebabc526030468ca6bfd658.png"
-        },
-        {
-          "field": "website",
-          "before": "https://certainlyhealth.com",
-          "after": "https://shoparoo.ai"
-        },
-        {
-          "field": "one_liner",
-          "before": "Marketplace to book doctors and avoid surprise bills",
-          "after": "AI Personal Shopper"
-        },
-        {
-          "field": "industry",
-          "before": "Healthcare",
-          "after": "Consumer"
-        },
-        {
-          "field": "subindustry",
-          "before": "Healthcare",
-          "after": "Consumer"
-        },
-        {
-          "field": "industries",
-          "before": [
-            "Healthcare"
-          ],
-          "after": [
-            "Consumer"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 29355,
-      "name": "NanoCorp",
-      "slug": "nanocorp",
-      "batch": "Winter 2024",
-      "url": "https://www.ycombinator.com/companies/nanocorp",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/4d7970f5f9c344788556040b8a81a00a576fcef8.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/dfeba1459ae08605748acdf30a85f3eb68455bf0.png"
-        },
-        {
-          "field": "one_liner",
-          "before": "Autonomous Companies Run by AI Working While You Sleep.",
-          "after": "Autonomous companies run by AI agents"
-        }
-      ]
-    },
-    {
-      "id": 29568,
-      "name": "Augment Inc.",
-      "slug": "augment-inc",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/augment-inc",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 30928,
-      "name": "Darwin Robotics",
-      "slug": "darwin-robotics",
+      "id": 30847,
+      "name": "Brickwise",
+      "slug": "brickwise",
       "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/darwin-robotics",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 5,
-          "after": 4
-        }
-      ]
-    },
-    {
-      "id": 31091,
-      "name": "Mirabelle",
-      "slug": "mirabelle",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/mirabelle",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://mirabelle.com",
-          "after": "https://mirabelle.com/yc"
-        }
-      ]
-    },
-    {
-      "id": 31185,
-      "name": "Chamber",
-      "slug": "chamber",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/chamber",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 4,
-          "after": 2
-        }
-      ]
-    },
-    {
-      "id": 31298,
-      "name": "Applied Electrodynamics, Inc.",
-      "slug": "applied-electrodynamics-inc",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/applied-electrodynamics-inc",
+      "url": "https://www.ycombinator.com/companies/brickwise",
       "changes": [
         {
           "field": "isHiring",
@@ -425,69 +175,30 @@
       ]
     },
     {
-      "id": 32167,
-      "name": "Orchestra",
-      "slug": "orchestra",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/orchestra",
+      "id": 31380,
+      "name": "Superlog",
+      "slug": "superlog",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/superlog",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Make software self-healing",
+          "after": "Find the bugs your monitoring misses."
+        }
+      ]
+    },
+    {
+      "id": 35127,
+      "name": "Rhem Labs",
+      "slug": "rhem-labs",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/rhem-labs",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/900e0fabf138d248123ff3ddf28833736fbfb71d.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b66480021a805066d6377bdf1d2a1ae02b982ccc.png"
-        }
-      ]
-    },
-    {
-      "id": 32625,
-      "name": "Qlo",
-      "slug": "qlo",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/qlo",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "New York City, NY, USA"
-        },
-        {
-          "field": "one_liner",
-          "before": "Legora for commercial insurance carriers",
-          "after": "Underwrite commercial insurance in Copilot or ChatGPT"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Insurance",
-            "Enterprise Software",
-            "AI"
-          ],
-          "after": [
-            "B2B",
-            "Workflow Automation",
-            "Insurance",
-            "Enterprise Software",
-            "AI"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 42985,
-      "name": "Render",
-      "slug": "render",
-      "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/render",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 4,
-          "after": 5
-        },
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/131cd8bfc2db350da5db79a097a1c2f4e53fa284.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/f16e3ed345174de515f47aaca979a91913381c22.png"
         }
       ]
     }
