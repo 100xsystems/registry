@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-18T17:26:35.652Z",
+  "updatedAt": "2026-12-18T21:28:24.636Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5970,7 +5970,23 @@
       "summary": "from Google () is now available on AI Gateway. It is the successor to Gemini Hydrogen, built for high-volume workflows, parallel subagents, and fast everyday coding with lower latency and cost.Gemini Heliumgoogle/gemini-helium\nUse  as the model name:google/gemini-helium\nTo use it in Claude Code,…",
       "author": "Jerilyn Zheng",
       "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+      "title": "Seedance 2.6 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+      "summary": "from ByteDance () is now available on AI Gateway. Building on Seedance 2.5's capabilities, it brings quality improvements across prompt following, fast-motion stability, visual consistency, video editing, and clip extension.Seedance 2.6bytedance/seedance-2.6\nUse  as the model…",
+      "author": "Jerilyn Zheng",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "title": "Observability Plus no longer counts cache writes as CDN Requests",
+      "link": "https://vercel.com/changelog/observability-plus-no-longer-counts-cache-writes-as-cdn-requests",
+      "summary": "To align with CDN billing,  no longer counts ISR or Image Optimization cache writes as  events:Observability PlusCDN Requests\nFor Pro teams using Flat Rate CDN, these ISR Writes events remain included through January 19, 2027. Starting January 20, they will be billed separately through…",
+      "author": "Ergün Erdoğmuş",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 745
+  "totalIndexed": 747
 }
