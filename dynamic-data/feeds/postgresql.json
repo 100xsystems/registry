@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-17T17:41:06.854Z",
+  "updatedAt": "2026-12-18T04:08:17.650Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4705,7 +4705,15 @@
       "summary": "Every DBA who has run Postgres for more than a year has had this conversation with themselves at 2am: the table is bloated, VACUUM FULL will fix it, but VACUUM FULL also takes an ACCESS EXCLUSIVE lock for the entire operation. On a large table, that means minutes, sometimes longer, of the…",
       "author": null,
       "publishedAt": "2026-12-17T14:41:30.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9HZ",
+      "title": "Mayur B.: FOSDEM 2027: Single-Threaded Attendee, Multi-Threaded Curiosity",
+      "link": "https://postgr.es/p/9HZ",
+      "summary": "A DBA’s itinerary through ingenious engineering, improbable networking and one suspiciously impressive benchmark.\nSaturday morning: Small is beautiful\nMost conferences promise to take you to the cloud. FOSDEM is taking me all the way to Venus. But first, at 10:35 on Saturday, I begin with Degrow…",
+      "author": null,
+      "publishedAt": "2026-12-17T17:22:10.000Z"
     }
   ],
-  "totalIndexed": 587
+  "totalIndexed": 588
 }

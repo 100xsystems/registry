@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-17T21:40:18.425Z",
+  "updatedAt": "2026-12-18T04:08:22.951Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5946,7 +5946,15 @@
       "summary": "is now live on . This new tier adds the option to route and fail over requests only to providers with published, independent  audits.Audited ZDRAI Gatewayzero data retention (ZDR)\nEnable Audited ZDR for your team in  under  with two modes:AI Gateway SettingsRestrictions\nIndependent security firms…",
       "author": "Harpreet Arora",
       "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "title": "Workflow SDK now supports unlimited events per run",
+      "link": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run",
+      "summary": "Workflow SDK runs can now opt into the , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default  on Vercel no longer applies.QuickJS runtime25,000-event limit\nThis fits runs that accumulate…",
+      "author": "Nathan Rajlich",
+      "publishedAt": "2026-12-17T20:12:00.000Z"
     }
   ],
-  "totalIndexed": 742
+  "totalIndexed": 743
 }
