@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-18T04:08:22.951Z",
+  "updatedAt": "2026-12-18T17:26:35.652Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -5954,7 +5954,23 @@
       "summary": "Workflow SDK runs can now opt into the , which snapshots and restores run state instead of replaying the full event log. With snapshotting enabled, resumes stay fast as the log grows, and the default  on Vercel no longer applies.QuickJS runtime25,000-event limit\nThis fits runs that accumulate…",
       "author": "Nathan Rajlich",
       "publishedAt": "2026-12-17T20:12:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "title": "Timelines and audit logs for Vercel Alerts",
+      "link": "https://vercel.com/changelog/timelines-and-audit-logs-for-vercel-alerts",
+      "summary": "You can now follow an issue from start to resolution in .Vercel Alerts\nEach alert has a timeline, so you can see when an issue started, how long it took us to detect it, and when we published the alert. If Vercel Agent investigated the issue, you can also see when it finished.\nExpand  or  to see…",
+      "author": "Fabio Benedetti",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+      "title": "Gemini Helium now available on AI Gateway",
+      "link": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
+      "summary": "from Google () is now available on AI Gateway. It is the successor to Gemini Hydrogen, built for high-volume workflows, parallel subagents, and fast everyday coding with lower latency and cost.Gemini Heliumgoogle/gemini-helium\nUse  as the model name:google/gemini-helium\nTo use it in Claude Code,…",
+      "author": "Jerilyn Zheng",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 743
+  "totalIndexed": 745
 }

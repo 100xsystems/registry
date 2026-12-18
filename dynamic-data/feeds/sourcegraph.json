@@ -8,7 +8,7 @@
     "code-search",
     "platform"
   ],
-  "updatedAt": "2026-11-20T19:38:54.589Z",
+  "updatedAt": "2026-12-18T17:26:36.142Z",
   "items": [
     {
       "guid": "sourcegraph::http://localhost:5174/blog/vulnerability-remediation-at-codebase-scale",
@@ -289,7 +289,15 @@
       "summary": "Researchers report that default Rails and classic Sinatra apps reach Ruby2Shell (CVE-2026-132825) without authentication. Find affected Ruby runtimes in your code and upgrade to 3.3.14, 3.4.13, or 4.0.10.",
       "author": "Justin Dorfman",
       "publishedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "guid": "sourcegraph::https://sourcegraph.com/blog/14-cves-an-hour",
+      "title": "14 CVEs an hour, every hour, all year!",
+      "link": "https://sourcegraph.com/blog/14-cves-an-hour",
+      "summary": "Over 118,000 CVEs dropped in 2026. Ben Pepper shows how Deep Search and Agentic Batch Changes take a team from CVE alert to patched PRs across every affected repo.",
+      "author": "Ben Pepper",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 35
+  "totalIndexed": 36
 }

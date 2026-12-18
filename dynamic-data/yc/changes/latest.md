@@ -1,54 +1,59 @@
 # YC Company Changes for 2026-12-18
 
-- Previous total: 6421
+- Previous total: 6422
 - Current total: 6422
-- Added: 1
+- Added: 0
 - Removed: 0
 - Updated: 9
 
 
-## Added Companies
-
-- [Brookset](https://www.ycombinator.com/companies/brookset) (Winter 2027) — Infrastructure for Business Hedging on Regulated Exchanges
-
 ## Updated Companies
 
-### [ShapeScale](https://www.ycombinator.com/companies/shapescale)
+### [Rescale](https://www.ycombinator.com/companies/rescale)
 
-- `name`: Shape (ShapeScale) → ShapeScale
-- `slug`: shape-shapescale → shapescale
-- `former_names`: ShapeScale → ShapeScale,Shape (ShapeScale)
-- `website`: https://shapescale.com → https://business.shapescale.com
-- `one_liner`: ShapeScale is a personal 3D scanner and fitness tracker that… → 3D body scanner for clinics, med spas, and gyms.
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/711fea8d5911eff2cca6ae58f7c2371f123c9dc1.png → https://bookface-images.s3.amazonaws.com/small_logos/7025cd6092ae71e277351f9f86ec9a23e4df51d5.png
+- `one_liner`: High Performance Computing Built for the Cloud → The Digital Engineering Platform for the AI Era
 
-### [Eight Sleep](https://www.ycombinator.com/companies/eight-sleep)
+### [Skyscrape](https://www.ycombinator.com/companies/skyscrape)
 
-- `stage`: Early → Growth
+- `status`: Active → Inactive
 
-### [Canary Technologies](https://www.ycombinator.com/companies/canary-technologies)
+### [Mederva](https://www.ycombinator.com/companies/mederva)
 
-- `stage`: Early → Growth
+- `isHiring`: true → false
 
-### [Chowdeck](https://www.ycombinator.com/companies/chowdeck)
+### [Infinia](https://www.ycombinator.com/companies/infinia)
 
-- `stage`: Early → Growth
+- `website`: https://www.infiniaweb.com/ → https://infinia.xyz/
+- `stage`: Growth → Early
 
-### [Conduit](https://www.ycombinator.com/companies/conduit)
+### [Archon](https://www.ycombinator.com/companies/archon)
 
-- `stage`: Early → Growth
+- `isHiring`: true → false
+- `status`: Active → Inactive
 
-### [Fortuna Health](https://www.ycombinator.com/companies/fortuna-health)
-
-- `stage`: Early → Growth
-
-### [Brickwise](https://www.ycombinator.com/companies/brickwise)
+### [Fernstone](https://www.ycombinator.com/companies/fernstone)
 
 - `isHiring`: false → true
 
-### [Superlog](https://www.ycombinator.com/companies/superlog)
+### [Veriad](https://www.ycombinator.com/companies/veriad)
 
-- `one_liner`: Make software self-healing → Find the bugs your monitoring misses.
+- `name`: Agentmart → Veriad
+- `slug`: agentmart → veriad
+- `former_names`: Veriad,Supafax,Veriad → Veriad,Supafax,Veriad,Agentmart
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8d056fbf386b8bddeb5e792c21f04329f7f40fdd.png → https://bookface-images.s3.amazonaws.com/small_logos/956abe89871cd9b5c4716a597beff29cfd23d9f1.png
+- `website`: https://agentmart.to → https://veriad.com
+- `one_liner`: AI agent marketplace → Agents that map enterprise processes and automate them
+- `industry`: Consumer → B2B
+- `subindustry`: Consumer → B2B
+- `tags`: Marketplace,AI → B2B,Enterprise,Automation,AI
+- `industries`: Consumer → B2B
 
-### [Rhem Labs](https://www.ycombinator.com/companies/rhem-labs)
+### [Juno](https://www.ycombinator.com/companies/juno-chat)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/131cd8bfc2db350da5db79a097a1c2f4e53fa284.png → https://bookface-images.s3.amazonaws.com/small_logos/f16e3ed345174de515f47aaca979a91913381c22.png
+- `all_locations`: London, England, United Kingdom → San Francisco, CA, USA
+- `regions`: United Kingdom,Europe → United States of America,America / Canada
+
+### [Mantle Machines](https://www.ycombinator.com/companies/mantle-machines)
+
+- `team_size`: 2 → 3

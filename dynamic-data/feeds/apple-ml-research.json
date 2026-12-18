@@ -8,7 +8,7 @@
     "ai",
     "research"
   ],
-  "updatedAt": "2026-12-17T21:40:12.304Z",
+  "updatedAt": "2026-12-18T17:26:29.677Z",
   "items": [
     {
       "guid": "environment-free",
@@ -593,7 +593,15 @@
       "summary": "Music search queries are often ambiguous: “red” could be a song, an album, or an artist, depending on the user’s intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user’s history, requires…",
       "author": null,
       "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "guid": "scaling-laws-speech-models",
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must…",
+      "author": null,
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 73
+  "totalIndexed": 74
 }

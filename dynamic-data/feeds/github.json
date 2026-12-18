@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-18T04:08:23.051Z",
+  "updatedAt": "2026-12-18T17:26:35.701Z",
   "items": [
     {
       "guid": "github::https://github.blog/engineering/the-cost-of-saying-yes-has-changed/",
@@ -231,7 +231,15 @@
       "summary": "GitHub Copilot Day streamed live on December 15, 2026 to discuss the latest and greatest from the people building it and the developers putting it to work.\nIf you missed the event, here’s what we covered:\nGitHub Copilot Fusion picks the model, or combination of models, for each task at the effort…",
       "author": "Cami Williams",
       "publishedAt": "2026-12-17T23:34:10.000Z"
+    },
+    {
+      "guid": "github::https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "summary": "CodeQL is a static code analysis tool that finds vulnerabilities in code and is built into GitHub’s Code Scanning. In most cases, the default setting is sufficient, but for others, for example, when you would like to catch bug classes specific to your codebase, it could be beneficial to set up…",
+      "author": "Sylwia Budzynska",
+      "publishedAt": "2026-12-18T16:00:00.000Z"
     }
   ],
-  "totalIndexed": 28
+  "totalIndexed": 29
 }

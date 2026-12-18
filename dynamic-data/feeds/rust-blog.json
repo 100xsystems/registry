@@ -8,7 +8,7 @@
     "compiler",
     "performance"
   ],
-  "updatedAt": "2026-12-17T17:41:06.566Z",
+  "updatedAt": "2026-12-18T17:26:29.741Z",
   "items": [
     {
       "guid": "rust-blog::https://blog.rust-lang.org/2026/07/16/Rust-1.97.1/",
@@ -6105,7 +6105,15 @@
       "summary": "The rustup team has published a new point release of rustup, 1.29.4.\nRustup is the recommended tool to install Rust, a\nprogramming language that empowers everyone to build reliable and efficient\nsoftware.\n\nWhat's new in rustup 1.29.4\nThis is a small release which brings the following changes:…",
       "author": "The Rustup Team",
       "publishedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "guid": "rust-blog::https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "title": "crates.io: API changes for crate versions",
+      "link": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+      "summary": "TL;DR\nOn 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.\nOn the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default.\nAPI clients that ignore meta.next_page will silently miss versions…",
+      "author": "Tobias Bieniek",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 762
+  "totalIndexed": 763
 }
