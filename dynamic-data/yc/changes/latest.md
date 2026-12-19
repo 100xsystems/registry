@@ -4,45 +4,71 @@
 - Current total: 6422
 - Added: 0
 - Removed: 0
-- Updated: 7
+- Updated: 16
 
 
 ## Updated Companies
 
 ### [Confident LIMS](https://www.ycombinator.com/companies/confident-lims)
 
-- `team_size`: 17 → 12
-- `stage`: Growth → Early
+- `stage`: Early → Growth
+
+### [Verse Medical](https://www.ycombinator.com/companies/jetlenses)
+
+- `stage`: Early → Growth
 
 ### [Handoff](https://www.ycombinator.com/companies/handoff)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [Inspectify](https://www.ycombinator.com/companies/inspectify)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [Zepto](https://www.ycombinator.com/companies/zepto)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [Pesto](https://www.ycombinator.com/companies/pesto)
 
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [Guac](https://www.ycombinator.com/companies/guac)
+### [QuotaBook](https://www.ycombinator.com/companies/quotabook)
 
-- `status`: Active → Acquired
+- `stage`: Early → Growth
 
-### [Taskhorse](https://www.ycombinator.com/companies/taskhorse)
+### [FrontPage](https://www.ycombinator.com/companies/frontpage)
 
-- `name`: Sparkles → Taskhorse
-- `slug`: sparkles → taskhorse
-- `former_names`: Litmus,Flics → Litmus,Flics,Sparkles,Taskhorse.ai
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/2fa726d414c3f4d378fa6af116bb14e3abb29e0f.png → https://bookface-images.s3.amazonaws.com/small_logos/cfe5f39d4bf199be66acfc8a3e78923bfb889798.png
-- `website`: https://sparkles.dev → https://taskhorse.ai
-- `one_liner`: Make everyone on your team an engineer → AI employees for construction
-- `industry`: B2B → Real Estate and Construction
-- `subindustry`: B2B -> Engineering, Product and Design → Real Estate and Construction -> Construction
-- `tags`:  → Construction,AI
-- `industries`: B2B,Engineering, Product and Design → Real Estate and Construction,Construction
+- `isHiring`: true → false
+
+### [Trigger.dev](https://www.ycombinator.com/companies/trigger-dev)
+
+- `stage`: Early → Growth
+
+### [Infinia](https://www.ycombinator.com/companies/infinia)
+
+- `stage`: Early → Growth
+
+### [CommodityAI](https://www.ycombinator.com/companies/commodityai)
+
+- `stage`: Early → Growth
+
+### [Avallon AI](https://www.ycombinator.com/companies/avallon-ai)
+
+- `stage`: Early → Growth
+
+### [Zephyr Fusion](https://www.ycombinator.com/companies/zephyr-fusion)
+
+- `team_size`: 2 → 8
+
+### [Prescience, Inc.](https://www.ycombinator.com/companies/prescience-inc)
+
+- `team_size`: 5 → 6
+
+### [Ergodex AI](https://www.ycombinator.com/companies/ergodex-ai)
+
+- `stage`: Early → Growth
+
+### [Marble](https://www.ycombinator.com/companies/joinmarble)
+
+- `team_size`: 3 → 4
