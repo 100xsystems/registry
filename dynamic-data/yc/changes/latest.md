@@ -1,74 +1,25 @@
 # YC Company Changes for 2026-12-19
 
 - Previous total: 6422
-- Current total: 6422
-- Added: 0
+- Current total: 6423
+- Added: 1
 - Removed: 0
-- Updated: 16
+- Updated: 2
 
+
+## Added Companies
+
+- [microsandbox](https://www.ycombinator.com/companies/microsandbox) (Spring 2027) — a computer for AI agents, wherever you need it.
 
 ## Updated Companies
 
-### [Confident LIMS](https://www.ycombinator.com/companies/confident-lims)
+### [Lexius](https://www.ycombinator.com/companies/lexius)
 
-- `stage`: Early → Growth
+- `one_liner`: AI for Corporate Security Cameras → Checkout loss prevention for retail
+- `subindustry`: B2B -> Security → B2B -> Retail
+- `tags`:  → SaaS,Security,Retail,AI
+- `industries`: B2B,Security → B2B,Retail
 
-### [Verse Medical](https://www.ycombinator.com/companies/jetlenses)
+### [Phase Robotics](https://www.ycombinator.com/companies/phase-robotics)
 
-- `stage`: Early → Growth
-
-### [Handoff](https://www.ycombinator.com/companies/handoff)
-
-- `stage`: Early → Growth
-
-### [Inspectify](https://www.ycombinator.com/companies/inspectify)
-
-- `stage`: Early → Growth
-
-### [Zepto](https://www.ycombinator.com/companies/zepto)
-
-- `stage`: Early → Growth
-
-### [Pesto](https://www.ycombinator.com/companies/pesto)
-
-- `stage`: Early → Growth
-
-### [QuotaBook](https://www.ycombinator.com/companies/quotabook)
-
-- `stage`: Early → Growth
-
-### [FrontPage](https://www.ycombinator.com/companies/frontpage)
-
-- `isHiring`: true → false
-
-### [Trigger.dev](https://www.ycombinator.com/companies/trigger-dev)
-
-- `stage`: Early → Growth
-
-### [Infinia](https://www.ycombinator.com/companies/infinia)
-
-- `stage`: Early → Growth
-
-### [CommodityAI](https://www.ycombinator.com/companies/commodityai)
-
-- `stage`: Early → Growth
-
-### [Avallon AI](https://www.ycombinator.com/companies/avallon-ai)
-
-- `stage`: Early → Growth
-
-### [Zephyr Fusion](https://www.ycombinator.com/companies/zephyr-fusion)
-
-- `team_size`: 2 → 8
-
-### [Prescience, Inc.](https://www.ycombinator.com/companies/prescience-inc)
-
-- `team_size`: 5 → 6
-
-### [Ergodex AI](https://www.ycombinator.com/companies/ergodex-ai)
-
-- `stage`: Early → Growth
-
-### [Marble](https://www.ycombinator.com/companies/joinmarble)
-
-- `team_size`: 3 → 4
+- `launched_at`: 1794369223 → 1797554362
