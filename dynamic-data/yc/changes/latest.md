@@ -1,56 +1,48 @@
-# YC Company Changes for 2026-12-18
+# YC Company Changes for 2026-12-19
 
 - Previous total: 6422
 - Current total: 6422
 - Added: 0
 - Removed: 0
-- Updated: 11
+- Updated: 7
 
 
 ## Updated Companies
 
-### [Verse Medical](https://www.ycombinator.com/companies/jetlenses)
+### [Confident LIMS](https://www.ycombinator.com/companies/confident-lims)
 
-- `one_liner`: AI-enabled ordering for medical equipment & supplies → AI that that turns care plans into delivered care
+- `team_size`: 17 → 12
 - `stage`: Growth → Early
 
-### [Ravn](https://www.ycombinator.com/companies/ravn)
-
-- `status`: Active → Inactive
-
-### [QuotaBook](https://www.ycombinator.com/companies/quotabook)
+### [Handoff](https://www.ycombinator.com/companies/handoff)
 
 - `stage`: Growth → Early
 
-### [Loops](https://www.ycombinator.com/companies/loops)
-
-- `isHiring`: false → true
-
-### [Firezone](https://www.ycombinator.com/companies/firezone)
-
-- `tags`: DevSecOps,Next-gen Network Security,B2B,Security,Open Source → DevSecOps,Next-gen Network Security,B2B,Open Source,Cybersecurity
-
-### [Trigger.dev](https://www.ycombinator.com/companies/trigger-dev)
+### [Inspectify](https://www.ycombinator.com/companies/inspectify)
 
 - `stage`: Growth → Early
 
-### [ParadeDB](https://www.ycombinator.com/companies/paradedb)
+### [Zepto](https://www.ycombinator.com/companies/zepto)
 
-- `one_liner`: You should just use Postgres. → Postgres you won’t outgrow.
+- `stage`: Growth → Early
 
-### [Pivot Robotics](https://www.ycombinator.com/companies/pivot-robotics)
+### [Pesto](https://www.ycombinator.com/companies/pesto)
 
-- `team_size`: 8 → 10
+- `stage`: Growth → Early
 
-### [Scout](https://www.ycombinator.com/companies/cpgscout)
+### [Guac](https://www.ycombinator.com/companies/guac)
 
-- `isHiring`: true → false
+- `status`: Active → Acquired
 
-### [GhostEye](https://www.ycombinator.com/companies/ghosteye)
+### [Taskhorse](https://www.ycombinator.com/companies/taskhorse)
 
-- `one_liner`: Your always-on red team. → Agentic Workforce Security
-- `isHiring`: true → false
-
-### [SubVysion](https://www.ycombinator.com/companies/subvysion)
-
-- `all_locations`: Philadelphia, PA, USA → San Francisco, CA, USA
+- `name`: Sparkles → Taskhorse
+- `slug`: sparkles → taskhorse
+- `former_names`: Litmus,Flics → Litmus,Flics,Sparkles,Taskhorse.ai
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/2fa726d414c3f4d378fa6af116bb14e3abb29e0f.png → https://bookface-images.s3.amazonaws.com/small_logos/cfe5f39d4bf199be66acfc8a3e78923bfb889798.png
+- `website`: https://sparkles.dev → https://taskhorse.ai
+- `one_liner`: Make everyone on your team an engineer → AI employees for construction
+- `industry`: B2B → Real Estate and Construction
+- `subindustry`: B2B -> Engineering, Product and Design → Real Estate and Construction -> Construction
+- `tags`:  → Construction,AI
+- `industries`: B2B,Engineering, Product and Design → Real Estate and Construction,Construction

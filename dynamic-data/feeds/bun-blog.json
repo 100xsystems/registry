@@ -8,7 +8,7 @@
     "performance",
     "runtime"
   ],
-  "updatedAt": "2026-11-19T15:31:04.195Z",
+  "updatedAt": "2026-12-19T04:01:54.093Z",
   "items": [
     {
       "guid": "https://bun.com/blog/bun-in-rust",
@@ -457,7 +457,15 @@
       "summary": "This is a security release. It updates lsquic, c-ares, SQLite, llhttp and BoringSSL.",
       "author": null,
       "publishedAt": "2026-11-19T07:10:25.000Z"
+    },
+    {
+      "guid": "https://bun.com/blog/bun-v1.5",
+      "title": "Bun 1.5",
+      "link": "https://bun.com/blog/bun-v1.5",
+      "summary": "Bun 1.5 compiles TypeScript and JavaScript to machine code, ahead of time. It also has a built-in type checker, linter and formatter, and runs Vitest tests.",
+      "author": null,
+      "publishedAt": "2026-12-18T21:50:00.000Z"
     }
   ],
-  "totalIndexed": 56
+  "totalIndexed": 57
 }
