@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-20T11:52:07.432Z",
+  "updatedAt": "2026-12-20T20:57:22.124Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4745,7 +4745,23 @@
       "summary": "Every write on a shared-storage primary goes through three hot structures: one flush list, a coarsely partitioned buffer map, and a spinlock that serializes WAL reservation. This article takes them apart and shows how we scaled them, and finally removed the reservation spinlock with a lock-free CAS.",
       "author": null,
       "publishedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9I6",
+      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator.",
+      "link": "https://postgr.es/p/9I6",
+      "summary": "On 11th of December 2026, Nathan Bossart committed patch: Add IMPLIES logical operator.   This commit adds an IMPLIES operator for boolean values. \"a IMPLIES b\" is equivalent to \"NOT a OR b\", but it is easier to read in conditional rules like CHECK constraints. For example,   CHECK (NOT shipped OR…",
+      "author": null,
+      "publishedAt": "2026-12-20T19:25:50.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9I5",
+      "title": "Pavel Stehule: new extension pg_search_path_guard",
+      "link": "https://postgr.es/p/9I5",
+      "summary": "I wrote new small extension pg_search_path_guard. This extension doesn't allow\nquery execution when the search_path setting is possibly insecure (when a schema\npg_catalog is explicitly specified there and it is not first item of list).\n\n(2026-12-20 17:57:53) postgres=# show shared_preload_libraries…",
+      "author": null,
+      "publishedAt": "2026-12-20T17:24:19.000Z"
     }
   ],
-  "totalIndexed": 592
+  "totalIndexed": 594
 }
