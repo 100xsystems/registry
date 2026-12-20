@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-11-29T23:34:31.181Z",
+  "updatedAt": "2026-12-20T16:52:50.864Z",
   "items": [
     {
       "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/05/05/coding-with-ai-agents-is-now-a-baseline-expectation-for-managers.html",
@@ -271,7 +271,15 @@
       "summary": "I already set remoteControlAtStartup: true in my Claude Code settings, so every session I start in a terminal shows up in the Claude mobile app, and I can poke at it from the subway. However, to start a new session requires Remote Control server mode.\n\ncd ~/source\nclaude remote-control --name…",
       "author": "Daniel Doubrovkine",
       "publishedAt": "2026-11-29T00:00:00.000Z"
+    },
+    {
+      "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/12/20/using-ai-to-auto-update-my-github-public-profile.html",
+      "title": "Using AI to Auto Update My GitHub Public Profile",
+      "link": "https://code.dblock.org/2026/12/20/using-ai-to-auto-update-my-github-public-profile.html",
+      "summary": "My public GitHub profile lists more than 150 repositories I build or maintain, with their stars, their contributors and a banner of the last year of contributions. I challenged myself to update it weekly. The hardest (and most important) part was to draw the real contribution graph with cartoon…",
+      "author": "Daniel Doubrovkine",
+      "publishedAt": "2026-12-20T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 33
+  "totalIndexed": 34
 }
