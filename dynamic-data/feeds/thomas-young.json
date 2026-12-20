@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-15T09:33:03.714Z",
+  "updatedAt": "2026-12-20T11:52:13.371Z",
   "items": [
     {
       "guid": "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power",
@@ -55,7 +55,15 @@
       "summary": "Almost every digital signature in use today rests on a problem from number theory: factoring large\nnumbers for RSA, or discrete logarithms on an elliptic curve for ECDSA and Ed25519. A large enough\nquantum computer would solve both.\nThere is another kind of signature, which needs nothing but a hash…",
       "author": null,
       "publishedAt": "2026-12-14T12:22:31.000Z"
+    },
+    {
+      "guid": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures",
+      "title": "Merkle Trees: One Key for Many Signatures",
+      "link": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures",
+      "summary": "The first post in\nthis series built a digital signature out of nothing but a hash\nfunction. But each key can sign only one message.\nIn 1979 Ralph Merkle found a neat way around that. Merkle trees give us a single, short public key for\na million signatures, or more.\nAbout this series\nI'm exploring…",
+      "author": null,
+      "publishedAt": "2026-12-20T11:10:03.000Z"
     }
   ],
-  "totalIndexed": 6
+  "totalIndexed": 7
 }

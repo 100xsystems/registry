@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-18T17:26:30.358Z",
+  "updatedAt": "2026-12-20T11:52:07.432Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4737,7 +4737,15 @@
       "summary": "The official logs are still processing, but the raw data is ready.\n This #UNLOGGED drop comes from Gdansk and the very first pgconf.pl.\n This uncompressed cut captures the trip through Poprad, a dinner with speakers and organisers, the conference day, and lightning interviews with three questions,…",
       "author": null,
       "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9I3",
+      "title": "Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue",
+      "link": "https://postgr.es/p/9I3",
+      "summary": "Every write on a shared-storage primary goes through three hot structures: one flush list, a coarsely partitioned buffer map, and a spinlock that serializes WAL reservation. This article takes them apart and shows how we scaled them, and finally removed the reservation spinlock with a lock-free CAS.",
+      "author": null,
+      "publishedAt": "2026-12-20T06:00:00.000Z"
     }
   ],
-  "totalIndexed": 591
+  "totalIndexed": 592
 }
