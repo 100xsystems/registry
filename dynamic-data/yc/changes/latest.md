@@ -4,38 +4,50 @@
 - Current total: 6423
 - Added: 0
 - Removed: 0
-- Updated: 7
+- Updated: 10
 
 
 ## Updated Companies
 
-### [Aragorn AI](https://www.ycombinator.com/companies/aragorn-ai)
+### [Heyzap](https://www.ycombinator.com/companies/heyzap)
 
-- `one_liner`: Operating system for HR in the AI era → AI-native People Data Platform: analytics, agents, and integrations
+- `website`: http://heyzap.com → 
+- `stage`: Growth → Early
 
-### [Baud](https://www.ycombinator.com/companies/baud)
+### [Echo Locker](https://www.ycombinator.com/companies/echo-locker)
 
-- `one_liner`: AI chips purpose-built for media and world models → AI chips purpose-built for world models and media generation
+- `website`: http://echolocker.com → 
+
+### [Scaphold.io](https://www.ycombinator.com/companies/scaphold-io)
+
+- `website`: https://scaphold.io → 
+
+### [Culdesac](https://www.ycombinator.com/companies/culdesac)
+
+- `isHiring`: true → false
+
+### [Authologic](https://www.ycombinator.com/companies/authologic)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c3450b6c428a44cabbdb63fad99fdd8860317192.png → https://bookface-images.s3.amazonaws.com/small_logos/a33654fc79a8d450fc1116e2a0a8b13040c14e60.png
+- `one_liner`: Stripe for online identity verification → eID-native identity infrastructure for regulated businesses
+- `tags`:  → Compliance
+
+### [Meticulate](https://www.ycombinator.com/companies/meticulate)
+
+- `one_liner`: Making it easy for B2B sales teams to send stellar outbound → Indexing the physical world for AI agents, starting with industrial…
 
 ### [Domu Technology Inc.](https://www.ycombinator.com/companies/domu-technology-inc)
 
-- `one_liner`: AI Agents for collections → AI Agents for financial services 
-- `team_size`: 50 → 95
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
 ### [Corgi](https://www.ycombinator.com/companies/corgi)
 
-- `team_size`: 450 → 600
-- `stage`: Growth → Early
+- `stage`: Early → Growth
 
-### [Turnstone](https://www.ycombinator.com/companies/turnstone)
-
-- `website`: https://myturnstone.ai → https://turnstone.bot
-
-### [VOYGR](https://www.ycombinator.com/companies/voygr)
-
-- `one_liner`: The real-world intelligence and action layer → Real-world place intelligence & actions
-
-### [Parasma](https://www.ycombinator.com/companies/parasma)
+### [Proliferate](https://www.ycombinator.com/companies/proliferate)
 
 - `isHiring`: true → false
+
+### [tday.com](https://www.ycombinator.com/companies/tdaycom)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a90d9708a4625cd02508dc82642cc0d2b2d7de55.png → https://bookface-images.s3.amazonaws.com/small_logos/526569185d97f8e5f3beb4c6a38299198a40a0f6.png

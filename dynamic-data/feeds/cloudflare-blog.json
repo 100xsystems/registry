@@ -9,7 +9,7 @@
     "performance",
     "edge-computing"
   ],
-  "updatedAt": "2026-12-18T17:26:29.819Z",
+  "updatedAt": "2026-12-21T14:43:19.725Z",
   "items": [
     {
       "guid": "01KY2432VQPD5FTF2RARXXYQGH",
@@ -62690,7 +62690,15 @@
       "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
       "author": "Bryton Herdes",
       "publishedAt": "2026-12-18T16:45:08.000Z"
+    },
+    {
+      "guid": "01MA5RQ1RCT3KFPADDZKRF1CH2",
+      "title": "Introducing global rate limiting",
+      "link": "https://blog.cloudflare.com/global-rate-limiting/",
+      "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "author": "Andrew Jeffery",
+      "publishedAt": "2026-12-21T14:00:00.000Z"
     }
   ],
-  "totalIndexed": 7835
+  "totalIndexed": 7836
 }
