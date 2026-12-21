@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-21T04:12:35.661Z",
+  "updatedAt": "2026-12-21T20:50:26.763Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4769,7 +4769,23 @@
       "summary": "could not extend file: No space left on device (53100), measured: data full is an ERROR, pg_wal full a PANIC, one volume both. What frees space.",
       "author": null,
       "publishedAt": "2026-12-20T22:45:11.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ib",
+      "title": "Jimmy Angelakos: Panel Discussion: Postgres On-Call Confessions at PGConf.EU 2026",
+      "link": "https://postgr.es/p/9Ib",
+      "summary": "Back in October, on the Tuesday afternoon of PGConf.EU 2026 in Valencia, I had the pleasure of joining Ants Aasma, Mayuresh Bagayatkar, Hettie Dombrovskaya and Teresa Lopes on stage, with Pavlo Golub moderating, for Postgres On-Call Confessions: Worst Practices 101. I only mentioned it briefly in…",
+      "author": null,
+      "publishedAt": "2026-12-21T16:19:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ia",
+      "title": "Umair Shahid: 3 Billion Dead Tuples: Why tiket.com Did Not Need to Replace Postgres",
+      "link": "https://postgr.es/p/9Ia",
+      "summary": "tiket.com did not outgrow PostgreSQL. It outgrew one Postgres setup: running an EOL version (12), a schema that turned every supplier push into a new row version, and an autovacuum that was losing a race it was never configured to win.\nThe difference matters, because the story is now circulating as…",
+      "author": null,
+      "publishedAt": "2026-12-21T15:00:00.000Z"
     }
   ],
-  "totalIndexed": 595
+  "totalIndexed": 597
 }

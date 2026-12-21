@@ -8,7 +8,7 @@
     "ide",
     "programming-languages"
   ],
-  "updatedAt": "2026-12-21T14:43:29.742Z",
+  "updatedAt": "2026-12-21T20:50:37.580Z",
   "items": [
     {
       "guid": "https://blog.jetbrains.com/?post_type=rscpp&p=725420",
@@ -2073,7 +2073,23 @@
       "summary": "In a recent general announcement, we introduced our plans for JetBrains Focus, a new desktop IDE built on the IntelliJ Platform. For years, users have asked us for a more responsive IDE and a way to work across multiple projects without opening a separate IDE for each. Those requests helped shape…",
       "author": "Patrick Scheibe",
       "publishedAt": "2026-12-21T11:56:19.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=idea&p=769033",
+      "title": "DCEVM: Change the Class, Keep the Process",
+      "link": "https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/",
+      "summary": "In a previous article about IntelliJ IDEA’s debug agent, we looked at how it bakes the logpoints into the executable code to make them fast and spare you and your agent long compilations and deployments. However, this leaves a broader question: How much of the code can change while the application…",
+      "author": "Igor Kulakov",
+      "publishedAt": "2026-12-21T15:29:30.000Z"
+    },
+    {
+      "guid": "https://blog.jetbrains.com/?post_type=ai&p=768946",
+      "title": "Bridging the Frontier With Efficiency: Self-Hosting Junie Lite",
+      "link": "https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/",
+      "summary": "TL;DR: The story of how we bootstrapped the free Junie Lite tier using the open Qwen3.6-27B model on our own infrastructure. Read about optimized routing, caching, and especially speculative decoding, and how combined optimizations let us increase throughput by roughly 3.3× without sacrificing…",
+      "author": "Dmitry Temnov",
+      "publishedAt": "2026-12-21T15:01:01.000Z"
     }
   ],
-  "totalIndexed": 258
+  "totalIndexed": 260
 }

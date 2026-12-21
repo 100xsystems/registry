@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T14:43:36.557Z",
+  "fetchedAt": "2026-12-21T20:50:42.002Z",
   "count": 6423,
   "companies": [
     {
@@ -8425,7 +8425,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Fall 2026",
       "status": "Active",
@@ -21720,7 +21720,7 @@
       "tags": [],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Spring 2026",
       "status": "Active",
@@ -24272,7 +24272,7 @@
       "tags": [],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Spring 2026",
       "status": "Active",
@@ -27360,7 +27360,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/16ccadcbd2ec474ed470efbc872763f4a7984ec0.png",
       "website": "https://mostrobotic.com/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Most Robotic is a robotics research lab testing physical AI in the real world. Led by an MIT computer scientist with robotics research experience at MIT's LIS Lab and engineering at SpaceX and AWS.",
+      "long_description": "Most Robotic is a robotics research lab testing physical AI in the real world.",
       "one_liner": "Robotics research lab",
       "team_size": 1,
       "highlight_black": false,
@@ -27974,9 +27974,9 @@
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/18022eca0289ec27600e4e7461ba17298b397ffa.png",
       "website": "https://wideframe.com",
-      "all_locations": "Seattle, WA, USA",
+      "all_locations": "San Francisco, CA, USA",
       "long_description": "We help video teams deliver better edits, faster.\r\n\r\nVideo editing is going the way of software engineering. It’s becoming AI-native, and that shift is elevating today’s editors into creative strategists, producers, and orchestrators of AI agents.\r\n\r\nOur co-founder and CEO wrote about this shift here: https://danielpearson.substack.com/p/how-ai-took-my-job\r\n\r\nWe build for teams, not solo creators. Our customers produce episodic content for TV and YouTube, juggle multiple client deadlines, or run high-volume commercial content inside brands.\r\n\r\nFor our customers, videos are never done. They’re just due. We help with the work in between.",
-      "one_liner": "We help video teams deliver better edits, faster.",
+      "one_liner": "AI video editor",
       "team_size": 4,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -40528,7 +40528,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/eb8c922483150b7ebb7320f8160a0722809b666c.png",
       "website": "https://getlexi.io/",
-      "all_locations": "San Francisco, CA, USA",
+      "all_locations": "New Delhi, DL, India",
       "long_description": "Lexi is an AI operating system for legal teams, law firms, and in-house counsel. It brings legal research, drafting, document review, contract redlining, case workflows, translation, knowledge management, and AI associates into one secure platform.\r\n\r\nLexi is built for enterprise legal work with end-to-end security, role-based access controls, audit trails, encrypted document handling, private workspaces, and deployment options for sensitive legal environments. Legal teams use Lexi to process high-volume legal documents, find answers with verified citations, draft in their preferred style, review contracts, and manage legal workflows from intake to output.\r\n\r\nLexi has processed 5,000,000+ documents across 200,000+ cases for 200+ organizations and law firms, helping lawyers save 10+ hours every week and handle more matters without adding headcount.",
       "one_liner": "AI Operating System for Legal Teams",
       "team_size": 15,
@@ -40556,8 +40556,8 @@
         "Legal"
       ],
       "regions": [
-        "United States of America",
-        "America / Canada",
+        "India",
+        "South Asia",
         "Remote",
         "Partly Remote"
       ],
@@ -69680,8 +69680,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/635299b51df3aa2c7acb4b5c679a9b0b74fdaf5b.png",
       "website": "https://www.exintherapeutics.com/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "We are developing therapies for disorders driven by dysfunctional neural circuits. To develop these therapies, we are building an agentic discovery platform that learns from experiments in our own in vivo lab.\r\n\r\nOur agents use CircuitATLAS to connect disease phenotypes with the neural circuits, cell types and molecular mechanisms, identify therapeutic targets and design experiments to test them. Our cross-species models learn from large-scale neural activity data to identify conserved circuit states and help predict how an intervention’s effects may translate from preclinical models to humans.\r\n\r\nAt our Data Foundry in Manila, our team of RAs test these hypotheses in vitro and in vivo. The results refine our models and guide the next set of experiments. This lab-in-the-loop approach allows our agents to develop and test ideas against experimental evidence throughout discovery.\r\n\r\nWe are starting with epilepsy, with the goal of developing first-in-class therapies across a full spectrum of disorders driven by dysfunctional brain activity.\r\n\r\nPublications:\r\n\r\n- CircuitATLAS (https://arxiv.org/abs/2610.09643). Target discovery platform which combines mechanistic reasoning with an in vivo lab-in-the-loop. AI agents identify therapeutic targets and design experiments that our research teams execute in the lab. The resulting biological data feeds back into the discovery process to iteratively refine hypotheses and validate new interventions.\r\n\r\n- Cross species representation learning (https://arxiv.org/abs/2610.11222). Aligning mouse and human neural activity to predict clinical drug efficacy from preclinical data.",
-      "one_liner": "Agentic platform for predictive neuro drug discovery + data foundry.",
+      "long_description": "Scaling AI in biology requires vast amounts of experimental data that do not yet exist. This presents two fundamental challenges: determining which datasets to generate and building the experimental infrastructure to generate them at scale.\r\n\r\nIn neuroscience, many of the datasets needed to understand how therapeutic interventions affect neural circuits, cognition and behaviour must be generated in animal models.\r\n\r\nExin is building AI-native infrastructure for large-scale in vivo experimentation, enabling AI agents to design, execute and learn from experiments.\r\n\r\nWe're based in San Francisco and operate our own agent-driven in vivo research facility in Manila, Philippines. We've already used this infrastructure to advance our first paediatric epilepsy drug candidate through large-animal studies.\r\n\r\nOur goal is to fundamentally change the speed, scale and economics of in vivo biological discovery.",
+      "one_liner": "Agentic platform for predictive neuro drug discovery",
       "team_size": 9,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -69695,7 +69695,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Winter 2025",
       "status": "Active",
@@ -76057,7 +76057,7 @@
         "United Kingdom",
         "Europe"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -95878,7 +95878,7 @@
       "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2023",
-      "status": "Active",
+      "status": "Inactive",
       "industries": [
         "B2B",
         "Engineering, Product and Design"
@@ -136576,31 +136576,30 @@
     },
     {
       "id": 25605,
-      "name": "Groundmail",
-      "slug": "groundmail",
+      "name": "Groundbox",
+      "slug": "groundbox",
       "former_names": [
         "EXO Freight",
         "Super Send",
         "SuperSend",
-        "Ranla"
+        "Ranla",
+        "Groundmail"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a4f4ae559ddcb48e28bda7b41bd34e91608c107c.png",
-      "website": "https://groundmail.dev/",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b885e9f1b9ca3d406ceb5c376fe5a3be8001b94d.png",
+      "website": "https://groundbox.dev",
       "all_locations": "San Francisco, CA, USA; Remote",
-      "long_description": "Groundmail is email for apps and the agents that build and run them. Send sign-in codes, password resets and receipts from IPs kept separate from marketing mail. Give an agent a real mailbox it can read and reply from. Your coding agent can set it all up through our API, SDKs, CLI or MCP server.",
-      "one_liner": "Email for your app and your agents",
+      "long_description": "Groundbox runs your GitHub Actions jobs for 70% less than GitHub's runners and about twice as fast, billed by the second. You change one line in your workflow. It also gives coding agents private Linux sandboxes to work in.",
+      "one_liner": "GitHub Actions runners: 70% less than GitHub, about twice as fast",
       "team_size": 3,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "B2B",
-      "subindustry": "B2B -> Marketing",
+      "subindustry": "B2B -> Engineering, Product and Design",
       "launched_at": 1642105352,
       "tags": [
-        "B2B",
-        "Sales",
-        "Sales Enablement",
-        "Marketing"
+        "Developer Tools",
+        "B2B"
       ],
       "tags_highlighted": [],
       "top_company": false,
@@ -136610,7 +136609,7 @@
       "status": "Active",
       "industries": [
         "B2B",
-        "Marketing"
+        "Engineering, Product and Design"
       ],
       "regions": [
         "United States of America",
@@ -136618,12 +136617,12 @@
         "Remote",
         "Fully Remote"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/groundmail"
+      "url": "https://www.ycombinator.com/companies/groundbox"
     },
     {
       "id": 25603,
@@ -172250,7 +172249,7 @@
       "all_locations": "Santiago, Santiago Metropolitan Region, Chile",
       "long_description": "Account-to-Account payments in Mexico and Chile. ",
       "one_liner": "Account-to-Account payments in Mexico and Chile.",
-      "team_size": 60,
+      "team_size": 120,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -172279,7 +172278,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Growth",
+      "stage": "Early",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -225943,11 +225942,11 @@
         "Ropeo",
         "WeExpenses"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b0a895f135f631aabe5318c58794b981ad90e26d.png",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/ae2c131d2c128c63e066618c878099e939126bbd.png",
       "website": "https://simetrik.com",
       "all_locations": "Bogotá, Bogota, Colombia; Remote",
       "long_description": "Simetrik is an AI-native financial control infrastructure that automates complex reconciliations and financial controls across the entire transaction lifecycle, from cash flows and settlements to ledger and regulatory confidence. By enabling continuous control, companies can close faster, catch discrepancies in real time, protect margins, and scale without adding headcount.\r\n\r\nWith Simetrik, business and technical teams can execute and manage end-to-end financial controls through either an AI-assisted web experience or a headless architecture, without engineering dependency. Meanwhile, CTOs and IT leaders can orchestrate Simetrik directly from their own agents, pipelines, and existing data stack with enterprise-grade scalability and traceability.",
-      "one_liner": "No code enterprise SaaS for financial control automation.",
+      "one_liner": "AI-native financial control infrastructure for global enterprises.",
       "team_size": 350,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -228312,7 +228311,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/10887edbd9771d54d34bdf7780c6f3cda92e7366.png",
       "website": "https://www.assemblyai.com",
-      "all_locations": "New York City, NY, USA; Remote",
+      "all_locations": "San Francisco, CA, USA; Remote",
       "long_description": "Today’s top Voice AI companies rely on AssemblyAI’s speech-to-text and speech understanding models to launch groundbreaking products fast and to scale with ease.",
       "one_liner": "The best way to build Voice AI apps",
       "team_size": 65,

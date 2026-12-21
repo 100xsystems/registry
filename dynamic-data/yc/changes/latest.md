@@ -4,50 +4,69 @@
 - Current total: 6423
 - Added: 0
 - Removed: 0
-- Updated: 10
+- Updated: 12
 
 
 ## Updated Companies
 
-### [Heyzap](https://www.ycombinator.com/companies/heyzap)
+### [AssemblyAI](https://www.ycombinator.com/companies/assemblyai)
 
-- `website`: http://heyzap.com → 
+- `all_locations`: New York City, NY, USA; Remote → San Francisco, CA, USA; Remote
+
+### [Simetrik](https://www.ycombinator.com/companies/simetrik)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b0a895f135f631aabe5318c58794b981ad90e26d.png → https://bookface-images.s3.amazonaws.com/small_logos/ae2c131d2c128c63e066618c878099e939126bbd.png
+- `one_liner`: No code enterprise SaaS for financial control automation. → AI-native financial control infrastructure for global enterprises.
+
+### [Fintoc](https://www.ycombinator.com/companies/fintoc)
+
+- `team_size`: 60 → 120
 - `stage`: Growth → Early
 
-### [Echo Locker](https://www.ycombinator.com/companies/echo-locker)
+### [Groundbox](https://www.ycombinator.com/companies/groundbox)
 
-- `website`: http://echolocker.com → 
+- `name`: Groundmail → Groundbox
+- `slug`: groundmail → groundbox
+- `former_names`: EXO Freight,Super Send,SuperSend,Ranla → EXO Freight,Super Send,SuperSend,Ranla,Groundmail
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a4f4ae559ddcb48e28bda7b41bd34e91608c107c.png → https://bookface-images.s3.amazonaws.com/small_logos/b885e9f1b9ca3d406ceb5c376fe5a3be8001b94d.png
+- `website`: https://groundmail.dev/ → https://groundbox.dev
+- `one_liner`: Email for your app and your agents → GitHub Actions runners: 70% less than GitHub, about twice as fast
+- `subindustry`: B2B -> Marketing → B2B -> Engineering, Product and Design
+- `tags`: B2B,Sales,Sales Enablement,Marketing → Developer Tools,B2B
+- `industries`: B2B,Marketing → B2B,Engineering, Product and Design
+- `stage`: Growth → Early
 
-### [Scaphold.io](https://www.ycombinator.com/companies/scaphold-io)
+### [Baserun](https://www.ycombinator.com/companies/baserun)
 
-- `website`: https://scaphold.io → 
+- `status`: Active → Inactive
 
-### [Culdesac](https://www.ycombinator.com/companies/culdesac)
+### [Conveo](https://www.ycombinator.com/companies/conveo)
+
+- `stage`: Growth → Early
+
+### [Exin Therapeutics](https://www.ycombinator.com/companies/exin-therapeutics)
+
+- `one_liner`: Agentic platform for predictive neuro drug discovery + data foundry. → Agentic platform for predictive neuro drug discovery
+- `isHiring`: false → true
+
+### [Lexi](https://www.ycombinator.com/companies/lexi)
+
+- `all_locations`: San Francisco, CA, USA → New Delhi, DL, India
+- `regions`: United States of America,America / Canada,Remote,Partly Remote → India,South Asia,Remote,Partly Remote
+
+### [Wideframe](https://www.ycombinator.com/companies/wideframe)
+
+- `all_locations`: Seattle, WA, USA → San Francisco, CA, USA
+- `one_liner`: We help video teams deliver better edits, faster. → AI video editor
+
+### [Adialante](https://www.ycombinator.com/companies/adialante)
 
 - `isHiring`: true → false
 
-### [Authologic](https://www.ycombinator.com/companies/authologic)
+### [Arzana](https://www.ycombinator.com/companies/arzana)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/c3450b6c428a44cabbdb63fad99fdd8860317192.png → https://bookface-images.s3.amazonaws.com/small_logos/a33654fc79a8d450fc1116e2a0a8b13040c14e60.png
-- `one_liner`: Stripe for online identity verification → eID-native identity infrastructure for regulated businesses
-- `tags`:  → Compliance
+- `isHiring`: false → true
 
-### [Meticulate](https://www.ycombinator.com/companies/meticulate)
+### [Talos](https://www.ycombinator.com/companies/talos-us)
 
-- `one_liner`: Making it easy for B2B sales teams to send stellar outbound → Indexing the physical world for AI agents, starting with industrial…
-
-### [Domu Technology Inc.](https://www.ycombinator.com/companies/domu-technology-inc)
-
-- `stage`: Early → Growth
-
-### [Corgi](https://www.ycombinator.com/companies/corgi)
-
-- `stage`: Early → Growth
-
-### [Proliferate](https://www.ycombinator.com/companies/proliferate)
-
-- `isHiring`: true → false
-
-### [tday.com](https://www.ycombinator.com/companies/tdaycom)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/a90d9708a4625cd02508dc82642cc0d2b2d7de55.png → https://bookface-images.s3.amazonaws.com/small_logos/526569185d97f8e5f3beb4c6a38299198a40a0f6.png
+- `isHiring`: false → true
