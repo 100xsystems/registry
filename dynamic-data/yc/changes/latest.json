@@ -1,38 +1,121 @@
 {
-  "date": "2026-12-20",
-  "fetchedAt": "2026-12-20T20:57:38.292Z",
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-21T04:12:51.327Z",
   "previousCount": 6423,
   "currentCount": 6423,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 25342,
-      "name": "Stably AI (Orca)",
-      "slug": "stably-ai-orca",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/stably-ai-orca",
+      "id": 26813,
+      "name": "Aragorn AI",
+      "slug": "aragorn-ai",
+      "batch": "Summer 2022",
+      "url": "https://www.ycombinator.com/companies/aragorn-ai",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Operating system for HR in the AI era",
+          "after": "AI-native People Data Platform: analytics, agents, and integrations"
+        }
+      ]
+    },
+    {
+      "id": 28841,
+      "name": "Baud",
+      "slug": "baud",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/baud",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI chips purpose-built for media and world models",
+          "after": "AI chips purpose-built for world models and media generation"
+        }
+      ]
+    },
+    {
+      "id": 29572,
+      "name": "Domu Technology Inc.",
+      "slug": "domu-technology-inc",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/domu-technology-inc",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI Agents for collections",
+          "after": "AI Agents for financial services "
+        },
+        {
+          "field": "team_size",
+          "before": 50,
+          "after": 95
+        },
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 29646,
+      "name": "Corgi",
+      "slug": "corgi",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/corgi",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 450,
+          "after": 600
+        },
+        {
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 31244,
+      "name": "Turnstone",
+      "slug": "turnstone",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/turnstone",
       "changes": [
         {
           "field": "website",
-          "before": "http://onorca.dev/",
-          "after": "http://orca.dev"
-        },
+          "before": "https://myturnstone.ai",
+          "after": "https://turnstone.bot"
+        }
+      ]
+    },
+    {
+      "id": 31271,
+      "name": "VOYGR",
+      "slug": "voygr",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/voygr",
+      "changes": [
         {
-          "field": "tags",
-          "before": [
-            "Developer Tools",
-            "SaaS",
-            "DevOps",
-            "Web Development",
-            "AI"
-          ],
-          "after": [
-            "Developer Tools",
-            "Chatbot",
-            "Open Source",
-            "AI"
-          ]
+          "field": "one_liner",
+          "before": "The real-world intelligence and action layer",
+          "after": "Real-world place intelligence & actions"
+        }
+      ]
+    },
+    {
+      "id": 32134,
+      "name": "Parasma",
+      "slug": "parasma",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/parasma",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
         }
       ]
     }
