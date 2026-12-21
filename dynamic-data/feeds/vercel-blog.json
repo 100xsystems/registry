@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-21T14:43:29.798Z",
+  "updatedAt": "2026-12-21T23:57:16.741Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -6010,7 +6010,71 @@
       "summary": "now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include , , and . Reason categories are available on .Vercel BotIDPriority projectsChallengeFailedAutomationDetectedVerifiedBot\nYou can access reason categories in:\nUpgrade to…",
       "author": "Kit Foster",
       "publishedAt": "2026-12-21T07:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "title": "Vercel CI now supports Grok Origin repositories",
+      "link": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "summary": "now supports projects connected to  (formerly Cursor Origin) repositories.Vercel CIGrok Origin\nOnce enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to require the check to pass before merging.…",
+      "author": "Cody Wong",
+      "publishedAt": "2026-12-21T22:50:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+      "link": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "summary": "tasks can now access AWS, Google Cloud, and Azure with short-lived  tokens, so you no longer have to store cloud access keys as CI secrets.Vercel CIOIDC\nTag a task with , , or . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs…",
+      "author": "Vojtech Miksu",
+      "publishedAt": "2026-12-21T13:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "title": "Debug request latency with vercel httpstat",
+      "link": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "summary": "You can now check how quickly your deployment responds with the Vercel CLI and . With CLI  or later, run this from a linked project directory:curl69.5.0\nIf the standalone  tool isn’t installed, the CLI automatically uses . Its output shows the HTTP status code and elapsed times in seconds for DNS…",
+      "author": "Maya Lekhi",
+      "publishedAt": "2026-12-21T07:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "title": "Chat SDK now supports OpenTelemetry",
+      "link": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "summary": "now supports opt-in OpenTelemetry traces and metrics to help you investigate slow bot responses and failed handlers.Chat SDK\nSpans cover webhook handling, event processing, handlers, locks, deduplication, and outgoing posts. Metrics track message counts, handler timings and errors, lock contention,…",
+      "author": "Ben Sabic",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+      "title": "SubQ Savant 1.5 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+      "summary": "is now available on . It is a long-context reasoning model for agentic coding and large-scale reasoning work, with a 4M-token context window.SubQ Savant 1.5 from SubquadraticAI Gateway\nSavant 1.5 keeps the context window and list price of Savant 1.4, but it is better at writing code and answering…",
+      "author": "Zachary Chen",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+      "title": "Deepgram now available on AI Gateway",
+      "link": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+      "summary": "is now available on AI Gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech, and streaming conversational speech.Deepgram\nBuilding voice agents and audio workflows typically means…",
+      "author": "Walter Korman",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+      "link": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+      "summary": "and  from  are now available on  at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with  support () included at launch.Claude Opus 5.6Claude Sonnet 5.6AnthropicAI Gatewaybatch processing-batch\nBoth models support effort from  to  (use  on Sonnet 5.6 for cost-sensitive workloads), and…",
+      "author": "Rohan Taneja",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "title": "Vercel Schedules SDK is now available in Python",
+      "link": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "summary": "is now available in Python in public beta, allowing you to define static and dynamic schedules.Vercel Schedules SDK\nHow you define a schedule determines what it can target:\nUse the  decorator to run Python functions at regular intervals without setting up an HTTP endpoint. This example calls two…",
+      "author": "Ricardo Gonzalez",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 750
+  "totalIndexed": 758
 }

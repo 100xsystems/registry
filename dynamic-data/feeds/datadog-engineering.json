@@ -8,7 +8,7 @@
     "monitoring",
     "infrastructure"
   ],
-  "updatedAt": "2026-12-18T21:28:24.551Z",
+  "updatedAt": "2026-12-21T23:57:16.599Z",
   "items": [
     {
       "guid": "https://www.datadoghq.com/blog/engineering/jfr-cpu-time-profiling/",
@@ -30153,7 +30153,23 @@
       "summary": "Learn frontend testing best practices, including choosing the right test type, writing durable tests with the React Testing Library, and monitoring test coverage.",
       "author": null,
       "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/debug-production-code-freeze/",
+      "title": "Debug production during a code freeze with Live Debugger",
+      "link": "https://www.datadoghq.com/blog/debug-production-code-freeze/",
+      "summary": "Learn how Datadog Live Debugger helps teams capture runtime data and investigate production issues while deployments are on hold.",
+      "author": null,
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/dbm-optimizing-costly-postgres-queries/",
+      "title": "Optimizing Postgres at Datadog: Rooting out costly queries with Database Monitoring",
+      "link": "https://www.datadoghq.com/blog/dbm-optimizing-costly-postgres-queries/",
+      "summary": "Postgres queries can be sneakily inefficient. Learn how Database Monitoring helped us find and rewrite one query that used 58.5% of its cluster’s processing time.",
+      "author": null,
+      "publishedAt": "2026-12-21T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 3768
+  "totalIndexed": 3770
 }
