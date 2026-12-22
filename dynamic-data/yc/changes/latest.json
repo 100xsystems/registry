@@ -1,17 +1,31 @@
 {
-  "date": "2026-12-21",
-  "fetchedAt": "2026-12-21T23:57:23.849Z",
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22T05:43:44.909Z",
   "previousCount": 6423,
   "currentCount": 6423,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 749,
-      "name": "Mezmo",
-      "slug": "mezmo",
-      "batch": "Winter 2015",
-      "url": "https://www.ycombinator.com/companies/mezmo",
+      "id": 29041,
+      "name": "Langdock",
+      "slug": "langdock",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/langdock",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 65,
+          "after": 70
+        }
+      ]
+    },
+    {
+      "id": 29092,
+      "name": "dili",
+      "slug": "dili",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/dili",
       "changes": [
         {
           "field": "stage",
@@ -21,82 +35,97 @@
       ]
     },
     {
-      "id": 30668,
-      "name": "Wedge",
-      "slug": "wedge",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/wedge",
+      "id": 30054,
+      "name": "CTGT",
+      "slug": "ctgt",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/ctgt",
       "changes": [
         {
-          "field": "subindustry",
-          "before": "Healthcare",
-          "after": "Healthcare -> Healthcare Services"
+          "field": "one_liner",
+          "before": "The deterministic layer for frontier intelligence",
+          "after": "Applied interpretability lab for AI that has to follow rules"
+        }
+      ]
+    },
+    {
+      "id": 30485,
+      "name": "Anana",
+      "slug": "anana",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/anana",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI Workspace for Hospitality Commercial Teams",
+          "after": "Agentic travel commerce for hotels"
+        }
+      ]
+    },
+    {
+      "id": 31185,
+      "name": "Chamber",
+      "slug": "chamber",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/chamber",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "The AIOps Agent for ML Teams",
+          "after": "Building the infra layer that makes fragmented GPU resources feel…"
+        }
+      ]
+    },
+    {
+      "id": 31413,
+      "name": "Arga Labs",
+      "slug": "arga-labs",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/arga-labs",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 6,
+          "after": 7
+        }
+      ]
+    },
+    {
+      "id": 32220,
+      "name": "COACH",
+      "slug": "ai-coach",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/ai-coach",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Paris, Île-de-France, France"
         },
         {
-          "field": "industries",
+          "field": "regions",
           "before": [
-            "Healthcare"
+            "United States of America",
+            "America / Canada"
           ],
           "after": [
-            "Healthcare",
-            "Healthcare Services"
+            "France",
+            "Europe"
           ]
         }
       ]
     },
     {
-      "id": 31176,
-      "name": "Rhizome AI",
-      "slug": "rhizome-ai",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/rhizome-ai",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Agent Platform for Life Sciences",
-          "after": "Regulatory & clinical strategy AI for biotech"
-        }
-      ]
-    },
-    {
-      "id": 31395,
-      "name": "Deep Interactions",
-      "slug": "deep-interactions",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/deep-interactions",
-      "changes": [
-        {
-          "field": "team_size",
-          "before": 6,
-          "after": 4
-        }
-      ]
-    },
-    {
-      "id": 33048,
-      "name": "Pennant",
-      "slug": "pennant",
+      "id": 33023,
+      "name": "Levocred AI",
+      "slug": "levocred-ai",
       "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/pennant",
+      "url": "https://www.ycombinator.com/companies/levocred-ai",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 34861,
-      "name": "Topos",
-      "slug": "topos",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/topos",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "field": "website",
+          "before": "https://levocred.com/",
+          "after": "https://levocred.com"
         }
       ]
     }

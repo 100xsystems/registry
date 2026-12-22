@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-21T20:50:26.763Z",
+  "updatedAt": "2026-12-22T05:43:30.190Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4785,7 +4785,15 @@
       "summary": "tiket.com did not outgrow PostgreSQL. It outgrew one Postgres setup: running an EOL version (12), a schema that turned every supplier push into a new row version, and an autovacuum that was losing a race it was never configured to win.\nThe difference matters, because the story is now circulating as…",
       "author": null,
       "publishedAt": "2026-12-21T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ic",
+      "title": "Devrim GÜNDÜZ: pg_fil: Sample Databases for PostgreSQL in 2026",
+      "link": "https://postgr.es/p/9Ic",
+      "summary": "In PGConf.PL this year Bruce Momjian gave a talk about \"Can AI Write SQL? (Slides here)\n\n\nDuring and after his talk we had a chat about Pagila database. Robert Treat created the first Pagila, then I forked and added more features to it. Pagila is a DVD rental store, the Postgres port of MySQL's…",
+      "author": null,
+      "publishedAt": "2026-12-21T22:05:00.000Z"
     }
   ],
-  "totalIndexed": 597
+  "totalIndexed": 598
 }
