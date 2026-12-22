@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-22T13:45:14.910Z",
+  "updatedAt": "2026-12-22T18:47:48.848Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4801,7 +4801,15 @@
       "summary": "pgloader, pgcopydb and pg_auto_failover move data into Postgres, copy it\nbetween Postgres servers, and keep a Postgres service available through\nfailures. Azure Database for PostgreSQL runs its migration service on\npgcopydb, VMware Tanzu documents pg_auto_failover as its high availability\noption,…",
       "author": null,
       "publishedAt": "2026-12-22T12:47:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9In",
+      "title": "Gabriele Bartolini: CNPG Recipe 29 - Controlling the lifetime of PostgreSQL client certificates in CloudNativePG 1.31",
+      "link": "https://postgr.es/p/9In",
+      "summary": "CloudNativePG can issue TLS client certificates for your PostgreSQL roles, so\nthat applications connect without a password. Until now, their lifetime was a\nsingle setting for the whole operator, 90 days by default. With version 1.31 you\ncan override it for each role, and the operator still renews…",
+      "author": null,
+      "publishedAt": "2026-12-22T14:07:23.000Z"
     }
   ],
-  "totalIndexed": 599
+  "totalIndexed": 600
 }

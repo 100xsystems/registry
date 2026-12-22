@@ -1,46 +1,26 @@
 # YC Company Changes for 2026-12-22
 
-- Previous total: 6423
-- Current total: 6424
-- Added: 1
-- Removed: 0
-- Updated: 8
+- Previous total: 6424
+- Current total: 6423
+- Added: 0
+- Removed: 1
+- Updated: 3
 
 
-## Added Companies
+## Removed Companies
 
-- [Satorus Group](https://www.ycombinator.com/companies/satorus-group) (Winter 2027) — AI-powered intelligence investigations for risk and security
+- Talking Computers (Winter 2026)
 
 ## Updated Companies
 
-### [Heyzap](https://www.ycombinator.com/companies/heyzap)
+### [Inspectify](https://www.ycombinator.com/companies/inspectify)
 
-- `stage`: Early → Growth
+- `stage`: Growth → Early
 
-### [Mezmo](https://www.ycombinator.com/companies/mezmo)
+### [Candor](https://www.ycombinator.com/companies/candor)
 
-- `stage`: Early → Growth
+- `status`: Active → Inactive
 
-### [Fintoc](https://www.ycombinator.com/companies/fintoc)
-
-- `stage`: Early → Growth
-
-### [Groundbox](https://www.ycombinator.com/companies/groundbox)
-
-- `stage`: Early → Growth
-
-### [dili](https://www.ycombinator.com/companies/dili)
-
-- `stage`: Early → Growth
-
-### [Conveo](https://www.ycombinator.com/companies/conveo)
-
-- `stage`: Early → Growth
-
-### [Aspect](https://www.ycombinator.com/companies/aspect-inc)
+### [Ambral](https://www.ycombinator.com/companies/ambral)
 
 - `isHiring`: true → false
-
-### [tday.com](https://www.ycombinator.com/companies/tdaycom)
-
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/526569185d97f8e5f3beb4c6a38299198a40a0f6.png → https://bookface-images.s3.amazonaws.com/small_logos/c9319e7ac5194ae6d0d4ff1a5fc910864ee76597.png

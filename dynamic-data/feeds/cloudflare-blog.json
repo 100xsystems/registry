@@ -9,7 +9,7 @@
     "performance",
     "edge-computing"
   ],
-  "updatedAt": "2026-12-21T14:43:19.725Z",
+  "updatedAt": "2026-12-22T18:47:48.641Z",
   "items": [
     {
       "guid": "01KY2432VQPD5FTF2RARXXYQGH",
@@ -62698,7 +62698,23 @@
       "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
       "author": "Andrew Jeffery",
       "publishedAt": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "guid": "01MAFFS3HNHHXBQHWDFYYGRXT0",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "link": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "author": "Tristan-Mihai Radulescu",
+      "publishedAt": "2026-12-22T18:28:16.000Z"
+    },
+    {
+      "guid": "01MAFBE9Y3Q6P5T5T6T1D3RJBV",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "author": "Blake Darché",
+      "publishedAt": "2026-12-22T17:10:18.000Z"
     }
   ],
-  "totalIndexed": 7836
+  "totalIndexed": 7838
 }
