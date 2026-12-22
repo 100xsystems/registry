@@ -1,63 +1,17 @@
 {
   "date": "2026-12-22",
-  "fetchedAt": "2026-12-22T18:48:06.221Z",
-  "previousCount": 6424,
+  "fetchedAt": "2026-12-22T22:40:15.263Z",
+  "previousCount": 6423,
   "currentCount": 6423,
   "added": [],
-  "removed": [
-    {
-      "id": 31262,
-      "name": "Talking Computers",
-      "slug": "talking-computers",
-      "former_names": [
-        "Standard Agent Labs",
-        "Analytical Engine",
-        "Speedtrain",
-        "Also"
-      ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/128accc2541817ad412100385d460be4311cfcf8.png",
-      "website": "https://talkingcomputers.ai",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "AI lab building interaction models to make AI symbiotic with humans.\r\n\r\nOur early models sit at the Pareto frontier of intelligence and interactivity, measured by time to first audio token, and enable voice agents that are both highly capable and genuinely human-like",
-      "one_liner": "Real-time interaction models for voice agents",
-      "team_size": 2,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "B2B",
-      "subindustry": "B2B",
-      "launched_at": 1772563423,
-      "tags": [
-        "AI"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Winter 2026",
-      "status": "Active",
-      "industries": [
-        "B2B"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/talking-computers"
-    }
-  ],
+  "removed": [],
   "updated": [
     {
-      "id": 22257,
-      "name": "Inspectify",
-      "slug": "inspectify",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/inspectify",
+      "id": 25262,
+      "name": "AstroForge",
+      "slug": "astroforge",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/astroforge",
       "changes": [
         {
           "field": "stage",
@@ -67,16 +21,35 @@
       ]
     },
     {
-      "id": 30178,
-      "name": "Candor",
-      "slug": "candor",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/candor",
+      "id": 28821,
+      "name": "Prosper",
+      "slug": "prosper",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/prosper",
       "changes": [
         {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/dbf5a3fe66d78955d591f3cbd3eee3f1635749ff.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/d49aafb23b955a9e3cd38030a03b2ae5553d8cf8.png"
+        },
+        {
+          "field": "one_liner",
+          "before": "AI Phone Agents for Healthcare Operations",
+          "after": "AI that turns patient demand into revenue growth"
+        }
+      ]
+    },
+    {
+      "id": 30237,
+      "name": "Trim",
+      "slug": "trim",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/trim",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "A foundation model for physics.",
+          "after": "Looped transformers for physical world models"
         }
       ]
     },
@@ -88,9 +61,53 @@
       "url": "https://www.ycombinator.com/companies/ambral",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
+          "field": "tags",
+          "before": [
+            "Developer Tools",
+            "Machine Learning",
+            "Open Source",
+            "AI"
+          ],
+          "after": [
+            "Developer Tools",
+            "Machine Learning",
+            "Reinforcement Learning",
+            "Open Source",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31128,
+      "name": "Cumulus Labs",
+      "slug": "cumulus-labs",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/cumulus-labs",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "GPU cloud with SOTA inference SLAs",
+          "after": "GPU cloud for inference and rentals, from rack to token"
+        }
+      ]
+    },
+    {
+      "id": 33062,
+      "name": "Hubble",
+      "slug": "hubble-ai",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/hubble-ai",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI-native retrieval engine for medical records",
+          "after": "Medical record retrieval made easy"
+        },
+        {
+          "field": "team_size",
+          "before": 2,
+          "after": 4
         }
       ]
     }
