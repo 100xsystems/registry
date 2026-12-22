@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-22T05:43:30.190Z",
+  "updatedAt": "2026-12-22T13:45:14.910Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4793,7 +4793,15 @@
       "summary": "In PGConf.PL this year Bruce Momjian gave a talk about \"Can AI Write SQL? (Slides here)\n\n\nDuring and after his talk we had a chat about Pagila database. Robert Treat created the first Pagila, then I forked and added more features to it. Pagila is a DVD rental store, the Postgres port of MySQL's…",
       "author": null,
       "publishedAt": "2026-12-21T22:05:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Im",
+      "title": "Dimitri Fontaine: Maintaining pgloader, pgcopydb and pg_auto_failover Without an Employer",
+      "link": "https://postgr.es/p/9Im",
+      "summary": "pgloader, pgcopydb and pg_auto_failover move data into Postgres, copy it\nbetween Postgres servers, and keep a Postgres service available through\nfailures. Azure Database for PostgreSQL runs its migration service on\npgcopydb, VMware Tanzu documents pg_auto_failover as its high availability\noption,…",
+      "author": null,
+      "publishedAt": "2026-12-22T12:47:00.000Z"
     }
   ],
-  "totalIndexed": 598
+  "totalIndexed": 599
 }
