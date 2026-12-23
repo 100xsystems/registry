@@ -1,186 +1,118 @@
 {
   "date": "2026-12-23",
-  "fetchedAt": "2026-12-23T18:42:47.197Z",
+  "fetchedAt": "2026-12-23T22:27:48.192Z",
   "previousCount": 6424,
   "currentCount": 6424,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 1455,
-      "name": "Sleep Reset",
-      "slug": "sleep-reset",
-      "batch": "Winter 2017",
-      "url": "https://www.ycombinator.com/companies/sleep-reset",
+      "id": 30719,
+      "name": "ProcIndex",
+      "slug": "procindex",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/procindex",
       "changes": [
         {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
+          "field": "isHiring",
+          "before": true,
+          "after": false
         }
       ]
     },
     {
-      "id": 1730,
-      "name": "Beanstalk",
-      "slug": "beanstalk",
-      "batch": "Winter 2018",
-      "url": "https://www.ycombinator.com/companies/beanstalk",
+      "id": 33342,
+      "name": "Sidekick",
+      "slug": "nex",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/nex",
       "changes": [
         {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
+          "field": "name",
+          "before": "Nex",
+          "after": "Sidekick"
         },
         {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 23776,
-      "name": "Palla",
-      "slug": "palla",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/palla",
-      "changes": [
+          "field": "former_names",
+          "before": [
+            "GarageSpace",
+            "Inc.",
+            "Nex",
+            "Nex.ai"
+          ],
+          "after": [
+            "GarageSpace",
+            "Inc.",
+            "Nex",
+            "Nex.ai",
+            "Nex"
+          ]
+        },
         {
-          "field": "all_locations",
-          "before": "Remote",
-          "after": "Miami, FL, USA; Remote"
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b8f563ce5c802b34a01e9ad0f5641eb4bb092c6c.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/9c8044d0fd1245a4796f69ca44a1dad13c8f86a2.png"
+        },
+        {
+          "field": "website",
+          "before": "https://nex.ai",
+          "after": "https://tally.so/r/peV4Qq"
         },
         {
           "field": "one_liner",
-          "before": "P2P Cross border payments",
-          "after": "Instant International Payments"
+          "before": "Grok bot for GTM & Revenue teams",
+          "after": "Make Retro Games with AI"
         },
         {
           "field": "team_size",
-          "before": 22,
-          "after": 30
+          "before": 5,
+          "after": 2
+        },
+        {
+          "field": "industry",
+          "before": "B2B",
+          "after": "Consumer"
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B -> Sales",
+          "after": "Consumer"
         },
         {
           "field": "tags",
-          "before": [],
+          "before": [
+            "AIOps",
+            "Workflow Automation",
+            "Sales"
+          ],
           "after": [
-            "Banking as a Service",
-            "Fintech",
-            "Payments",
-            "International"
+            "Consumer",
+            "Gaming"
           ]
         },
         {
-          "field": "regions",
+          "field": "industries",
           "before": [
-            "Remote",
-            "Fully Remote"
+            "B2B",
+            "Sales"
           ],
           "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
+            "Consumer"
           ]
         }
       ]
     },
     {
-      "id": 24141,
-      "name": "Anakin",
-      "slug": "anakin",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/anakin",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 25262,
-      "name": "AstroForge",
-      "slug": "astroforge",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/astroforge",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 27860,
-      "name": "Dream3D",
-      "slug": "dream3d",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/dream3d",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "We build tools to help humanity predict the future.",
-          "after": "We build models to predict the future."
-        }
-      ]
-    },
-    {
-      "id": 28976,
-      "name": "Bolto",
-      "slug": "bolto",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/bolto",
+      "id": 35951,
+      "name": "Avout",
+      "slug": "avout",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/avout",
       "changes": [
         {
           "field": "isHiring",
           "before": true,
           "after": false
-        }
-      ]
-    },
-    {
-      "id": 29840,
-      "name": "Blaze",
-      "slug": "blaze-2",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/blaze-2",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        }
-      ]
-    },
-    {
-      "id": 31232,
-      "name": "Remy AI",
-      "slug": "remy-ai",
-      "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/remy-ai",
-      "changes": [
-        {
-          "field": "status",
-          "before": "Active",
-          "after": "Inactive"
-        }
-      ]
-    },
-    {
-      "id": 32131,
-      "name": "Shielded",
-      "slug": "shielded",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/shielded",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "We help Fortune 500 companies hedge their supply chain risk",
-          "after": "Buy and hedge with confidence"
         }
       ]
     }

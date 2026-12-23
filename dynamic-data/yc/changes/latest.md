@@ -4,52 +4,28 @@
 - Current total: 6424
 - Added: 0
 - Removed: 0
-- Updated: 10
+- Updated: 3
 
 
 ## Updated Companies
 
-### [Sleep Reset](https://www.ycombinator.com/companies/sleep-reset)
-
-- `stage`: Growth → Early
-
-### [Beanstalk](https://www.ycombinator.com/companies/beanstalk)
-
-- `status`: Active → Inactive
-- `stage`: Growth → Early
-
-### [Palla](https://www.ycombinator.com/companies/palla)
-
-- `all_locations`: Remote → Miami, FL, USA; Remote
-- `one_liner`: P2P Cross border payments → Instant International Payments
-- `team_size`: 22 → 30
-- `tags`:  → Banking as a Service,Fintech,Payments,International
-- `regions`: Remote,Fully Remote → United States of America,America / Canada,Remote,Fully Remote
-
-### [Anakin](https://www.ycombinator.com/companies/anakin)
-
-- `isHiring`: false → true
-
-### [AstroForge](https://www.ycombinator.com/companies/astroforge)
-
-- `stage`: Growth → Early
-
-### [Dream3D](https://www.ycombinator.com/companies/dream3d)
-
-- `one_liner`: We build tools to help humanity predict the future. → We build models to predict the future.
-
-### [Bolto](https://www.ycombinator.com/companies/bolto)
+### [ProcIndex](https://www.ycombinator.com/companies/procindex)
 
 - `isHiring`: true → false
 
-### [Blaze](https://www.ycombinator.com/companies/blaze-2)
+### [Sidekick](https://www.ycombinator.com/companies/nex)
+
+- `name`: Nex → Sidekick
+- `former_names`: GarageSpace,Inc.,Nex,Nex.ai → GarageSpace,Inc.,Nex,Nex.ai,Nex
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b8f563ce5c802b34a01e9ad0f5641eb4bb092c6c.png → https://bookface-images.s3.amazonaws.com/small_logos/9c8044d0fd1245a4796f69ca44a1dad13c8f86a2.png
+- `website`: https://nex.ai → https://tally.so/r/peV4Qq
+- `one_liner`: Grok bot for GTM & Revenue teams → Make Retro Games with AI
+- `team_size`: 5 → 2
+- `industry`: B2B → Consumer
+- `subindustry`: B2B -> Sales → Consumer
+- `tags`: AIOps,Workflow Automation,Sales → Consumer,Gaming
+- `industries`: B2B,Sales → Consumer
+
+### [Avout](https://www.ycombinator.com/companies/avout)
 
 - `isHiring`: true → false
-
-### [Remy AI](https://www.ycombinator.com/companies/remy-ai)
-
-- `status`: Active → Inactive
-
-### [Shielded](https://www.ycombinator.com/companies/shielded)
-
-- `one_liner`: We help Fortune 500 companies hedge their supply chain risk → Buy and hedge with confidence

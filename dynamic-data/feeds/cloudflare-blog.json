@@ -9,7 +9,7 @@
     "performance",
     "edge-computing"
   ],
-  "updatedAt": "2026-12-22T22:39:57.898Z",
+  "updatedAt": "2026-12-23T22:27:29.979Z",
   "items": [
     {
       "guid": "01KY2432VQPD5FTF2RARXXYQGH",
@@ -62722,7 +62722,15 @@
       "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
       "author": "Juan Miguel Cejuela (Juanmi)",
       "publishedAt": "2026-12-22T20:50:57.000Z"
+    },
+    {
+      "guid": "01MAJ6J2FRJKHAMR2R7EGAATC3",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "link": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "author": "Kaushik Chatterjee",
+      "publishedAt": "2026-12-23T20:11:04.000Z"
     }
   ],
-  "totalIndexed": 7839
+  "totalIndexed": 7840
 }
