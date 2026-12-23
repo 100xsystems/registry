@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-22T13:45:24.124Z",
+  "updatedAt": "2026-12-23T13:27:05.078Z",
   "items": [
     {
       "guid": "https://thedailywtf.com/articles/classic-wtf-my-many-girlfriends",
@@ -823,7 +823,15 @@
       "summary": "Gaetan (previously), continues to support terrible physics-oriented C++ code.\nYou often have to ask youreslf, \"How much thought went into this code?\" And the answer is often, \"Zero. Zero thought.\"\nif ( quantity <= ZERO )\n{\n    if(trace_level > 0)\n    {\n        printf(\"quantity\t= %g ; setting to…",
       "author": "Remy Porter",
       "publishedAt": "2026-12-22T06:30:00.000Z"
+    },
+    {
+      "guid": "https://thedailywtf.com/articles/reading-many-pages",
+      "title": "Reading Many Pages",
+      "link": "https://thedailywtf.com/articles/reading-many-pages",
+      "summary": "A long time ago (2015), in a code base sadly not far away, Sally's predecessor, Greg, had a problem. Greg needed to get a list of entries from the database, in page-sized chunks, and display them one page at a time. That was not the problem, though. The problem was that he knew nothing about the…",
+      "author": "Remy Porter",
+      "publishedAt": "2026-12-23T06:30:00.000Z"
     }
   ],
-  "totalIndexed": 102
+  "totalIndexed": 103
 }

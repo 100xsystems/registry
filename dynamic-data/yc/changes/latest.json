@@ -1,81 +1,205 @@
 {
   "date": "2026-12-23",
-  "fetchedAt": "2026-12-23T04:57:06.705Z",
-  "previousCount": 6423,
+  "fetchedAt": "2026-12-23T13:27:08.398Z",
+  "previousCount": 6424,
   "currentCount": 6424,
-  "added": [
-    {
-      "id": 45685,
-      "name": "SESA",
-      "slug": "sesa",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6f163f215f13e2563c7980e456044decdfb58e75.png",
-      "website": "https://www.usesesa.com/",
-      "all_locations": "San Francisco, CA, USA",
-      "long_description": "SESA is an AI requirements management platform for construction. Every major project has thousands of requirements buried in its contracts, and today teams track them by hand in spreadsheets, so things get missed and turn into costly rework and disputes. SESA tracks requirements through construction and proves each one was met. ",
-      "one_liner": "AI requirements management for construction",
-      "team_size": 4,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Real Estate and Construction",
-      "subindustry": "Real Estate and Construction -> Construction",
-      "launched_at": 1797996893,
-      "tags": [
-        "GovTech",
-        "Construction",
-        "Infrastructure",
-        "AI"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Winter 2027",
-      "status": "Active",
-      "industries": [
-        "Real Estate and Construction",
-        "Construction"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/sesa"
-    }
-  ],
+  "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 13265,
-      "name": "Kinter",
-      "slug": "kinter",
-      "batch": "Winter 2020",
-      "url": "https://www.ycombinator.com/companies/kinter",
+      "id": 1610,
+      "name": "Darmiyan",
+      "slug": "darmiyan",
+      "batch": "Summer 2017",
+      "url": "https://www.ycombinator.com/companies/darmiyan",
       "changes": [
         {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 26813,
-      "name": "Aragorn AI",
-      "slug": "aragorn-ai",
-      "batch": "Summer 2022",
-      "url": "https://www.ycombinator.com/companies/aragorn-ai",
+      "id": 1615,
+      "name": "CocuSocial",
+      "slug": "cocusocial",
+      "batch": "Summer 2017",
+      "url": "https://www.ycombinator.com/companies/cocusocial",
+      "changes": [
+        {
+          "field": "regions",
+          "before": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Canada",
+            "United States of America",
+            "America / Canada",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22257,
+      "name": "Inspectify",
+      "slug": "inspectify",
+      "batch": "Summer 2020",
+      "url": "https://www.ycombinator.com/companies/inspectify",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 24131,
+      "name": "Strive Math",
+      "slug": "strive-math",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/strive-math",
       "changes": [
         {
           "field": "one_liner",
-          "before": "AI-native People Data Platform: analytics, agents, and integrations",
-          "after": "The AI-native People Data Platform for workforce analytics"
+          "before": "Online Coding School for Kids 8-16",
+          "after": "Online Math and Coding School for Kids 8-19"
+        }
+      ]
+    },
+    {
+      "id": 24479,
+      "name": "Payhippo",
+      "slug": "payhippo",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/payhippo",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Lagos, LA, Nigeria; LA, Nigeria; Remote",
+          "after": "Nairobi, Nairobi County, Kenya; LA, Nigeria; Remote"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Nigeria",
+            "Africa",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Kenya",
+            "Nigeria",
+            "Africa",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24787,
+      "name": "Squire.ai",
+      "slug": "squire-ai",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/squire-ai",
+      "changes": [
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25262,
+      "name": "AstroForge",
+      "slug": "astroforge",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/astroforge",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 25645,
+      "name": "RefineTrain AI",
+      "slug": "refinetrain-ai",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/refinetrain-ai",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA; Remote",
+          "after": "Singapore, Singapore; Remote"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "Singapore",
+            "Southeast Asia",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28486,
+      "name": "Y/n",
+      "slug": "yn",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/yn",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 28821,
+      "name": "Prosper",
+      "slug": "prosper",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/prosper",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
@@ -87,33 +211,57 @@
       "url": "https://www.ycombinator.com/companies/numen",
       "changes": [
         {
-          "field": "team_size",
-          "before": 18,
-          "after": 21
-        },
-        {
           "field": "stage",
-          "before": "Growth",
-          "after": "Early"
+          "before": "Early",
+          "after": "Growth"
         }
       ]
     },
     {
-      "id": 30477,
-      "name": "Casco",
-      "slug": "casco",
-      "batch": "Spring 2025",
-      "url": "https://www.ycombinator.com/companies/casco",
+      "id": 30960,
+      "name": "Metorial",
+      "slug": "metorial",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/metorial",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Vienna, Vienna, Austria; Remote",
+          "after": "San Francisco, CA, USA; Remote"
+        },
+        {
+          "field": "team_size",
+          "before": 4,
+          "after": 8
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Austria",
+            "Europe",
+            "Remote",
+            "Fully Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31254,
+      "name": "Sila",
+      "slug": "sila",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/sila",
       "changes": [
         {
           "field": "all_locations",
           "before": "",
-          "after": "San Francisco, CA, USA"
-        },
-        {
-          "field": "team_size",
-          "before": 10,
-          "after": 20
+          "after": "New York City, NY, USA"
         },
         {
           "field": "regions",
@@ -128,47 +276,199 @@
       ]
     },
     {
-      "id": 31373,
-      "name": "Atrisa",
-      "slug": "atrisa",
+      "id": 31404,
+      "name": "Userlens",
+      "slug": "userlens",
       "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/atrisa",
+      "url": "https://www.ycombinator.com/companies/userlens",
       "changes": [
         {
-          "field": "tags",
-          "before": [],
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Helsinki, Finland"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
           "after": [
-            "Semiconductors",
-            "AI"
+            "Finland",
+            "Europe"
           ]
         }
       ]
     },
     {
-      "id": 33282,
-      "name": "Florin",
-      "slug": "florin",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/florin",
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
       "changes": [
         {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/c9319e7ac5194ae6d0d4ff1a5fc910864ee76597.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/7cedcfe6a24941e04021eee964d4a929a20752da.png"
         }
       ]
     },
     {
-      "id": 35949,
-      "name": "Verno",
-      "slug": "verno",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/verno",
+      "id": 31485,
+      "name": "ANORIA",
+      "slug": "anoria",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/anoria",
       "changes": [
         {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "New York City, NY, USA"
+        }
+      ]
+    },
+    {
+      "id": 32155,
+      "name": "Rex",
+      "slug": "rex-inc",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/rex-inc",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "London, England, United Kingdom"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United Kingdom",
+            "Europe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32522,
+      "name": "Peer",
+      "slug": "peer",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/peer",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Los Angeles, CA, USA"
+        }
+      ]
+    },
+    {
+      "id": 32624,
+      "name": "Fabraix",
+      "slug": "fabraix",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/fabraix",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "London, England, United Kingdom"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United Kingdom",
+            "Europe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33047,
+      "name": "Decawork",
+      "slug": "decawork",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/decawork",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Bengaluru, KA, India"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "India",
+            "South Asia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33606,
+      "name": "Billow",
+      "slug": "billow",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/billow",
+      "changes": [
+        {
+          "field": "name",
+          "before": "Billow AI Labs",
+          "after": "Billow"
+        },
+        {
+          "field": "slug",
+          "before": "billow-ai-labs",
+          "after": "billow"
+        },
+        {
+          "field": "former_names",
+          "before": [],
+          "after": [
+            "Billow AI Labs"
+          ]
+        },
+        {
+          "field": "team_size",
+          "before": 0,
+          "after": 5
+        }
+      ]
+    },
+    {
+      "id": 36511,
+      "name": "Constor",
+      "slug": "constor",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/constor",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "",
+          "after": "San Francisco, CA, USA"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Unspecified"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
         }
       ]
     }

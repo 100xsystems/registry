@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-23T04:56:49.783Z",
+  "updatedAt": "2026-12-23T13:26:53.860Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4825,7 +4825,23 @@
       "summary": "How to test tenant isolation, with the results of a real run. On 22 December 2026 Easinvy Retail's two-shop test had one shop's owner make 43 attempts on another shop's data: by its name in the address, by its row ids, and by its item id inside the first shop's own bills. All 43 were refused, 16…",
       "author": null,
       "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Is",
+      "title": "Radim Marek: What PostgreSQL has to say about 2027",
+      "link": "https://postgr.es/p/9Is",
+      "summary": "This has been a great - really great - year. AI has risen, Postgres 19 has been delayed, and we stand to expect 2027 to be one of the most seismic... oh, who am I kidding :)\nLet's just ask Postgres what 2027 actually looks like. Every built-in object has a hardcoded Object Identifier (OID) and 2027…",
+      "author": null,
+      "publishedAt": "2026-12-23T08:00:39.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ir",
+      "title": "Aleksei Aleinikov: Go vs Rust for Backend APIs: I Built the Same Service Twice",
+      "link": "https://postgr.es/p/9Ir",
+      "summary": "The usual story goes like this. A team picks Rust for a new service because Rust is the fast one. The first load test comes back slower than the Go service it was supposed to replace. Nobody wrote slow code. The connection pool was checking every connection before every query.\nThat is what my own…",
+      "author": null,
+      "publishedAt": "2026-12-23T05:51:00.000Z"
     }
   ],
-  "totalIndexed": 602
+  "totalIndexed": 604
 }

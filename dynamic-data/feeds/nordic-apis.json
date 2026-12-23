@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-22T13:45:20.017Z",
+  "updatedAt": "2026-12-23T13:27:00.187Z",
   "items": [
     {
       "guid": "https://nordicapis.com/?p=23772",
@@ -447,7 +447,15 @@
       "summary": "When an engineering organization splits a monolith into 40 microservices owned by six autonomous squads, API consistency is usually the first casualty. Left to their own devices, different squads inevitably drift apart. The payments team writes snake_case properties and nests pagination under a…",
       "author": "James Abdul Kareem",
       "publishedAt": "2026-12-22T08:00:00.000Z"
+    },
+    {
+      "guid": "https://nordicapis.com/?p=24679",
+      "title": "Client-Owned APIs From Day One: Contract Tests, Key Rotation, and the Handoff Nobody Plans",
+      "link": "https://nordicapis.com/client-owned-apis-from-day-one-contract-tests-key-rotation-and-the-handoff-nobody-plans/",
+      "summary": "A lot of production APIs are built by people who won’t be around to run them. An outside team, a contractor, or an internal squad that gets reassigned ships version one, and then someone else inherits it. The code usually survives that handoff. What decays is everything around the code: the spec…",
+      "author": "Umair Abbas",
+      "publishedAt": "2026-12-23T08:00:00.000Z"
     }
   ],
-  "totalIndexed": 55
+  "totalIndexed": 56
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T04:57:06.707Z",
+  "fetchedAt": "2026-12-23T13:27:08.399Z",
   "count": 6424,
   "companies": [
     {
@@ -4858,7 +4858,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/bbcd76441dee2bdb14c3fd289a0e0506402935ad.png",
       "website": "https://constor.ai",
-      "all_locations": "",
+      "all_locations": "San Francisco, CA, USA",
       "long_description": "",
       "one_liner": "AI native OS for the construction industry",
       "team_size": 3,
@@ -4884,7 +4884,8 @@
         "Construction"
       ],
       "regions": [
-        "Unspecified"
+        "United States of America",
+        "America / Canada"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -10891,15 +10892,17 @@
     },
     {
       "id": 33606,
-      "name": "Billow AI Labs",
-      "slug": "billow-ai-labs",
-      "former_names": [],
+      "name": "Billow",
+      "slug": "billow",
+      "former_names": [
+        "Billow AI Labs"
+      ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2c42b391e7d2cf9beb71d20f5ce1ed2b4e77e77d.png",
       "website": "https://thebillow.ai/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Billow handles the work of Accounting and FP&A FTEs keeping teams compliant and audit-ready. We work within existing stacks (NetSuite, Coupa, and 80+ other systems) and complex spreadsheets, chasing down information and coordinating approvals across stakeholders. \r\n\r\nBuilt by repeat founders; Joan built and exited an accounting/ERP platform (45,000 businesses in 4 years) and Phil built Bloomberg's financial “brain” data infrastructure, and as CTO of a trading platform ($1B in volume). Advisors include CFOs, controllers, auditors from publicly-traded biopharma, and a Big-4 Accounting firm. ",
+      "long_description": "Billow handles your end-to-end accounting and taxes so you don't have to.\r\n\r\nSince YC, we've handled over $3B in books from pre-seed to public companies.\r\n\r\nBuilt by repeat founders: Joan built and exited an accounting/ERP platform (45,000 businesses in 4 years), and Phil built Bloomberg's financial \"brain\" data infrastructure and was CTO of a trading platform ($1B in volume).\r\n\r\nAdvisors include CFOs, controllers, auditors, and ex-Big 4 accounting firm operators.",
       "one_liner": "AI-native Accounting Firm that's killing Deloitte",
-      "team_size": 0,
+      "team_size": 5,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -10931,7 +10934,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/billow-ai-labs"
+      "url": "https://www.ycombinator.com/companies/billow"
     },
     {
       "id": 33574,
@@ -13049,7 +13052,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/44fee5cae005d704af84e7ed5ed7418d4ca0580c.png",
       "website": "https://decawork.ai/",
-      "all_locations": "San Francisco, CA, USA",
+      "all_locations": "Bengaluru, KA, India",
       "long_description": "An agent’s access should depend on the task it is doing. The same action can be appropriate for one task and wrong for another. Access decisions need to adapt in real time as the agent works, but companies can’t turn every business judgment into a fixed rules or have people manually approve every step.\r\n\r\nWe train small, company-specific models that approve AI actions in real time. They consider the company’s policies and interests, the agent’s current task, and its past actions to decide whether each proposed action should be allowed. Access is specific to the task at hand and reassessed as the agent works.\r\n\r\nCompanies will rent intelligence from AI labs or run open-source models to power their agents. They’ll own the models that keep their entire AI workforce acting in their interests. Decawork is building those models.",
       "one_liner": "Training company-specific models that approve AI actions.",
       "team_size": 2,
@@ -13076,8 +13079,8 @@
         "Infrastructure"
       ],
       "regions": [
-        "United States of America",
-        "America / Canada"
+        "India",
+        "South Asia"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -14866,7 +14869,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
       "website": "https://fabraix.com",
-      "all_locations": "San Francisco, CA, USA",
+      "all_locations": "London, England, United Kingdom",
       "long_description": "Fabraix builds state-of-the-art AI red-teaming agents that continuously detect security vulnerabilities in customer-facing AI. Our product, Nyx, has already found vulnerabilities in agents at dozens of Fortune 500 companies. \r\n\r\nAI agents can change more often than teams can test them. A new model, prompt, tool, permission, or data source can change what an agent does, even when the application code stays the same. And AI is also increasing how much software companies produce and how often it changes. We built Nyx to automate the work required to red-team AI agents. It is multi modal by design and interacts with the target indirectly through controlled replicas of SaaS products and websites that we maintain, placing malicious payloads in webpages, documents, files, messages, and tool outputs to test how an agent behaves under different conditions.\r\n\r\nWe're also the team behind ACE (Adversarial Cost to Exploit), a benchmark that measures AI security in terms of how much it costs attackers to break an AI system; providing a game-theoretic framework to understand how motivated a rational attacker would be in exploiting the system.",
       "one_liner": "The world's frontier hacker of AI agents.",
       "team_size": 6,
@@ -14892,8 +14895,8 @@
         "Security"
       ],
       "regions": [
-        "United States of America",
-        "America / Canada"
+        "United Kingdom",
+        "Europe"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -15870,7 +15873,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0047fd6626342e5850c5136fd718899a2c8c81cb.png",
       "website": "https://peerfreight.ai",
-      "all_locations": "San Francisco, CA, USA",
+      "all_locations": "Los Angeles, CA, USA",
       "long_description": "Peer is an AI-native freight partner that gives shippers fast quotes, finds and vets the right trucking companies, tracks every shipment, and handles problems from pickup through delivery.",
       "one_liner": "Your AI-native freight partner",
       "team_size": 2,
@@ -18439,7 +18442,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/b14c16514ac7654483b96e54e1bf49a45714e8f6.png",
       "website": "https://www.rex.inc",
-      "all_locations": "San Francisco, CA, USA",
+      "all_locations": "London, England, United Kingdom",
       "long_description": "Rex is a managed AI service for AR and order-to-cash. AI agents and finance experts run the work that delays payment, from collections, portals, disputes and remittances to the shared AR inbox, so cash keeps moving.\r\n\r\nOrder to cash is a $60B outsourced function because the work is too messy for traditional automation. Every customer has different context, exceptions do not follow clean rules, and the next step is often buried in emails, portals, handoffs, or someone’s memory. Rex agents run continuously in the background and resolve work to SLA standards so cash keeps moving. We're live with pre-IPO tech companies, managing  >$500m in receivables from F100 companies, cutting manual follow-up cycles from weeks to hours.\r\n\r\nWe founded Rex after spending four years building Sequence, an a16z-backed finance ops platform, from zero to Series A — where we saw firsthand that at-scale, O2C still runs on manual labour.\r\n\r\nRex is the #1 winner of the Vercel AI Accelerator out of 2,500 teams, selected by Guillermo Rauch and leaders from OpenAI, Anthropic, Browserbase and more.",
       "one_liner": "AI operations partner for enterprise order-to-cash ",
       "team_size": 2,
@@ -18466,8 +18469,8 @@
         "Finance and Accounting"
       ],
       "regions": [
-        "United States of America",
-        "America / Canada"
+        "United Kingdom",
+        "Europe"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -22629,7 +22632,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/da4a14a3baf739d13d28c4b5fd536756215a6801.png",
       "website": "https://www.anoria.com",
-      "all_locations": "San Francisco, CA, USA",
+      "all_locations": "New York City, NY, USA",
       "long_description": "We've spent decades tracking everything. Sleep. Recovery. Steps. All proxies for how we feel. Performance is 90% mental. And yet no one has built the feedback loop for our emotions. We close that loop by designing a device that understands how you feel, tells you why, and what you can do about it. Emotional intelligence becomes trainable, so you can better connect and create with those around you.",
       "one_liner": "The first wearable that reads your emotions to enhance your EQ. ",
       "team_size": 5,
@@ -23541,7 +23544,7 @@
         "markup.one",
         "tday"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c9319e7ac5194ae6d0d4ff1a5fc910864ee76597.png",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7cedcfe6a24941e04021eee964d4a929a20752da.png",
       "website": "https://tday.com",
       "all_locations": "San Francisco, CA, USA",
       "long_description": "Most features ship without a demo video. A good one takes hours to script, record, retake, voice and edit. Ask for a demo in one line from Claude Code, Cursor or Codex. Your coding agent records your real app on your machine, localhost included, and tday adds the voice, cursor, zooms, captions and your brand. Edit any narration line, then use it in your launch, docs or changelog. Web, desktop, terminal, iPhone and Android apps. Your code never leaves your machine. Free for 5 saved demos.",
@@ -25504,7 +25507,7 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/53aa0a91ae4d729ccd50ea3870fa7f1887a5c006.png",
       "website": "https://userlens.io",
-      "all_locations": "San Francisco, CA, USA",
+      "all_locations": "Helsinki, Finland",
       "long_description": "Companies today are growing faster than ever with smaller teams. The best AI-native companies don’t just need more users - they need more of their users becoming power users. Userlens makes it possible for lean teams to drive product adoption proactively, at scale.\r\n\r\nUserlens is building the AI product adoption expert. Our goal is to help every user at every company get more value from the product they already use.\r\n\r\nMost teams still rely on onboarding flows, lifecycle emails, support docs, and reactive CSM outreach. Userlens breaks that ceiling. Lumi watches how users actually use your product, spots when they’re ready for the next feature, workflow, or habit, and nudges them at exactly the right moment.",
       "one_liner": "Let agents talk to your customers",
       "team_size": 4,
@@ -25531,8 +25534,8 @@
         "Productivity"
       ],
       "regions": [
-        "United States of America",
-        "America / Canada"
+        "Finland",
+        "Europe"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -29789,7 +29792,7 @@
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png",
       "website": "https://silahq.com",
-      "all_locations": "",
+      "all_locations": "New York City, NY, USA",
       "long_description": "Sila is the AI deployment company that puts agents to work across your entire business with Soah, a shared company workspace where your teams and agents work side by side to reach your most ambitious goals.\r\n\r\nWe become your long-term AI partner as the frontier advances, so your business accelerates with it. Our mission: bring superintelligence to every company that grows alongside your people and mission.",
       "one_liner": "",
       "team_size": 2,
@@ -29811,7 +29814,8 @@
         "Productivity"
       ],
       "regions": [
-        "Unspecified"
+        "United States of America",
+        "America / Canada"
       ],
       "stage": "Early",
       "app_video_public": false,
@@ -39037,10 +39041,10 @@
       "former_names": [],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/7d6cf9656ff81c358bc8acc1f8b0221e2f963a06.png",
       "website": "https://metorial.com",
-      "all_locations": "Vienna, Vienna, Austria; Remote",
-      "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\n\nCompanies use it to:\n- Roll out Claude or Cursor across the whole company\n- Share Skills between engineers and non-technical teams\n- Give internal agents scoped permissions\n- Find and block shadow AI\n- Handle AI governance and MCP security, and pass customer security reviews\n\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\n\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
+      "all_locations": "San Francisco, CA, USA; Remote",
+      "long_description": "Metorial is the MCP gateway and AI control plane for AI enablement, built on the Model Context Protocol (MCP). Your team logs in once with SSO and gets the MCP servers and Claude Skills their role allows, in whatever AI client they use. Every tool call goes into audit logs. LLM token usage and AI costs are tracked per user and team.\r\n\r\nCompanies use it to:\r\n- Roll out Claude or Cursor across the whole company\r\n- Share Skills between engineers and non-technical teams\r\n- Give internal agents scoped permissions\r\n- Find and block shadow AI\r\n- Handle AI governance and MCP security, and pass customer security reviews\r\n\r\nTeams building agents into their own product get the same platform: 1,000+ integrations for AI agents, per-user OAuth and managed MCP hosting, all through one SDK. It's an alternative to Composio.\r\n\r\n3.8k GitHub stars, and our MCP registry is open. SOC 2, GDPR, BAAs and on-prem available. Used by Tractive (at Bending Spoons), Super.com, Moonfire and Crunched.",
       "one_liner": "MCP gateway and AI control plane: MCP servers, Claude Skills and AI…",
-      "team_size": 4,
+      "team_size": 8,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -39063,8 +39067,8 @@
         "B2B"
       ],
       "regions": [
-        "Austria",
-        "Europe",
+        "United States of America",
+        "America / Canada",
         "Remote",
         "Fully Remote"
       ],
@@ -98355,7 +98359,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -100455,7 +100459,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -102485,7 +102489,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -135818,7 +135822,7 @@
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/03071ce3a07e973ab68f83899cdb6582b849d58e.png",
       "website": "https://www.refinetrain.ai/",
-      "all_locations": "San Francisco, CA, USA; Remote",
+      "all_locations": "Singapore, Singapore; Remote",
       "long_description": "We rewrite and optimise your internal documentation for AI, giving it deep enterprise context. This unlocks substantially better LLM results across all AI workflows.\r\n\r\nPROBLEM:\r\n--------------\r\n• AI teams struggle with LLM accuracy building AI workflows and agents because of messy, conflicting, fragmented internal knowledge.\r\n• Internal knowledge conflicts, uses undefined jargon and rely on unstated company assumptions & context.\r\n• LLMs are like Day 0 fresh hires – they can’t understand this documentation properly without someone explaining context to them.\r\n• Furthermore, vector search suffers from poorer retrieval accuracy when company context and terms are not present in a knowledge article\r\n\r\nWHAT WE DO\r\n-------------------\r\n• Clean & De-Conflict: Our AI agents read every doc, resolve contradictions, and builds content relationships.\r\n\r\n• Context Distillation: Our AI agents read & compare related docs, distills context and rewrites an LLM-optimised version of your internal documentation. Optional human-approval ensures 100% confidence in the output.\r\n\r\nTHE OUTCOME\r\n----------------------\r\n• Agents and chatbots that actually understand your enterprise context.\r\n• Retrieval that delivers precise, policy-aligned answers on the first try.\r\n• A living knowledge base that stays synchronized with every new doc revision.\r\n",
       "one_liner": "AI agents rewriting & optimising your internal documentation for LLMs",
       "team_size": 4,
@@ -135843,8 +135847,8 @@
         "Engineering, Product and Design"
       ],
       "regions": [
-        "United States of America",
-        "America / Canada",
+        "Singapore",
+        "Southeast Asia",
         "Remote",
         "Fully Remote"
       ],
@@ -143526,7 +143530,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -146588,6 +146592,7 @@
       "regions": [
         "United States of America",
         "Canada",
+        "America / Canada",
         "America / Canada",
         "Remote",
         "Partly Remote"
@@ -151108,7 +151113,7 @@
       ],
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c8515ca366a1f98e6d2e14cb4349fdf2e56f6b4f.png",
       "website": "https://payhippo.africa/",
-      "all_locations": "Lagos, LA, Nigeria; LA, Nigeria; Remote",
+      "all_locations": "Nairobi, Nairobi County, Kenya; LA, Nigeria; Remote",
       "long_description": "Payhippo provides loans to small businesses in Africa in under 3 hours.\r\n\r\nWe made $42k in revenue in Nigeria in July 2021, growing 25% m/m with a 97% repayment rate.",
       "one_liner": "Loans to Nigeria's SMEs in under 3 hours",
       "team_size": 11,
@@ -151132,6 +151137,7 @@
         "Credit and Lending"
       ],
       "regions": [
+        "Kenya",
         "Nigeria",
         "Africa",
         "Remote",
@@ -157857,7 +157863,7 @@
       "website": "https://www.strivemath.com/",
       "all_locations": "Singapore, Singapore; Remote",
       "long_description": "Strive Math is an online coding & math school for kids (8-16). We help students start and commit to their coding and math journeys by making the subjects fun and exciting. We focus, above all else, on making the process of learning joyful.\r\n\r\n- Our mission is to make education more joyful and meaningful. We teach coding, math and custom STEM courses to kids aged 8 to 16, and build the tools to support teachers to deliver engaging learning experiences.\r\n- We believe we can only make education joyful if we ourselves are joyful, so creating a fun and exciting work environment is one of our core values. We’re a remote-first company with teachers and employees from South Africa, Singapore, India, the USA, and the Philippines.\r\n- We’re a well-funded startup backed by YCombinator and early investors of Spotify and Facebook.",
-      "one_liner": "Online Coding School for Kids 8-16",
+      "one_liner": "Online Math and Coding School for Kids 8-19",
       "team_size": 13,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -178878,7 +178884,7 @@
         "Remote",
         "Partly Remote"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
@@ -231464,6 +231470,7 @@
         "Canada",
         "United States of America",
         "America / Canada",
+        "America / Canada",
         "Remote",
         "Fully Remote"
       ],
@@ -231638,7 +231645,7 @@
         "United States of America",
         "America / Canada"
       ],
-      "stage": "Early",
+      "stage": "Growth",
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
