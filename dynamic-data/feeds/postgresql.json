@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-22T18:47:48.848Z",
+  "updatedAt": "2026-12-23T04:56:49.783Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4809,7 +4809,23 @@
       "summary": "CloudNativePG can issue TLS client certificates for your PostgreSQL roles, so\nthat applications connect without a password. Until now, their lifetime was a\nsingle setting for the whole operator, 90 days by default. With version 1.31 you\ncan override it for each role, and the operator still renews…",
       "author": null,
       "publishedAt": "2026-12-22T14:07:23.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ip",
+      "title": "Ridam Agrawal: How to test a database backup: 17 of 27 failed",
+      "link": "https://postgr.es/p/9Ip",
+      "summary": "How to test a database backup, told through two restore drills on Easinvy Retail's own. On 25 November 2026 its backup was restored for the first time, and 17 of 27 tables refused their own file, because empty text had been written the way PostgreSQL's COPY writes a missing value. The backup's test…",
+      "author": null,
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Iq",
+      "title": "Ridam Agrawal: How to test tenant isolation: 43 tries, two shops",
+      "link": "https://postgr.es/p/9Iq",
+      "summary": "How to test tenant isolation, with the results of a real run. On 22 December 2026 Easinvy Retail's two-shop test had one shop's owner make 43 attempts on another shop's data: by its name in the address, by its row ids, and by its item id inside the first shop's own bills. All 43 were refused, 16…",
+      "author": null,
+      "publishedAt": "2026-12-23T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 600
+  "totalIndexed": 602
 }

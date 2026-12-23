@@ -1,36 +1,45 @@
-# YC Company Changes for 2026-12-22
+# YC Company Changes for 2026-12-23
 
 - Previous total: 6423
-- Current total: 6423
-- Added: 0
+- Current total: 6424
+- Added: 1
 - Removed: 0
-- Updated: 6
+- Updated: 7
 
+
+## Added Companies
+
+- [SESA](https://www.ycombinator.com/companies/sesa) (Winter 2027) — AI requirements management for construction
 
 ## Updated Companies
 
-### [AstroForge](https://www.ycombinator.com/companies/astroforge)
+### [Kinter](https://www.ycombinator.com/companies/kinter)
 
+- `isHiring`: false → true
+
+### [Aragorn AI](https://www.ycombinator.com/companies/aragorn-ai)
+
+- `one_liner`: AI-native People Data Platform: analytics, agents, and integrations → The AI-native People Data Platform for workforce analytics
+
+### [Numen](https://www.ycombinator.com/companies/numen)
+
+- `team_size`: 18 → 21
 - `stage`: Growth → Early
 
-### [Prosper](https://www.ycombinator.com/companies/prosper)
+### [Casco](https://www.ycombinator.com/companies/casco)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dbf5a3fe66d78955d591f3cbd3eee3f1635749ff.png → https://bookface-images.s3.amazonaws.com/small_logos/d49aafb23b955a9e3cd38030a03b2ae5553d8cf8.png
-- `one_liner`: AI Phone Agents for Healthcare Operations → AI that turns patient demand into revenue growth
+- `all_locations`:  → San Francisco, CA, USA
+- `team_size`: 10 → 20
+- `regions`: Unspecified → United States of America,America / Canada
 
-### [Trim](https://www.ycombinator.com/companies/trim)
+### [Atrisa](https://www.ycombinator.com/companies/atrisa)
 
-- `one_liner`: A foundation model for physics. → Looped transformers for physical world models
+- `tags`:  → Semiconductors,AI
 
-### [Ambral](https://www.ycombinator.com/companies/ambral)
+### [Florin](https://www.ycombinator.com/companies/florin)
 
-- `tags`: Developer Tools,Machine Learning,Open Source,AI → Developer Tools,Machine Learning,Reinforcement Learning,Open Source,AI
+- `isHiring`: false → true
 
-### [Cumulus Labs](https://www.ycombinator.com/companies/cumulus-labs)
+### [Verno](https://www.ycombinator.com/companies/verno)
 
-- `one_liner`: GPU cloud with SOTA inference SLAs → GPU cloud for inference and rentals, from rack to token
-
-### [Hubble](https://www.ycombinator.com/companies/hubble-ai)
-
-- `one_liner`: AI-native retrieval engine for medical records → Medical record retrieval made easy
-- `team_size`: 2 → 4
+- `isHiring`: false → true
