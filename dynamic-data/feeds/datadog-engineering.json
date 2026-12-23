@@ -8,7 +8,7 @@
     "monitoring",
     "infrastructure"
   ],
-  "updatedAt": "2026-12-21T23:57:16.599Z",
+  "updatedAt": "2026-12-23T18:42:39.944Z",
   "items": [
     {
       "guid": "https://www.datadoghq.com/blog/engineering/jfr-cpu-time-profiling/",
@@ -30169,7 +30169,23 @@
       "summary": "Postgres queries can be sneakily inefficient. Learn how Database Monitoring helped us find and rewrite one query that used 58.5% of its cluster’s processing time.",
       "author": null,
       "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/serverless-single-step-instrumentation/",
+      "title": "Enable serverless tracing with Single Step Instrumentation",
+      "link": "https://www.datadoghq.com/blog/serverless-single-step-instrumentation/",
+      "summary": "Add distributed tracing to your serverless services directly from your existing deployment tooling without modifying application code or dependencies.",
+      "author": null,
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "guid": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/",
+      "title": "Building the fastest, cheapest high-interactivity inference stack with BitsEvolve",
+      "link": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/",
+      "summary": "Learn how BitsEvolve made our inference engine Harmony 1.5–3.6× faster at P90 than a managed provider and 1.8× more cost-efficient at matched speed.",
+      "author": null,
+      "publishedAt": "2026-12-23T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 3770
+  "totalIndexed": 3772
 }

@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-21T23:57:16.741Z",
+  "updatedAt": "2026-12-23T18:42:40.028Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -6074,7 +6074,31 @@
       "summary": "is now available in Python in public beta, allowing you to define static and dynamic schedules.Vercel Schedules SDK\nHow you define a schedule determines what it can target:\nUse the  decorator to run Python functions at regular intervals without setting up an HTTP endpoint. This example calls two…",
       "author": "Ricardo Gonzalez",
       "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/how-we-built-vercel-racing-club",
+      "title": "How we built Vercel Racing Club",
+      "link": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+      "summary": "(VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.Vercel Racing Club\nThe drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models.\nEight different models run an optimization…",
+      "author": "Matias Gonzalez Fernandez",
+      "publishedAt": "2026-12-23T14:47:31.424Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+      "title": "Vercel Daemons now run in custom environments",
+      "link": "https://vercel.com/changelog/vercel-daemons-now-run-in-custom-environments",
+      "summary": "can now run in , letting you run the same background workloads in staging or QA as in you do in production.Vercel Daemonscustom environments\nIn a custom environment, daemons follow the newest ready deployment that has passed its Deployment Checks, and rollouts behave the same as in production. Each…",
+      "author": "Nik Sidnev",
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "link": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "summary": "For teams created on or after December 22,  will no longer include 10  per billing cycle. Existing teams keep their current allowance and pricing.Observability PlusVercel Agent Investigations\nFor new teams,  applies from the first investigation, whether it runs automatically or or is started…",
+      "author": "Pranav Kanchi",
+      "publishedAt": "2026-12-22T22:00:00.000Z"
     }
   ],
-  "totalIndexed": 758
+  "totalIndexed": 761
 }

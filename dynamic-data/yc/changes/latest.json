@@ -1,104 +1,85 @@
 {
   "date": "2026-12-23",
-  "fetchedAt": "2026-12-23T13:27:08.398Z",
+  "fetchedAt": "2026-12-23T18:42:47.197Z",
   "previousCount": 6424,
   "currentCount": 6424,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 1610,
-      "name": "Darmiyan",
-      "slug": "darmiyan",
-      "batch": "Summer 2017",
-      "url": "https://www.ycombinator.com/companies/darmiyan",
+      "id": 1455,
+      "name": "Sleep Reset",
+      "slug": "sleep-reset",
+      "batch": "Winter 2017",
+      "url": "https://www.ycombinator.com/companies/sleep-reset",
       "changes": [
         {
           "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "before": "Growth",
+          "after": "Early"
         }
       ]
     },
     {
-      "id": 1615,
-      "name": "CocuSocial",
-      "slug": "cocusocial",
-      "batch": "Summer 2017",
-      "url": "https://www.ycombinator.com/companies/cocusocial",
+      "id": 1730,
+      "name": "Beanstalk",
+      "slug": "beanstalk",
+      "batch": "Winter 2018",
+      "url": "https://www.ycombinator.com/companies/beanstalk",
       "changes": [
         {
-          "field": "regions",
-          "before": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "Canada",
-            "United States of America",
-            "America / Canada",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 22257,
-      "name": "Inspectify",
-      "slug": "inspectify",
-      "batch": "Summer 2020",
-      "url": "https://www.ycombinator.com/companies/inspectify",
-      "changes": [
+          "field": "status",
+          "before": "Active",
+          "after": "Inactive"
+        },
         {
           "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "before": "Growth",
+          "after": "Early"
         }
       ]
     },
     {
-      "id": 24131,
-      "name": "Strive Math",
-      "slug": "strive-math",
+      "id": 23776,
+      "name": "Palla",
+      "slug": "palla",
       "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/strive-math",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Online Coding School for Kids 8-16",
-          "after": "Online Math and Coding School for Kids 8-19"
-        }
-      ]
-    },
-    {
-      "id": 24479,
-      "name": "Payhippo",
-      "slug": "payhippo",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/payhippo",
+      "url": "https://www.ycombinator.com/companies/palla",
       "changes": [
         {
           "field": "all_locations",
-          "before": "Lagos, LA, Nigeria; LA, Nigeria; Remote",
-          "after": "Nairobi, Nairobi County, Kenya; LA, Nigeria; Remote"
+          "before": "Remote",
+          "after": "Miami, FL, USA; Remote"
+        },
+        {
+          "field": "one_liner",
+          "before": "P2P Cross border payments",
+          "after": "Instant International Payments"
+        },
+        {
+          "field": "team_size",
+          "before": 22,
+          "after": 30
+        },
+        {
+          "field": "tags",
+          "before": [],
+          "after": [
+            "Banking as a Service",
+            "Fintech",
+            "Payments",
+            "International"
+          ]
         },
         {
           "field": "regions",
           "before": [
-            "Nigeria",
-            "Africa",
             "Remote",
             "Fully Remote"
           ],
           "after": [
-            "Kenya",
-            "Nigeria",
-            "Africa",
+            "United States of America",
+            "America / Canada",
             "Remote",
             "Fully Remote"
           ]
@@ -106,29 +87,16 @@
       ]
     },
     {
-      "id": 24787,
-      "name": "Squire.ai",
-      "slug": "squire-ai",
+      "id": 24141,
+      "name": "Anakin",
+      "slug": "anakin",
       "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/squire-ai",
+      "url": "https://www.ycombinator.com/companies/anakin",
       "changes": [
         {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "Canada",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United States of America",
-            "Canada",
-            "America / Canada",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     },
@@ -141,334 +109,78 @@
       "changes": [
         {
           "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "before": "Growth",
+          "after": "Early"
         }
       ]
     },
     {
-      "id": 25645,
-      "name": "RefineTrain AI",
-      "slug": "refinetrain-ai",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/refinetrain-ai",
+      "id": 27860,
+      "name": "Dream3D",
+      "slug": "dream3d",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/dream3d",
       "changes": [
         {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA; Remote",
-          "after": "Singapore, Singapore; Remote"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "Singapore",
-            "Southeast Asia",
-            "Remote",
-            "Fully Remote"
-          ]
+          "field": "one_liner",
+          "before": "We build tools to help humanity predict the future.",
+          "after": "We build models to predict the future."
         }
       ]
     },
     {
-      "id": 28486,
-      "name": "Y/n",
-      "slug": "yn",
+      "id": 28976,
+      "name": "Bolto",
+      "slug": "bolto",
       "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/yn",
+      "url": "https://www.ycombinator.com/companies/bolto",
       "changes": [
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "field": "isHiring",
+          "before": true,
+          "after": false
         }
       ]
     },
     {
-      "id": 28821,
-      "name": "Prosper",
-      "slug": "prosper",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/prosper",
+      "id": 29840,
+      "name": "Blaze",
+      "slug": "blaze-2",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/blaze-2",
       "changes": [
         {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
+          "field": "isHiring",
+          "before": true,
+          "after": false
         }
       ]
     },
     {
-      "id": 28891,
-      "name": "Numen",
-      "slug": "numen",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/numen",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Early",
-          "after": "Growth"
-        }
-      ]
-    },
-    {
-      "id": 30960,
-      "name": "Metorial",
-      "slug": "metorial",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/metorial",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "Vienna, Vienna, Austria; Remote",
-          "after": "San Francisco, CA, USA; Remote"
-        },
-        {
-          "field": "team_size",
-          "before": 4,
-          "after": 8
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Austria",
-            "Europe",
-            "Remote",
-            "Fully Remote"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada",
-            "Remote",
-            "Fully Remote"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31254,
-      "name": "Sila",
-      "slug": "sila",
+      "id": 31232,
+      "name": "Remy AI",
+      "slug": "remy-ai",
       "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/sila",
+      "url": "https://www.ycombinator.com/companies/remy-ai",
       "changes": [
         {
-          "field": "all_locations",
-          "before": "",
-          "after": "New York City, NY, USA"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Unspecified"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
+          "field": "status",
+          "before": "Active",
+          "after": "Inactive"
         }
       ]
     },
     {
-      "id": 31404,
-      "name": "Userlens",
-      "slug": "userlens",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/userlens",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "Helsinki, Finland"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "Finland",
-            "Europe"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 31455,
-      "name": "tday.com",
-      "slug": "tdaycom",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/tdaycom",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/c9319e7ac5194ae6d0d4ff1a5fc910864ee76597.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/7cedcfe6a24941e04021eee964d4a929a20752da.png"
-        }
-      ]
-    },
-    {
-      "id": 31485,
-      "name": "ANORIA",
-      "slug": "anoria",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/anoria",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "New York City, NY, USA"
-        }
-      ]
-    },
-    {
-      "id": 32155,
-      "name": "Rex",
-      "slug": "rex-inc",
+      "id": 32131,
+      "name": "Shielded",
+      "slug": "shielded",
       "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/rex-inc",
+      "url": "https://www.ycombinator.com/companies/shielded",
       "changes": [
         {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "London, England, United Kingdom"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "United Kingdom",
-            "Europe"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 32522,
-      "name": "Peer",
-      "slug": "peer",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/peer",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "Los Angeles, CA, USA"
-        }
-      ]
-    },
-    {
-      "id": 32624,
-      "name": "Fabraix",
-      "slug": "fabraix",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/fabraix",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "London, England, United Kingdom"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "United Kingdom",
-            "Europe"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 33047,
-      "name": "Decawork",
-      "slug": "decawork",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/decawork",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "San Francisco, CA, USA",
-          "after": "Bengaluru, KA, India"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "United States of America",
-            "America / Canada"
-          ],
-          "after": [
-            "India",
-            "South Asia"
-          ]
-        }
-      ]
-    },
-    {
-      "id": 33606,
-      "name": "Billow",
-      "slug": "billow",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/billow",
-      "changes": [
-        {
-          "field": "name",
-          "before": "Billow AI Labs",
-          "after": "Billow"
-        },
-        {
-          "field": "slug",
-          "before": "billow-ai-labs",
-          "after": "billow"
-        },
-        {
-          "field": "former_names",
-          "before": [],
-          "after": [
-            "Billow AI Labs"
-          ]
-        },
-        {
-          "field": "team_size",
-          "before": 0,
-          "after": 5
-        }
-      ]
-    },
-    {
-      "id": 36511,
-      "name": "Constor",
-      "slug": "constor",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/constor",
-      "changes": [
-        {
-          "field": "all_locations",
-          "before": "",
-          "after": "San Francisco, CA, USA"
-        },
-        {
-          "field": "regions",
-          "before": [
-            "Unspecified"
-          ],
-          "after": [
-            "United States of America",
-            "America / Canada"
-          ]
+          "field": "one_liner",
+          "before": "We help Fortune 500 companies hedge their supply chain risk",
+          "after": "Buy and hedge with confidence"
         }
       ]
     }
