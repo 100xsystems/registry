@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-24T05:02:57.848Z",
+  "updatedAt": "2026-12-24T22:23:28.033Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -6114,7 +6114,39 @@
       "summary": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in .MCP Observability\nAn agent reads every response your MCP server returns, so large responses use up its context window. Previously, the  tab showed call volume, failures, and latency, with no way to tell…",
       "author": "Gustavo Fior",
       "publishedAt": "2026-12-23T15:39:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "link": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "summary": "from Z.ai is now available on . It runs as , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture.GLM 5.4Vercel Token Passzai/glm-5.4\nGLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It…",
+      "author": "Roman Olynyk",
+      "publishedAt": "2026-12-24T19:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/nitro-v3-on-vercel",
+      "title": "Nitro v3 on Vercel",
+      "link": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "summary": "Nitro v3 is , and already in production at Vercel. stable\nNitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its…",
+      "author": "Pooya Parsa",
+      "publishedAt": "2026-12-24T07:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "link": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem.\nWhen we started using agents to build shaders for , someone on our team had to run…",
+      "author": "Matias Gonzalez Fernandez",
+      "publishedAt": "2026-12-24T07:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "title": "Monitor delivery health for Vercel Drains",
+      "link": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "summary": "now show a live status for each drain based on its deliveries in the last 24 hours.Drains settings\nIn the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days.\nDrain…",
+      "author": "Luc Leray",
+      "publishedAt": "2026-12-24T05:00:00.000Z"
     }
   ],
-  "totalIndexed": 763
+  "totalIndexed": 767
 }

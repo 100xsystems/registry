@@ -1,22 +1,94 @@
 {
   "date": "2026-12-24",
-  "fetchedAt": "2026-12-24T18:20:58.257Z",
+  "fetchedAt": "2026-12-24T22:23:53.422Z",
   "previousCount": 6425,
   "currentCount": 6425,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 24914,
-      "name": "Sully",
-      "slug": "sully",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/sully",
+      "id": 29026,
+      "name": "SyntheticFi",
+      "slug": "syntheticfi",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/syntheticfi",
+      "changes": [
+        {
+          "field": "tags",
+          "before": [],
+          "after": [
+            "Fintech",
+            "Finance",
+            "B2B",
+            "Lending",
+            "Trading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29819,
+      "name": "Weel",
+      "slug": "weel",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/weel",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "GPS & dashcam smartphone app",
+          "after": "AI-powered experts for SMBs, from advice to implementation"
+        }
+      ]
+    },
+    {
+      "id": 30547,
+      "name": "Text.ai",
+      "slug": "text-ai",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/text-ai",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 31515,
+      "name": "Probe",
+      "slug": "probe",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/probe",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/9050d789232441d310c7b2bc53166a978e1f735d.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/8c48d0b3ae6aa71bfc52b9c77ec8b9554b735c85.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/780b6c60b90925a2f3c887e2f124b2d6b927573b.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png"
+        },
+        {
+          "field": "one_liner",
+          "before": "The Agent-Native Research Stack",
+          "after": "The Research Platform for the Agentic Era"
+        }
+      ]
+    },
+    {
+      "id": 33408,
+      "name": "Salem Robotics Inc",
+      "slug": "salem-robotics-inc",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/salem-robotics-inc",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Austin, TX, USA"
+        },
+        {
+          "field": "team_size",
+          "before": 2,
+          "after": 6
         }
       ]
     }
