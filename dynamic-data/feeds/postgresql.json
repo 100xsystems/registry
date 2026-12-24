@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-24T13:33:40.662Z",
+  "updatedAt": "2026-12-24T18:20:42.511Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4889,7 +4889,23 @@
       "summary": "A ticket is opened at 23:30 and closed at 00:30. How many days?\nSQL Server: 1\nPostgreSQL, typical conversion: 0\n\nPostgreSQL has no DATEDIFF function, so converted code usually subtracts one timestamp from the other. That looks right and often gives the right answer. It is wrong whenever less than a…",
       "author": null,
       "publishedAt": "2026-12-24T07:45:05.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9IB",
+      "title": "semab tariq: PostgreSQL 14 to 18: What Teams Asked Us",
+      "link": "https://postgr.es/p/9IB",
+      "summary": "On December 16, 71 people registered and 31 joined me live for “Life After PostgreSQL 14”, a walkthrough of moving a production database to PostgreSQL 18 with a write pause of seconds. The questions at the end were the best part of the hour, so here they are, with the answers I gave and a little…",
+      "author": null,
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9IA",
+      "title": "Efrain Garay: pgvector 1.0 measured: the upgrade barely speeds up searches, it fixes filters and makes one query 78 times slower",
+      "link": "https://postgr.es/p/9IA",
+      "summary": "I upgraded pgvector from 0.8.6 to 1.0.0 on an identical copy of an HNSW index over 975,000 vectors and measured 36 pairs of interleaved blocks. Without a filter, 1.0.0 is 3 % faster, below the 5 % I set as the relevant effect. With a 1 % filter, 0.8.6 returned 0.43 rows out of 10 and 1.0.0 returns…",
+      "author": null,
+      "publishedAt": "2026-12-24T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 610
+  "totalIndexed": 612
 }

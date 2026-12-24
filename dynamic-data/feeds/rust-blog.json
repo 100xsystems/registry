@@ -8,7 +8,7 @@
     "compiler",
     "performance"
   ],
-  "updatedAt": "2026-12-18T17:26:29.741Z",
+  "updatedAt": "2026-12-24T18:20:42.304Z",
   "items": [
     {
       "guid": "rust-blog::https://blog.rust-lang.org/2026/07/16/Rust-1.97.1/",
@@ -6113,7 +6113,15 @@
       "summary": "TL;DR\nOn 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.\nOn the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default.\nAPI clients that ignore meta.next_page will silently miss versions…",
       "author": "Tobias Bieniek",
       "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "guid": "rust-blog::https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "title": "Announcing Rust 1.101.0",
+      "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "summary": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.\nIf you have a previous version of Rust installed via rustup, you can get 1.101.0 with:\n$ rustup update stable\nIf you don't have it already,…",
+      "author": "The Rust Release Team",
+      "publishedAt": "2026-12-24T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 763
+  "totalIndexed": 764
 }
