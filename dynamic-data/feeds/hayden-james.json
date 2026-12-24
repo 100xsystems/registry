@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-23T13:27:04.984Z",
+  "updatedAt": "2026-12-24T13:33:53.908Z",
   "items": [
     {
       "guid": "https://linuxblog.io/?p=20337",
@@ -391,7 +391,15 @@
       "summary": "A mini PC is the easiest way to add another Linux box to a home lab. It fits on a shelf, it doesn't need a rack, and the right one will happily run Proxmox, Debian or Ubuntu Server 24/7.\nContinue reading...",
       "author": "Hayden James",
       "publishedAt": "2026-12-22T20:39:47.000Z"
+    },
+    {
+      "guid": "https://linuxblog.io/?p=22870",
+      "title": "I Forgot My Own zswap Advice",
+      "link": "https://linuxblog.io/forgot-my-own-zswap-advice/",
+      "summary": "A few days ago, one of my servers, a micro VPS with just 1.6 GB of RAM and 2 vCPUs, was drowning. Both CPUs sat at around 50% IO wait, which means they spent half their time doing nothing but waiting for the disk.\nContinue reading...",
+      "author": "Hayden James",
+      "publishedAt": "2026-12-24T11:40:35.000Z"
     }
   ],
-  "totalIndexed": 48
+  "totalIndexed": 49
 }

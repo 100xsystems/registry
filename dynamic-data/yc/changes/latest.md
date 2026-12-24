@@ -1,37 +1,61 @@
 # YC Company Changes for 2026-12-24
 
-- Previous total: 6424
+- Previous total: 6425
 - Current total: 6425
-- Added: 1
+- Added: 0
 - Removed: 0
-- Updated: 5
+- Updated: 10
 
-
-## Added Companies
-
-- [Mayter](https://www.ycombinator.com/companies/mayter) (Winter 2027) — Robot-powered mechanic shops
 
 ## Updated Companies
 
-### [OneText](https://www.ycombinator.com/companies/onetext)
+### [Sleep Reset](https://www.ycombinator.com/companies/sleep-reset)
+
+- `stage`: Early → Growth
+
+### [CocuSocial](https://www.ycombinator.com/companies/cocusocial)
+
+- `regions`: Canada,United States of America,America / Canada,America / Canada,Remote,Fully Remote → Canada,United States of America,America / Canada,Remote,Fully Remote
+
+### [Beanstalk](https://www.ycombinator.com/companies/beanstalk)
+
+- `stage`: Early → Growth
+
+### [LiveFlow](https://www.ycombinator.com/companies/liveflow)
+
+- `one_liner`: The Unified AI-ERP & FP&A Platform → The agentic accounting & FP&A platform for QuickBooks
+- `isHiring`: true → false
+
+### [HitPay](https://www.ycombinator.com/companies/hitpay)
 
 - `isHiring`: false → true
 
-### [Modelence](https://www.ycombinator.com/companies/modelence)
+### [AstroForge](https://www.ycombinator.com/companies/astroforge)
 
-- `one_liner`: Production infrastructure on autopilot → Managed AWS cloud on autopilot
-- `tags`: Developer Tools,Open Source,Infrastructure → Developer Tools,Cloud Computing,Infrastructure
+- `stage`: Early → Growth
 
-### [Control Seat](https://www.ycombinator.com/companies/control-seat)
+### [Octolane AI](https://www.ycombinator.com/companies/octolane-ai)
 
-- `one_liner`: AI that runs factories.  → Predictive maintenance on your plant data and sensors.
-- `tags`: Workflow Automation,Monitoring,Industrial → Machine Learning,IoT,Manufacturing,Monitoring,Industrial
+- `isHiring`: false → true
 
-### [Zomma](https://www.ycombinator.com/companies/zomma)
+### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/019855257e473ab4938156b12e16e4a3214a2f51.png → https://bookface-images.s3.amazonaws.com/small_logos/7865e33f564474b8e7bbaec1116df389bad125ac.png
-- `one_liner`: Backtested AI Agents for Financial Services → Verified computer use for AI agents
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/7cedcfe6a24941e04021eee964d4a929a20752da.png → https://bookface-images.s3.amazonaws.com/small_logos/124fbe0bdb27520033252a99ae29e49ab9910571.png
 
-### [Render](https://www.ycombinator.com/companies/render)
+### [Fabraix](https://www.ycombinator.com/companies/fabraix)
 
-- `isHiring`: true → false
+- `all_locations`: London, England, United Kingdom → San Francisco, CA, USA
+- `regions`: United Kingdom,Europe → United States of America,America / Canada
+
+### [Kaju](https://www.ycombinator.com/companies/kaju)
+
+- `name`: Waybill → Kaju
+- `slug`: waybill → kaju
+- `former_names`:  → Waybill
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b91adedb53afabc881281324143485f1dc3c6674.png → https://bookface-images.s3.amazonaws.com/small_logos/fa8f73deff6e705a091b567ff0b3f2e78f1ce736.png
+- `website`: https://www.waybill.to/ → https://hellokaju.com/
+- `one_liner`: Agentic procurement & inventory for deep tech teams. → A proactive personal companion built for India.
+- `industry`: B2B → Consumer
+- `subindustry`: B2B -> Supply Chain and Logistics → Consumer
+- `tags`: Logistics,Procurement,AI → Consumer,AI
+- `industries`: B2B,Supply Chain and Logistics → Consumer

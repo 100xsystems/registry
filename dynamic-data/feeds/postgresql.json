@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-23T18:42:31.697Z",
+  "updatedAt": "2026-12-24T13:33:40.662Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4865,7 +4865,31 @@
       "summary": "The PostGIS development team is pleased to provide\nbug fix and security releases for\nPostGIS 3.2 - 3.7.\nPostGIS 3.2.11 is the last release for the PostGIS 3.2 series.",
       "author": null,
       "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Iz",
+      "title": "Guy Drori: TRY…CATCH to EXCEPTION: why your log rows disappear",
+      "link": "https://postgr.es/p/9Iz",
+      "summary": "A procedure logs “started”, fails, then logs “failed”. How many log rows remain?\nSQL Server: 2\nPostgreSQL, typical conversion: 1\n\nMost conversions turn TRY…CATCH into BEGIN … EXCEPTION. The two look alike, but they treat the work done before the error differently.\nThe example\nA procedure writes…",
+      "author": null,
+      "publishedAt": "2026-12-24T07:45:05.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Iy",
+      "title": "Guy Drori: UPDATE … FROM with a JOIN: why PostgreSQL updates every row",
+      "link": "https://postgr.es/p/9Iy",
+      "summary": "One of three orders belongs to a VIP. How many orders get the discount?\nSQL Server: 1\nPostgreSQL, typical conversion: 3\n\nThis is one of the most dangerous differences between the two databases. The converted statement runs without an error and changes rows it should never touch.\nThe example\nWe want…",
+      "author": null,
+      "publishedAt": "2026-12-24T07:45:05.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ix",
+      "title": "Guy Drori: DATEDIFF in PostgreSQL: why the converted code is one day off",
+      "link": "https://postgr.es/p/9Ix",
+      "summary": "A ticket is opened at 23:30 and closed at 00:30. How many days?\nSQL Server: 1\nPostgreSQL, typical conversion: 0\n\nPostgreSQL has no DATEDIFF function, so converted code usually subtracts one timestamp from the other. That looks right and often gives the right answer. It is wrong whenever less than a…",
+      "author": null,
+      "publishedAt": "2026-12-24T07:45:05.000Z"
     }
   ],
-  "totalIndexed": 607
+  "totalIndexed": 610
 }
