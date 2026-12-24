@@ -1,31 +1,37 @@
-# YC Company Changes for 2026-12-23
+# YC Company Changes for 2026-12-24
 
 - Previous total: 6424
-- Current total: 6424
-- Added: 0
+- Current total: 6425
+- Added: 1
 - Removed: 0
-- Updated: 3
+- Updated: 5
 
+
+## Added Companies
+
+- [Mayter](https://www.ycombinator.com/companies/mayter) (Winter 2027) — Robot-powered mechanic shops
 
 ## Updated Companies
 
-### [ProcIndex](https://www.ycombinator.com/companies/procindex)
+### [OneText](https://www.ycombinator.com/companies/onetext)
 
-- `isHiring`: true → false
+- `isHiring`: false → true
 
-### [Sidekick](https://www.ycombinator.com/companies/nex)
+### [Modelence](https://www.ycombinator.com/companies/modelence)
 
-- `name`: Nex → Sidekick
-- `former_names`: GarageSpace,Inc.,Nex,Nex.ai → GarageSpace,Inc.,Nex,Nex.ai,Nex
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b8f563ce5c802b34a01e9ad0f5641eb4bb092c6c.png → https://bookface-images.s3.amazonaws.com/small_logos/9c8044d0fd1245a4796f69ca44a1dad13c8f86a2.png
-- `website`: https://nex.ai → https://tally.so/r/peV4Qq
-- `one_liner`: Grok bot for GTM & Revenue teams → Make Retro Games with AI
-- `team_size`: 5 → 2
-- `industry`: B2B → Consumer
-- `subindustry`: B2B -> Sales → Consumer
-- `tags`: AIOps,Workflow Automation,Sales → Consumer,Gaming
-- `industries`: B2B,Sales → Consumer
+- `one_liner`: Production infrastructure on autopilot → Managed AWS cloud on autopilot
+- `tags`: Developer Tools,Open Source,Infrastructure → Developer Tools,Cloud Computing,Infrastructure
 
-### [Avout](https://www.ycombinator.com/companies/avout)
+### [Control Seat](https://www.ycombinator.com/companies/control-seat)
+
+- `one_liner`: AI that runs factories.  → Predictive maintenance on your plant data and sensors.
+- `tags`: Workflow Automation,Monitoring,Industrial → Machine Learning,IoT,Manufacturing,Monitoring,Industrial
+
+### [Zomma](https://www.ycombinator.com/companies/zomma)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/019855257e473ab4938156b12e16e4a3214a2f51.png → https://bookface-images.s3.amazonaws.com/small_logos/7865e33f564474b8e7bbaec1116df389bad125ac.png
+- `one_liner`: Backtested AI Agents for Financial Services → Verified computer use for AI agents
+
+### [Render](https://www.ycombinator.com/companies/render)
 
 - `isHiring`: true → false

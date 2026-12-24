@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-23T18:42:40.028Z",
+  "updatedAt": "2026-12-24T05:02:57.848Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -6098,7 +6098,23 @@
       "summary": "For teams created on or after December 22,  will no longer include 10  per billing cycle. Existing teams keep their current allowance and pricing.Observability PlusVercel Agent Investigations\nFor new teams,  applies from the first investigation, whether it runs automatically or or is started…",
       "author": "Pranav Kanchi",
       "publishedAt": "2026-12-22T22:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "title": "Vercel Drives are now accessible without a Sandbox",
+      "link": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "summary": "You can now read and write files in  without starting a sandbox.Vercel Drives\nUse the , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directories, and check file sizes and…",
+      "author": "Kishore Devireddy",
+      "publishedAt": "2026-12-23T20:52:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "title": "MCP Observability now shows response sizes",
+      "link": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "summary": "You can now see how much data your Model Context Protocol (MCP) server returns to clients in .MCP Observability\nAn agent reads every response your MCP server returns, so large responses use up its context window. Previously, the  tab showed call volume, failures, and latency, with no way to tell…",
+      "author": "Gustavo Fior",
+      "publishedAt": "2026-12-23T15:39:00.000Z"
     }
   ],
-  "totalIndexed": 761
+  "totalIndexed": 763
 }

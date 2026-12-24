@@ -8,7 +8,7 @@
     "architecture",
     "aws"
   ],
-  "updatedAt": "2026-12-23T18:42:39.984Z",
+  "updatedAt": "2026-12-24T05:02:57.775Z",
   "items": [
     {
       "guid": "79195fa586925a9b62c134acc83bb06b7b67a778",
@@ -625,7 +625,15 @@
       "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS.",
       "author": "Ameet Deshpande",
       "publishedAt": "2026-12-22T21:07:23.000Z"
+    },
+    {
+      "guid": "71e296a57cd7458e80ef5b4a122f5a7cba2fa818",
+      "title": "Building partition-aware infrastructure as code for the AWS European Sovereign Cloud",
+      "link": "https://aws.amazon.com/blogs/architecture/building-partition-aware-infrastructure-as-code-for-the-aws-european-sovereign-cloud/",
+      "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your templates, CDK…",
+      "author": "Jonas Bürkel",
+      "publishedAt": "2026-12-23T21:49:43.000Z"
     }
   ],
-  "totalIndexed": 77
+  "totalIndexed": 78
 }
