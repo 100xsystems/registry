@@ -9,10 +9,11 @@
 
 ## Updated Companies
 
-### [ProcIndex](https://www.ycombinator.com/companies/procindex)
+### [Corgea](https://www.ycombinator.com/companies/corgea)
 
-- `team_size`: 5 → 7
+- `one_liner`: Corgea finds, and fixes insecure code and packages autonomously.  → Finds, validates, and fixes vulnerabilities in code and packages
+- `isHiring`: true → false
 
-### [Kita](https://www.ycombinator.com/companies/kita)
+### [Veeza AI](https://www.ycombinator.com/companies/veeza-ai)
 
-- `isHiring`: false → true
+- `team_size`: 2 → 3

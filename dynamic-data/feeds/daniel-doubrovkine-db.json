@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-20T16:52:50.864Z",
+  "updatedAt": "2026-12-25T22:21:04.288Z",
   "items": [
     {
       "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/05/05/coding-with-ai-agents-is-now-a-baseline-expectation-for-managers.html",
@@ -279,7 +279,15 @@
       "summary": "My public GitHub profile lists more than 150 repositories I build or maintain, with their stars, their contributors and a banner of the last year of contributions. I challenged myself to update it weekly. The hardest (and most important) part was to draw the real contribution graph with cartoon…",
       "author": "Daniel Doubrovkine",
       "publishedAt": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/12/25/sweeping-weekly-for-slow-github-actions-ci.html",
+      "title": "Sweeping Weekly for Slow GitHub Actions CI",
+      "link": "https://code.dblock.org/2026/12/25/sweeping-weekly-for-slow-github-actions-ci.html",
+      "summary": "Every weekend a LaunchAgent updates dependencies and (this is new) another one improves CI across a couple hundred projects I am involved in while I sleep. The new one runs on Sundays, finds what a pull request waits on, and opens PRs that shorten the wait.\nI picked Sunday because my weekly token…",
+      "author": "Daniel Doubrovkine",
+      "publishedAt": "2026-12-25T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 34
+  "totalIndexed": 35
 }
