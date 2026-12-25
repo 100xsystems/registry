@@ -4,14 +4,15 @@
 - Current total: 6425
 - Added: 0
 - Removed: 0
-- Updated: 1
+- Updated: 2
 
 
 ## Updated Companies
 
-### [Yezza](https://www.ycombinator.com/companies/yezza)
+### [ProcIndex](https://www.ycombinator.com/companies/procindex)
 
-- `all_locations`: Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia → Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia; Remote
-- `one_liner`: Storefronts on WhatsApp in Southeast Asia → AI-customizable software for clinics.
-- `tags`: SaaS,B2B,E-commerce → SaaS,Health Tech,B2B,AI
-- `regions`: Malaysia,Southeast Asia,Remote,Partly Remote → Malaysia,Southeast Asia,Remote,Fully Remote
+- `team_size`: 5 → 7
+
+### [Kita](https://www.ycombinator.com/companies/kita)
+
+- `isHiring`: false → true
