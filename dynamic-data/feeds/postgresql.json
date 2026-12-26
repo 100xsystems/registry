@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-25T18:21:52.214Z",
+  "updatedAt": "2026-12-26T12:43:05.367Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4913,7 +4913,23 @@
       "summary": "I can’t tell you how many times I have had either clients or employers that ran everything against the database using a superuser role (sometimes even with trust authentication, which means that no authentication is performed beyond validating the connection against pg_hba.conf rules). Often this…",
       "author": null,
       "publishedAt": "2026-12-25T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9IL",
+      "title": "Artur Ścigajło: Two Requests, One Enrollment: Prevent Duplicate Inserts in PostgreSQL with ON CONFLICT",
+      "link": "https://postgr.es/p/9IL",
+      "summary": "A learner clicks Enroll twice because the first response is slow. Two requests reach your application. Does the database create two enrollments, reject the second request, or update the first one?\nThe answer depends on the table's rules and the SQL you use. In this practical PostgreSQL example, you…",
+      "author": null,
+      "publishedAt": "2026-12-26T11:34:31.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9IK",
+      "title": "Kiran Sabne: Supabase RLS Performance: IN vs ANY(ARRAY) at 10M Rows",
+      "link": "https://postgr.es/p/9IK",
+      "summary": "If your Supabase policy checks team membership with team_id in (select ...), PostgreSQL may read the whole table even when team_id is indexed. At 10 million rows in this lab, that policy took 1,238 ms to return 20 rows. Rewriting it as team_id = any(array(select ...)) took 8.6 ms, with the same…",
+      "author": null,
+      "publishedAt": "2026-12-26T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 613
+  "totalIndexed": 615
 }
