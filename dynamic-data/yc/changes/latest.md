@@ -4,17 +4,11 @@
 - Current total: 6425
 - Added: 0
 - Removed: 0
-- Updated: 2
+- Updated: 1
 
 
 ## Updated Companies
 
-### [Pana](https://www.ycombinator.com/companies/pana)
+### [ClaimSorted](https://www.ycombinator.com/companies/claimsorted)
 
-- `website`: http://Holapana.com → https://joinpana.com
-- `team_size`: 14 → 25
-
-### [Expected Parrot](https://www.ycombinator.com/companies/expected-parrot)
-
-- `one_liner`: Simulate your customers with AI agents → Programmable research
-- `tags`: Generative AI,SaaS,Open Source → Generative AI,SaaS,Open Source,Market Research
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/dfcd7979c97f774f10a38a9a706ca6f632e07d98.png → https://bookface-images.s3.amazonaws.com/small_logos/ba184e02e0bac263dcf7441dd145e51eed9dcb15.png
