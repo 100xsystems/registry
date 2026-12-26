@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-20T11:52:13.371Z",
+  "updatedAt": "2026-12-26T17:22:55.539Z",
   "items": [
     {
       "guid": "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power",
@@ -63,7 +63,15 @@
       "summary": "The first post in\nthis series built a digital signature out of nothing but a hash\nfunction. But each key can sign only one message.\nIn 1979 Ralph Merkle found a neat way around that. Merkle trees give us a single, short public key for\na million signatures, or more.\nAbout this series\nI'm exploring…",
       "author": null,
       "publishedAt": "2026-12-20T11:10:03.000Z"
+    },
+    {
+      "guid": "https://upcoder.com/25/a-tree-of-trees-signing-without-state",
+      "title": "A Tree of Trees: Signing Without State",
+      "link": "https://upcoder.com/25/a-tree-of-trees-signing-without-state",
+      "summary": "This post builds on two others in a series where I work\nthrough and try to understand the mechanisms behind SLH-DSA.\nSLH-DSA is a standard for digital signatures whose security rests entirely on hash functions.\nIt should hold up even if AI or quantum computers break the signatures most\nof us rely…",
+      "author": null,
+      "publishedAt": "2026-12-26T13:55:35.000Z"
     }
   ],
-  "totalIndexed": 7
+  "totalIndexed": 8
 }
