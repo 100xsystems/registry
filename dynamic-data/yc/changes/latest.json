@@ -1,41 +1,70 @@
 {
-  "date": "2026-12-25",
-  "fetchedAt": "2026-12-25T22:21:19.500Z",
+  "date": "2026-12-26",
+  "fetchedAt": "2026-12-26T04:47:11.102Z",
   "previousCount": 6425,
   "currentCount": 6425,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 28862,
-      "name": "Corgea",
-      "slug": "corgea",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/corgea",
+      "id": 27754,
+      "name": "Pair AI",
+      "slug": "pair-ai",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/pair-ai",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "Corgea finds, and fixes insecure code and packages autonomously. ",
-          "after": "Finds, validates, and fixes vulnerabilities in code and packages"
-        },
-        {
-          "field": "isHiring",
-          "before": true,
-          "after": false
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/f8a08dbc0e0067d1983b3b85b2e3893f29d7f41f.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ba5818716cbba184a25a51c21761c08f49ba60b6.png"
         }
       ]
     },
     {
-      "id": 34761,
-      "name": "Veeza AI",
-      "slug": "veeza-ai",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/veeza-ai",
+      "id": 31140,
+      "name": "CodeWisp",
+      "slug": "codewisp",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/codewisp",
       "changes": [
         {
-          "field": "team_size",
-          "before": 2,
-          "after": 3
+          "field": "website",
+          "before": "https://codewisp.ai/",
+          "after": "https://playpetlings.com"
+        },
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "San Francisco, CA, USA; Remote"
+        },
+        {
+          "field": "one_liner",
+          "before": "Anyone can create real games with AI",
+          "after": "Building hit mobile games."
+        },
+        {
+          "field": "tags",
+          "before": [],
+          "after": [
+            "Consumer",
+            "Gaming",
+            "AI"
+          ]
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
+          ]
         }
       ]
     }
