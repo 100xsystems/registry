@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-24T22:23:28.033Z",
+  "updatedAt": "2026-12-27T17:48:56.257Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -6146,7 +6146,15 @@
       "summary": "now show a live status for each drain based on its deliveries in the last 24 hours.Drains settings\nIn the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days.\nDrain…",
       "author": "Luc Leray",
       "publishedAt": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "title": "Auto Routing is now available on AI Gateway",
+      "link": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "summary": "is now available in public beta on . Auto RoutingAI Gateway\nAuto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.…",
+      "author": "Rohan Taneja",
+      "publishedAt": "2026-12-26T23:44:00.000Z"
     }
   ],
-  "totalIndexed": 767
+  "totalIndexed": 768
 }

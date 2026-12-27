@@ -4,28 +4,33 @@
 - Current total: 6425
 - Added: 0
 - Removed: 0
-- Updated: 5
+- Updated: 6
 
 
 ## Updated Companies
 
-### [Freeport Markets](https://www.ycombinator.com/companies/freeport-markets)
+### [Tab](https://www.ycombinator.com/companies/tab)
 
-- `one_liner`: Trade Anything → Trade fractional options 24/7, stock perps and pre-IPO markets
+- `all_locations`: London, England, United Kingdom → Boston, England, United Kingdom; London, England, United Kingdom
 
-### [Stilta](https://www.ycombinator.com/companies/stilta)
+### [Squire.ai](https://www.ycombinator.com/companies/squire-ai)
+
+- `regions`: United States of America,Canada,America / Canada,America / Canada,Remote,Partly Remote → United States of America,Canada,America / Canada,Remote,Partly Remote
+
+### [Gauss](https://www.ycombinator.com/companies/gauss)
 
 - `isHiring`: false → true
 
+### [Freeport Markets](https://www.ycombinator.com/companies/freeport-markets)
+
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/7785e7f2104cbe8c0fd7a9462d42a9b03d5aeb86.png → https://bookface-images.s3.amazonaws.com/small_logos/1aee748422a7ac43551f7f97b04e8173e63d6cb7.png
+- `one_liner`: Trade fractional options 24/7, stock perps and pre-IPO markets → Fractional options 24/7. Stock and pre-IPO perpetual futures.
+
 ### [Dreach](https://www.ycombinator.com/companies/dreach)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png → https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png → https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png
 
-### [Elite](https://www.ycombinator.com/companies/elite)
+### [CONUS](https://www.ycombinator.com/companies/conus)
 
-- `website`: https://elitehq.ai/ → https://elitecompany.co/
-- `one_liner`: Super Intelligence for government and healthcare → SuperIntelligence for government and healthcare
-
-### [Fluid](https://www.ycombinator.com/companies/fluid)
-
-- `one_liner`: Portable, stateful compute for AI workloads → The best GPU VMs for AI agents
+- `all_locations`: Cologne, NRW, Germany → San Francisco, CA, USA
+- `regions`: Germany,Europe → United States of America,America / Canada
