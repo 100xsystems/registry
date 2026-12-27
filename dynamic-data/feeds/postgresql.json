@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-26T12:43:05.367Z",
+  "updatedAt": "2026-12-27T12:54:50.099Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4929,7 +4929,23 @@
       "summary": "If your Supabase policy checks team membership with team_id in (select ...), PostgreSQL may read the whole table even when team_id is indexed. At 10 million rows in this lab, that policy took 1,238 ms to return 20 rows. Rewriting it as team_id = any(array(select ...)) took 8.6 ms, with the same…",
       "author": null,
       "publishedAt": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9JN",
+      "title": "Semyon Binev: Inside LogIndex, Part IV: Two Correctness Fixes — the OUTDATE Race and the Online-Promote Shutdown Window",
+      "link": "https://postgr.es/p/9JN",
+      "summary": "Skipping the mini-transaction for single-page WAL records removed a lock that had been quietly covering a race: a replica could clear a page's OUTDATE flag one record too early. Separately, a fast shutdown issued right after an online promote could hang until pg_ctl timed out. This article takes…",
+      "author": null,
+      "publishedAt": "2026-12-27T06:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9JO",
+      "title": "Taras Kloba: Oracle to PostgreSQL Migration: Step-by-Step Guide, Tools & Checklist",
+      "link": "https://postgr.es/p/9JO",
+      "summary": "The tables are the easy part of an Oracle to PostgreSQL migration. The\nhard part is everything that converts without an error and then gives a\ndifferent answer: an order total without its cents, an empty string that\nis no longer NULL, a procedure that commits and saves nothing.\nTo study such cases,…",
+      "author": null,
+      "publishedAt": "2026-12-27T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 615
+  "totalIndexed": 617
 }

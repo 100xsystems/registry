@@ -1,50 +1,36 @@
 {
   "date": "2026-12-27",
-  "fetchedAt": "2026-12-27T04:34:43.090Z",
+  "fetchedAt": "2026-12-27T12:55:06.470Z",
   "previousCount": 6425,
   "currentCount": 6425,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 22906,
-      "name": "LiveFlow",
-      "slug": "liveflow",
-      "batch": "Winter 2021",
-      "url": "https://www.ycombinator.com/companies/liveflow",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 28900,
-      "name": "HarnessRouter",
-      "slug": "harnessrouter",
-      "batch": "Summer 2023",
-      "url": "https://www.ycombinator.com/companies/harnessrouter",
-      "changes": [
-        {
-          "field": "isHiring",
-          "before": false,
-          "after": true
-        }
-      ]
-    },
-    {
-      "id": 29741,
-      "name": "Dimely",
-      "slug": "dimely",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/dimely",
+      "id": 30981,
+      "name": "Freeport Markets",
+      "slug": "freeport-markets",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/freeport-markets",
       "changes": [
         {
           "field": "one_liner",
-          "before": "AI-Powered Spreadsheet for Billing Automation",
-          "after": "Financial operations platform, starting with contract-to-cash"
+          "before": "Trade Anything",
+          "after": "Trade fractional options 24/7, stock perps and pre-IPO markets"
+        }
+      ]
+    },
+    {
+      "id": 31167,
+      "name": "Stilta",
+      "slug": "stilta",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/stilta",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
         }
       ]
     },
@@ -56,25 +42,9 @@
       "url": "https://www.ycombinator.com/companies/dreach",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "Match your candidates to companies about to hire",
-          "after": "One AI-native system to run a whole staffing firm"
-        },
-        {
-          "field": "subindustry",
-          "before": "B2B -> Sales",
-          "after": "B2B -> Recruiting and Talent"
-        },
-        {
-          "field": "industries",
-          "before": [
-            "B2B",
-            "Sales"
-          ],
-          "after": [
-            "B2B",
-            "Recruiting and Talent"
-          ]
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png"
         }
       ]
     },
@@ -86,58 +56,28 @@
       "url": "https://www.ycombinator.com/companies/elite",
       "changes": [
         {
+          "field": "website",
+          "before": "https://elitehq.ai/",
+          "after": "https://elitecompany.co/"
+        },
+        {
           "field": "one_liner",
-          "before": "Healthcare AI",
-          "after": "Super Intelligence for government and healthcare"
-        },
-        {
-          "field": "industry",
-          "before": "Healthcare",
-          "after": "B2B"
-        },
-        {
-          "field": "subindustry",
-          "before": "Healthcare -> Healthcare IT",
-          "after": "B2B -> Engineering, Product and Design"
-        },
-        {
-          "field": "tags",
-          "before": [
-            "Healthcare",
-            "AI"
-          ],
-          "after": [
-            "Generative AI",
-            "Machine Learning",
-            "GovTech",
-            "Healthcare",
-            "AI"
-          ]
-        },
-        {
-          "field": "industries",
-          "before": [
-            "Healthcare",
-            "Healthcare IT"
-          ],
-          "after": [
-            "B2B",
-            "Engineering, Product and Design"
-          ]
+          "before": "Super Intelligence for government and healthcare",
+          "after": "SuperIntelligence for government and healthcare"
         }
       ]
     },
     {
-      "id": 38358,
-      "name": "Plyxl",
-      "slug": "plyxl",
+      "id": 42090,
+      "name": "Fluid",
+      "slug": "fluid",
       "batch": "Winter 2027",
-      "url": "https://www.ycombinator.com/companies/plyxl",
+      "url": "https://www.ycombinator.com/companies/fluid",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/1d919311af903d8f70b507de81174c060b8f389a.png"
+          "field": "one_liner",
+          "before": "Portable, stateful compute for AI workloads",
+          "after": "The best GPU VMs for AI agents"
         }
       ]
     }
