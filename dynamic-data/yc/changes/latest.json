@@ -1,22 +1,143 @@
 {
-  "date": "2026-12-26",
-  "fetchedAt": "2026-12-26T21:15:43.843Z",
+  "date": "2026-12-27",
+  "fetchedAt": "2026-12-27T04:34:43.090Z",
   "previousCount": 6425,
   "currentCount": 6425,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 29613,
-      "name": "ClaimSorted",
-      "slug": "claimsorted",
+      "id": 22906,
+      "name": "LiveFlow",
+      "slug": "liveflow",
+      "batch": "Winter 2021",
+      "url": "https://www.ycombinator.com/companies/liveflow",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 28900,
+      "name": "HarnessRouter",
+      "slug": "harnessrouter",
+      "batch": "Summer 2023",
+      "url": "https://www.ycombinator.com/companies/harnessrouter",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 29741,
+      "name": "Dimely",
+      "slug": "dimely",
       "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/claimsorted",
+      "url": "https://www.ycombinator.com/companies/dimely",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI-Powered Spreadsheet for Billing Automation",
+          "after": "Financial operations platform, starting with contract-to-cash"
+        }
+      ]
+    },
+    {
+      "id": 31414,
+      "name": "Dreach",
+      "slug": "dreach",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/dreach",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Match your candidates to companies about to hire",
+          "after": "One AI-native system to run a whole staffing firm"
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B -> Sales",
+          "after": "B2B -> Recruiting and Talent"
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B",
+            "Sales"
+          ],
+          "after": [
+            "B2B",
+            "Recruiting and Talent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32523,
+      "name": "Elite",
+      "slug": "elite",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/elite",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Healthcare AI",
+          "after": "Super Intelligence for government and healthcare"
+        },
+        {
+          "field": "industry",
+          "before": "Healthcare",
+          "after": "B2B"
+        },
+        {
+          "field": "subindustry",
+          "before": "Healthcare -> Healthcare IT",
+          "after": "B2B -> Engineering, Product and Design"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Healthcare",
+            "AI"
+          ],
+          "after": [
+            "Generative AI",
+            "Machine Learning",
+            "GovTech",
+            "Healthcare",
+            "AI"
+          ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "Healthcare",
+            "Healthcare IT"
+          ],
+          "after": [
+            "B2B",
+            "Engineering, Product and Design"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38358,
+      "name": "Plyxl",
+      "slug": "plyxl",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/plyxl",
       "changes": [
         {
           "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/dfcd7979c97f774f10a38a9a706ca6f632e07d98.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/ba184e02e0bac263dcf7441dd145e51eed9dcb15.png"
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/d045ed1ec007df6a4cc76a08db7ac94f6e13b0c1.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/1d919311af903d8f70b507de81174c060b8f389a.png"
         }
       ]
     }
