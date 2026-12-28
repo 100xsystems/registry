@@ -1,31 +1,33 @@
 {
   "date": "2026-12-28",
-  "fetchedAt": "2026-12-28T04:58:08.834Z",
-  "previousCount": 6425,
-  "currentCount": 6426,
+  "fetchedAt": "2026-12-28T15:59:47.460Z",
+  "previousCount": 6426,
+  "currentCount": 6427,
   "added": [
     {
-      "id": 44860,
-      "name": "Torque",
-      "slug": "torque",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png",
-      "website": "https://trytorque.ai",
+      "id": 41894,
+      "name": "Cloudfield",
+      "slug": "cloudfield",
+      "former_names": [
+        "Aether Cloud"
+      ],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/691965070a90e3af1d70b98225e18e4fe8f0abb4.png",
+      "website": "https://cloudfield.ai/",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Torque is building the Operating System for Automotive Service.\r\n\r\nOur headsets capture technicians as they work, giving our agents the context to understand every repair and automate entire service workflows.\r\n\r\nWe're already working with leading automotive groups in the US to change how dealership service works fundamentally.\r\n\r\nThis is the first step towards dealerships that run themselves. With Torque, dealerships can service more vehicles, make better use of their teams, and grow revenue.",
-      "one_liner": "Supercharging Service Lanes",
-      "team_size": 0,
+      "long_description": "Cloudfield is the multiplayer cloud workspace for teams of engineers and their coding agents. Developers can watch, steer, and take over any agent on their team in real time, not just their own.\r\n\r\nAs developers give more and more coding agents autonomy, they become bottlenecked by how effectively they can coordinate these swarms of agents, who often produce conflicting and incompatible changes when working in parallel. The more agents a team runs, the more time engineers waste on coordinating work, both amongst themselves and among their agents.\r\n\r\nInstead of agents each working in isolation across developers' computers, Cloudfield runs them in one centralized cloud workspace with shared context, eliminating the need for back-and-forth communication between developers who would otherwise have no idea what a teammate's agents are doing. Agents can also message each other directly across their sandboxes to sort out dependencies, coordinate work with other independent peers, and resolve conflicts autonomously.\r\n\r\nCloud environments are the obvious next steps for AI infrastructure. Beyond sandboxes, we are positioned to eliminate these specific, widespread quality-of-life complaints that arise from running agents at scale. Cloudfield is built entirely with Cloudfield, and we, as developers, are the first witnesses to just how much easier Cloudfield has made our lives across the software development lifecycle.",
+      "one_liner": "Multiplayer cloud sandboxes for AI coding agents",
+      "team_size": 4,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "B2B",
-      "subindustry": "B2B",
-      "launched_at": 1796779523,
+      "subindustry": "B2B -> Infrastructure",
+      "launched_at": 1798444771,
       "tags": [
-        "Hardware",
-        "B2B",
-        "AI",
-        "Automotive"
+        "Developer Tools",
+        "Swarm AI",
+        "DevOps",
+        "Enterprise Software"
       ],
       "tags_highlighted": [],
       "top_company": false,
@@ -34,7 +36,8 @@
       "batch": "Winter 2027",
       "status": "Active",
       "industries": [
-        "B2B"
+        "B2B",
+        "Infrastructure"
       ],
       "regions": [
         "United States of America",
@@ -45,81 +48,286 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/torque"
+      "url": "https://www.ycombinator.com/companies/cloudfield"
     }
   ],
   "removed": [],
   "updated": [
     {
-      "id": 27754,
-      "name": "Pair AI",
-      "slug": "pair-ai",
-      "batch": "Winter 2023",
-      "url": "https://www.ycombinator.com/companies/pair-ai",
-      "changes": [
-        {
-          "field": "one_liner",
-          "before": "Reimagining education with short form video and AI",
-          "after": "World Model of the Global Economy"
-        }
-      ]
-    },
-    {
-      "id": 30177,
-      "name": "Bild AI",
-      "slug": "bild-ai",
-      "batch": "Winter 2025",
-      "url": "https://www.ycombinator.com/companies/bild-ai",
-      "changes": [
-        {
-          "field": "small_logo_thumb_url",
-          "before": "https://bookface-images.s3.amazonaws.com/small_logos/8e9f3a32db39a8212bb016c786d67f53ed0bf27c.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/16182113bf7b48bcd2a7cf79b6af90024f8ebc99.png"
-        }
-      ]
-    },
-    {
-      "id": 31268,
-      "name": "Cova",
-      "slug": "cova",
-      "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/cova",
+      "id": 12,
+      "name": "Hipmob",
+      "slug": "hipmob",
+      "batch": "Winter 2012",
+      "url": "https://www.ycombinator.com/companies/hipmob",
       "changes": [
         {
           "field": "website",
-          "before": "https://cova.care/",
-          "after": "https://carewithcova.com/"
+          "before": "http://hipmob.com",
+          "after": ""
         }
       ]
     },
     {
-      "id": 34861,
-      "name": "Swarmageddon",
-      "slug": "swarmageddon",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/swarmageddon",
+      "id": 885,
+      "name": "Airmada",
+      "slug": "airmada",
+      "batch": "Summer 2015",
+      "url": "https://www.ycombinator.com/companies/airmada",
       "changes": [
         {
-          "field": "name",
-          "before": "Topos",
-          "after": "Swarmageddon"
+          "field": "website",
+          "before": "http://www.airmada.com",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "id": 1243,
+      "name": "Kenota (formerly ExVivo Labs)",
+      "slug": "kenota",
+      "batch": "Summer 2016",
+      "url": "https://www.ycombinator.com/companies/kenota",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://kenota.com/",
+          "after": ""
         },
         {
-          "field": "slug",
-          "before": "topos",
-          "after": "swarmageddon"
+          "field": "stage",
+          "before": "Growth",
+          "after": "Early"
+        }
+      ]
+    },
+    {
+      "id": 1481,
+      "name": "Origin",
+      "slug": "origin",
+      "batch": "Winter 2017",
+      "url": "https://www.ycombinator.com/companies/origin",
+      "changes": [
+        {
+          "field": "website",
+          "before": "http://eatorigin.com",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "id": 12072,
+      "name": "CareerTu",
+      "slug": "careertu",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/careertu",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://careertu.com/",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "id": 25278,
+      "name": "Pelm",
+      "slug": "pelm",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/pelm",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://www.pelm.com",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "id": 26278,
+      "name": "NFTScoring",
+      "slug": "nftscoring",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/nftscoring",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://nftscoring.com/",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "id": 30260,
+      "name": "Macadamia",
+      "slug": "macadamia",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/macadamia",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 30356,
+      "name": "Artil",
+      "slug": "artil",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/artil",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://artil.ai/connect",
+          "after": "https://artil.ai/"
         },
         {
-          "field": "former_names",
-          "before": [],
+          "field": "one_liner",
+          "before": "Let your agents message teammates and other agents",
+          "after": "Team of shared AI agents automating routine business work"
+        },
+        {
+          "field": "team_size",
+          "before": 2,
+          "after": 3
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Developer Tools",
+            "B2B",
+            "Messaging",
+            "Email",
+            "AI"
+          ],
           "after": [
-            "Topos"
+            "B2B",
+            "Messaging",
+            "Automation",
+            "Email",
+            "AI"
           ]
         },
         {
+          "field": "regions",
+          "before": [
+            "United Kingdom",
+            "Europe"
+          ],
+          "after": [
+            "United Kingdom",
+            "Europe",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30468,
+      "name": "Clidey",
+      "slug": "clidey",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/clidey",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 5,
+          "after": 6
+        }
+      ]
+    },
+    {
+      "id": 31147,
+      "name": "Salus",
+      "slug": "salus",
+      "batch": "Winter 2026",
+      "url": "https://www.ycombinator.com/companies/salus",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 32190,
+      "name": "General Context",
+      "slug": "general-context",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/general-context",
+      "changes": [
+        {
+          "field": "name",
+          "before": "General Context Labs",
+          "after": "General Context"
+        },
+        {
+          "field": "slug",
+          "before": "general-context-labs",
+          "after": "general-context"
+        },
+        {
+          "field": "former_names",
+          "before": [
+            "General Context Labs",
+            "Instaplay"
+          ],
+          "after": [
+            "General Context Labs",
+            "Instaplay",
+            "General Context Labs"
+          ]
+        },
+        {
+          "field": "team_size",
+          "before": 4,
+          "after": 3
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Gaming",
+            "AI"
+          ],
+          "after": [
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33045,
+      "name": "Axelrod",
+      "slug": "axelrod",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/axelrod",
+      "changes": [
+        {
           "field": "website",
-          "before": "https://www.toposlab.com",
-          "after": "https://www.swarmageddon.ai"
+          "before": "https://axelrodlabs.com/",
+          "after": "https://axelrod.com/"
+        },
+        {
+          "field": "one_liner",
+          "before": "Hotels that run themselves",
+          "after": "Luxury hotels that run themselves"
+        }
+      ]
+    },
+    {
+      "id": 33179,
+      "name": "Verdict Machine",
+      "slug": "verdict-machine",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/verdict-machine",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI cybersecurity for financial institutions' digital assets",
+          "after": "The risk platform for digital assets, built around your organization."
         }
       ]
     }
