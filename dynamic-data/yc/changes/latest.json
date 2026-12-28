@@ -1,22 +1,125 @@
 {
-  "date": "2026-12-27",
-  "fetchedAt": "2026-12-27T21:45:00.709Z",
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-28T04:58:08.834Z",
   "previousCount": 6425,
-  "currentCount": 6425,
-  "added": [],
+  "currentCount": 6426,
+  "added": [
+    {
+      "id": 44860,
+      "name": "Torque",
+      "slug": "torque",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png",
+      "website": "https://trytorque.ai",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Torque is building the Operating System for Automotive Service.\r\n\r\nOur headsets capture technicians as they work, giving our agents the context to understand every repair and automate entire service workflows.\r\n\r\nWe're already working with leading automotive groups in the US to change how dealership service works fundamentally.\r\n\r\nThis is the first step towards dealerships that run themselves. With Torque, dealerships can service more vehicles, make better use of their teams, and grow revenue.",
+      "one_liner": "Supercharging Service Lanes",
+      "team_size": 0,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "B2B",
+      "subindustry": "B2B",
+      "launched_at": 1796779523,
+      "tags": [
+        "Hardware",
+        "B2B",
+        "AI",
+        "Automotive"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2027",
+      "status": "Active",
+      "industries": [
+        "B2B"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/torque"
+    }
+  ],
   "removed": [],
   "updated": [
     {
-      "id": 25573,
-      "name": "Zorba",
-      "slug": "zorba",
-      "batch": "Winter 2022",
-      "url": "https://www.ycombinator.com/companies/zorba",
+      "id": 27754,
+      "name": "Pair AI",
+      "slug": "pair-ai",
+      "batch": "Winter 2023",
+      "url": "https://www.ycombinator.com/companies/pair-ai",
       "changes": [
         {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "field": "one_liner",
+          "before": "Reimagining education with short form video and AI",
+          "after": "World Model of the Global Economy"
+        }
+      ]
+    },
+    {
+      "id": 30177,
+      "name": "Bild AI",
+      "slug": "bild-ai",
+      "batch": "Winter 2025",
+      "url": "https://www.ycombinator.com/companies/bild-ai",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/8e9f3a32db39a8212bb016c786d67f53ed0bf27c.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/16182113bf7b48bcd2a7cf79b6af90024f8ebc99.png"
+        }
+      ]
+    },
+    {
+      "id": 31268,
+      "name": "Cova",
+      "slug": "cova",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/cova",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://cova.care/",
+          "after": "https://carewithcova.com/"
+        }
+      ]
+    },
+    {
+      "id": 34861,
+      "name": "Swarmageddon",
+      "slug": "swarmageddon",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/swarmageddon",
+      "changes": [
+        {
+          "field": "name",
+          "before": "Topos",
+          "after": "Swarmageddon"
+        },
+        {
+          "field": "slug",
+          "before": "topos",
+          "after": "swarmageddon"
+        },
+        {
+          "field": "former_names",
+          "before": [],
+          "after": [
+            "Topos"
+          ]
+        },
+        {
+          "field": "website",
+          "before": "https://www.toposlab.com",
+          "after": "https://www.swarmageddon.ai"
         }
       ]
     }
