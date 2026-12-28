@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-09-08T20:32:51.762Z",
+  "updatedAt": "2026-12-28T22:00:10.851Z",
   "items": [
     {
       "guid": "postmark::https://postmarkapp.com/blog/the-postmark-mcp-server-one-year-later-from-4-tools-to-24",
@@ -95,7 +95,15 @@
       "summary": "Good security is layered and each layer does a job the others can't. Scoping a token to a Server limits what it reaches. Rotating a token limits how long it lasts. Neither can say anything about where a request came from.\nWe've been hard at work to ship a new layer of protection that can.\nIP…",
       "author": "Dan DiGangi",
       "publishedAt": "2026-09-08T17:37:00.000Z"
+    },
+    {
+      "guid": "postmark::https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai",
+      "title": "Debug email with webhooks and AI",
+      "link": "https://postmarkapp.com/blog/debug-email-with-webhooks-and-ai",
+      "summary": "Your app likely relies on email for account notifications, reminders, receipts, marketing, and even authentication. Sometimes seconds matter. Yet email is often a background player, silently doing its job. Until it doesn't.\nWould you hear about it? A 200 OK from your email API only means it…",
+      "author": "Postmark team",
+      "publishedAt": "2026-12-28T19:12:00.000Z"
     }
   ],
-  "totalIndexed": 11
+  "totalIndexed": 12
 }

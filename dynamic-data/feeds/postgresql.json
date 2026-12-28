@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-28T15:59:31.597Z",
+  "updatedAt": "2026-12-28T22:00:02.456Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -4969,7 +4969,39 @@
       "summary": "What this covers: why a PostgreSQL query waiting on ClientWrite keeps running even after statement_timeout, pg_cancel_backend(), and transaction_timeout, what does end it, and a Docker test that shows it.\nWe set statement_timeout to five minutes so that no query can run longer than that. Then…",
       "author": null,
       "publishedAt": "2026-12-28T15:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9JV",
+      "title": "Devrim GÜNDÜZ: SLES 16.1 and OpenSuSE Leap 16.1 packages are now available",
+      "link": "https://postgr.es/p/9JV",
+      "summary": "Added SLES 16.1 and LEAP 16.1 support to PostgreSQL RPM repository:\n\n\nhttps://zypp.postgresql.org/news/sles-16.1-leap-16.1-packages-available/\n\n\nPlease see https://zypp.postgresql.org for installation instructions.\n\n\nEnjoy!",
+      "author": null,
+      "publishedAt": "2026-12-28T20:07:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9JU",
+      "title": "Jobin Augustine: Logical Failover Slots for Subscriptions a PostgreSQL-Part1-Built-in Features",
+      "link": "https://postgr.es/p/9JU",
+      "summary": "Part 1 — PostgreSQL Built-in Features  (this post)\nPart 2 — PostgreSQL cluster managed by Patroni 4.1.5 (latest stable)\nPart 3 — PostgreSQL cluster managed by Patroni 5.0+ with \n\t\t\tmanage_synchronized_standby_slots\nIntroduction\nLogical replication is everywhere today: subscriptions between…",
+      "author": null,
+      "publishedAt": "2026-12-28T15:16:45.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9JW",
+      "title": "Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci",
+      "link": "https://postgr.es/p/9JW",
+      "summary": "An invoice arrives twice. The application tries to insert it twice. Oracle\nrejects the second insert, and the application recognizes ORA-00001 and\nshows the invoice it already has.\nIn the lab, PostgreSQL behind a SQL proxy rejected the duplicate too. The\nPython driver raised the same exception and…",
+      "author": null,
+      "publishedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9JX",
+      "title": "Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst",
+      "link": "https://postgr.es/p/9JX",
+      "summary": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20\nproduction servers with a standby each, the calculator comes close:\n$701,940.94. The harder question is whether every application needs a\nserver that large.\nTo see why, start with a smaller example from Azure Catalyst. Five Oracle…",
+      "author": null,
+      "publishedAt": "2026-12-28T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 620
+  "totalIndexed": 624
 }

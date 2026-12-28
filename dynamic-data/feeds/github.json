@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-22T18:48:00.105Z",
+  "updatedAt": "2026-12-28T22:00:13.850Z",
   "items": [
     {
       "guid": "github::https://github.blog/engineering/the-cost-of-saying-yes-has-changed/",
@@ -263,7 +263,15 @@
       "summary": "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.\nA curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster…",
       "author": "Tobias Tschuemperlin",
       "publishedAt": "2026-12-22T16:00:00.000Z"
+    },
+    {
+      "guid": "github::https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed…",
+      "author": "Fabian Aguilar Gomez",
+      "publishedAt": "2026-12-28T16:00:00.000Z"
     }
   ],
-  "totalIndexed": 32
+  "totalIndexed": 33
 }
