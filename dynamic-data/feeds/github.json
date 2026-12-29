@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-28T22:00:13.850Z",
+  "updatedAt": "2026-12-29T19:39:15.493Z",
   "items": [
     {
       "guid": "github::https://github.blog/engineering/the-cost-of-saying-yes-has-changed/",
@@ -271,7 +271,15 @@
       "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed…",
       "author": "Fabian Aguilar Gomez",
       "publishedAt": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "guid": "github::https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "summary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit…",
+      "author": "Pamela Fox",
+      "publishedAt": "2026-12-29T16:00:00.000Z"
     }
   ],
-  "totalIndexed": 33
+  "totalIndexed": 34
 }

@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-29T14:47:47.723Z",
+  "updatedAt": "2026-12-29T19:39:03.995Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -5041,7 +5041,15 @@
       "summary": "Secure your PostgreSQL database: pgCurfew is free and open source, reads the PostgreSQL and PgBouncer logs, and blocks an IP address after 6 failed logins.",
       "author": null,
       "publishedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9K1",
+      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text",
+      "link": "https://postgr.es/p/9K1",
+      "summary": "On 3rd of July 2026, Fujii Masao committed patch: Add log_statement_max_length GUC to limit logged statement text   Very large statements can make server logs grow unexpectedly. This is particularly painful when applications accidentally or intentionally send huge literal values and statement…",
+      "author": null,
+      "publishedAt": "2026-12-29T18:43:57.000Z"
     }
   ],
-  "totalIndexed": 629
+  "totalIndexed": 630
 }
