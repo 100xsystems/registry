@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T22:00:19.408Z",
-  "count": 6428,
+  "fetchedAt": "2026-12-29T01:24:06.346Z",
+  "count": 6429,
   "companies": [
     {
       "id": 47070,
@@ -20,7 +20,7 @@
       "highlight_women": false,
       "industry": "Healthcare",
       "subindustry": "Healthcare -> Industrial Bio",
-      "launched_at": 1797625975,
+      "launched_at": 1798494551,
       "tags": [
         "Hardware",
         "Neurotechnology",
@@ -5422,6 +5422,51 @@
       "app_answers": null,
       "question_answers": false,
       "url": "https://www.ycombinator.com/companies/shire-intelligence"
+    },
+    {
+      "id": 36312,
+      "name": "Hexera",
+      "slug": "hexera",
+      "former_names": [],
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/93de6e40ecc901b622b1d44dd6e99cbd59e5b32a.png",
+      "website": "https://hexera.ai",
+      "all_locations": "San Francisco, CA, USA",
+      "long_description": "Hexera is the autonomous meshing engineer: industry CAD in, solver-ready mesh out, in hours, not days.",
+      "one_liner": "Automating your simulation preprocessing workflow",
+      "team_size": 4,
+      "highlight_black": false,
+      "highlight_latinx": false,
+      "highlight_women": false,
+      "industry": "B2B",
+      "subindustry": "B2B -> Engineering, Product and Design",
+      "launched_at": 1798505811,
+      "tags": [
+        "Hard Tech",
+        "Workflow Automation",
+        "Aerospace",
+        "AI",
+        "Automotive"
+      ],
+      "tags_highlighted": [],
+      "top_company": false,
+      "isHiring": false,
+      "nonprofit": false,
+      "batch": "Winter 2027",
+      "status": "Active",
+      "industries": [
+        "B2B",
+        "Engineering, Product and Design"
+      ],
+      "regions": [
+        "United States of America",
+        "America / Canada"
+      ],
+      "stage": "Early",
+      "app_video_public": false,
+      "demo_day_video_public": false,
+      "app_answers": null,
+      "question_answers": false,
+      "url": "https://www.ycombinator.com/companies/hexera"
     },
     {
       "id": 36279,
@@ -17313,7 +17358,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": false,
+      "isHiring": true,
       "nonprofit": false,
       "batch": "Summer 2026",
       "status": "Active",
@@ -45242,30 +45287,28 @@
     },
     {
       "id": 30774,
-      "name": "CLODO",
-      "slug": "clodo",
+      "name": "Primary",
+      "slug": "primary",
       "former_names": [
         "Disclodocs",
-        "Clodo"
+        "Clodo",
+        "CLODO"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f11e383f1603855e0c14f84e4d86a8e59ed719ed.png",
-      "website": "https://clodo.ai",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/403bf8a5e2e3b66f4730c39ffa3ef83fb53ab9ea.png",
+      "website": "https://primarymade.com",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Clodo is the planet's best people discovery. Used in GTM, Recruiting, Marketing, and Ops at AI Natives, B2Bs, and Fortune 500s in SaaS, Manufacturing/Industrials, BioTech, Healthcare, Fintech, Compliance, and more",
-      "one_liner": "Planet-scale people discovery.",
+      "long_description": "Primary is Manufacturing superintelligence. ",
+      "one_liner": "Manufacturing superintelligence.",
       "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
-      "industry": "B2B",
-      "subindustry": "B2B -> Sales",
+      "industry": "Industrials",
+      "subindustry": "Industrials -> Manufacturing and Robotics",
       "launched_at": 1754475903,
       "tags": [
-        "B2B",
-        "Recruiting",
-        "Sales",
-        "AI",
-        "AI Assistant"
+        "Manufacturing",
+        "AI"
       ],
       "tags_highlighted": [],
       "top_company": false,
@@ -45274,8 +45317,8 @@
       "batch": "Summer 2025",
       "status": "Active",
       "industries": [
-        "B2B",
-        "Sales"
+        "Industrials",
+        "Manufacturing and Robotics"
       ],
       "regions": [
         "United States of America",
@@ -45286,7 +45329,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/clodo"
+      "url": "https://www.ycombinator.com/companies/primary"
     },
     {
       "id": 30772,
@@ -50840,14 +50883,19 @@
       "all_locations": "San Francisco, CA, USA",
       "long_description": "Shor is international payroll, built for founders. Hire your first international employee or contractor at startup speed. Set up on one call, run payroll the same week.\r\n\r\nPay contractors and employ full-time team members through Shor's EOR across the world. Localized contracts, automatic compliance, and same-day local-currency payouts at a flat FX margin. No setup fees, no lock-ins.\r\n\r\nBacked by Polychain Capital, Founders Capital, and Goodwater, among others.",
       "one_liner": "International payroll, built for founders",
-      "team_size": 4,
+      "team_size": 5,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
       "industry": "Fintech",
       "subindustry": "Fintech -> Payments",
       "launched_at": 1753916245,
-      "tags": [],
+      "tags": [
+        "Fintech",
+        "Finance",
+        "Payroll",
+        "Neobank"
+      ],
       "tags_highlighted": [],
       "top_company": false,
       "isHiring": false,
@@ -102250,18 +102298,19 @@
     },
     {
       "id": 28744,
-      "name": "Docket",
-      "slug": "docket-2",
+      "name": "Reworkd",
+      "slug": "reworkd",
       "former_names": [
         "Reworkd",
         "Reworkd AI",
-        "Reworkd"
+        "Reworkd",
+        "Docket"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
-      "website": "",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/6d2088665966fc5c18cfe466cd76dcadb1431546.png",
+      "website": "https://www.reworkd.ai/",
       "all_locations": "San Francisco, CA, USA",
       "long_description": "",
-      "one_liner": "",
+      "one_liner": "Simplifying web data extraction at scale. ",
       "team_size": 1,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -102275,7 +102324,7 @@
       ],
       "tags_highlighted": [],
       "top_company": false,
-      "isHiring": true,
+      "isHiring": false,
       "nonprofit": false,
       "batch": "Summer 2023",
       "status": "Active",
@@ -102291,7 +102340,7 @@
       "demo_day_video_public": false,
       "app_answers": null,
       "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/docket-2"
+      "url": "https://www.ycombinator.com/companies/reworkd"
     },
     {
       "id": 28743,
@@ -113899,7 +113948,7 @@
       "website": "https://www.magicpatterns.com/",
       "all_locations": "San Francisco, CA, USA",
       "long_description": "Build the right thing for your customers. Connect your agents and codebase. Plan, explore, and prototype with your team.",
-      "one_liner": "The design layer of your software facotry. ",
+      "one_liner": "AI prototyping tool",
       "team_size": 10,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -119995,7 +120044,7 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/446e9f4bf87776b8fa9dfd70c551f35885fd6463.png",
       "website": "https://alphawatch.ai",
       "all_locations": "San Francisco, CA, USA; Remote",
-      "long_description": "Enrich leads, automate sourcing, monitor competitors, and power your product with structured data from sources across the web.",
+      "long_description": "We collect data for model builders.",
       "one_liner": "Data Layer for Modern Builders",
       "team_size": 3,
       "highlight_black": false,
