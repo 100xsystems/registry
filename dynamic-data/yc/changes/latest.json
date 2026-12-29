@@ -1,28 +1,141 @@
 {
   "date": "2026-12-29",
-  "fetchedAt": "2026-12-29T06:05:02.424Z",
+  "fetchedAt": "2026-12-29T14:48:00.535Z",
   "previousCount": 6429,
   "currentCount": 6429,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 30986,
-      "name": "The Hog",
-      "slug": "the-hog",
-      "batch": "Fall 2025",
-      "url": "https://www.ycombinator.com/companies/the-hog",
+      "id": 1243,
+      "name": "Kenota (formerly ExVivo Labs)",
+      "slug": "kenota",
+      "batch": "Summer 2016",
+      "url": "https://www.ycombinator.com/companies/kenota",
       "changes": [
         {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 24390,
+      "name": "GetDot",
+      "slug": "getdot",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/getdot",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 25634,
+      "name": "IOMETE",
+      "slug": "iomete",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/iomete",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 26277,
+      "name": "Forevr",
+      "slug": "forevr",
+      "batch": "Winter 2022",
+      "url": "https://www.ycombinator.com/companies/forevr",
+      "changes": [
+        {
+          "field": "name",
+          "before": "CrediBook",
+          "after": "Forevr"
+        },
+        {
+          "field": "slug",
+          "before": "credibook",
+          "after": "forevr"
+        },
+        {
           "field": "former_names",
+          "before": [],
+          "after": [
+            "CrediBook"
+          ]
+        },
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/eb805ecba168243d2e3eea815c494ceb319e9267.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/268643585e91158047bfdf48696c382bf72e4ff1.png"
+        },
+        {
+          "field": "website",
+          "before": "https://credibook.com/",
+          "after": "https://www.forevrtime.com/"
+        },
+        {
+          "field": "one_liner",
+          "before": "Faire for Indonesia",
+          "after": "AI-assisted wedding planner for couples in Indonesia"
+        },
+        {
+          "field": "team_size",
+          "before": 53,
+          "after": 20
+        },
+        {
+          "field": "industry",
+          "before": "B2B",
+          "after": "Consumer"
+        },
+        {
+          "field": "subindustry",
+          "before": "B2B -> Retail",
+          "after": "Consumer"
+        },
+        {
+          "field": "tags",
           "before": [
-            "TheHog"
+            "B2B",
+            "E-commerce"
           ],
           "after": [
-            "TheHog",
-            "The Hog",
-            "HonestBot"
+            "Consumer",
+            "AI"
           ]
+        },
+        {
+          "field": "industries",
+          "before": [
+            "B2B",
+            "Retail"
+          ],
+          "after": [
+            "Consumer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/124fbe0bdb27520033252a99ae29e49ab9910571.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b4b5e86be0cbbe6fd31d16f9ca5b932c2d12ae5f.png"
         }
       ]
     }

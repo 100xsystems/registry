@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-28T15:59:32.432Z",
+  "updatedAt": "2026-12-29T14:47:47.413Z",
   "items": [
     {
       "guid": "amit-merchant::https://www.amitmerchant.com/webmcp-in-chrome-101/",
@@ -263,7 +263,15 @@
       "summary": "If you’ve worked with PHP for a while, chances are you’ve debugged something by dumping a variable and stopping the execution.\nSomething like this:\n\ndd($user);\n\n\nIt’s quick, requires no setup, and tells you exactly what a variable contains at that point in the code. Laravel developers have dd(),…",
       "author": "Amit Merchant",
       "publishedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "guid": "amit-merchant::https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/",
+      "title": "A New HTTP Method for the Queries GET Couldn’t Handle",
+      "link": "https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/",
+      "summary": "We’ve all probably built an API endpoint that accepts a bunch of filters through query parameters.\nSomething like this:\n\nGET /products?category=books&sort=price&min_price=100&max_price=500 HTTP/1.1\n\n\nThis works fine until the search gets a little more complicated. Maybe you need nested filters,…",
+      "author": "Amit Merchant",
+      "publishedAt": "2026-12-29T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 32
+  "totalIndexed": 33
 }

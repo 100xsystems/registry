@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-29T06:04:45.639Z",
+  "updatedAt": "2026-12-29T14:47:47.723Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -5009,7 +5009,39 @@
       "summary": "Performance fixes and improvements to DBT-5\nI've gotten behind on the blogging and updates.  I'm going to try to catch up over the next few weeks.  Aside from that, one of the things that added to the delays was a number of fixes and improvements to the test kit.  I'll summarize those here.\nAs I…",
       "author": null,
       "publishedAt": "2026-12-29T05:35:52.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9J_",
+      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Allow logical replication conflicts to be logged to a table",
+      "link": "https://postgr.es/p/9J_",
+      "summary": "This one actually came in three commits, so let's go through all of them. On 2nd of July 2026, Amit Kapila committed patch: Allow logical replication conflicts to be logged to a table.   Until now, logical replication conflicts were only written as plain text to the server log, which is hard to…",
+      "author": null,
+      "publishedAt": "2026-12-29T12:11:21.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9K0",
+      "title": "Pavlo Golub: Postgres 20 adds IMPLIES, and you don’t need it [VIDEO]",
+      "link": "https://postgr.es/p/9K0",
+      "summary": "Postgres 20 adds a new logical operator: IMPLIES. Strictly speaking you don’t need it, since NOT and OR already say the same thing. But look what it does to a CHECK constraint. 🙂\n In the video I write the same rule four ways and check where they disagree on NULL. Then I show why chaining IMPLIES…",
+      "author": null,
+      "publishedAt": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9JZ",
+      "title": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, in numbers",
+      "link": "https://postgr.es/p/9JZ",
+      "summary": "The year is almost over, so I looked at the git history of the three repositories behind the PostgreSQL RPMs: pgrpms (the spec files), and the yum.postgresql.org and zypp.postgresql.org websites. I intentionally ignored pgweb git repo for very funny reason (I used to break .org website, but…",
+      "author": null,
+      "publishedAt": "2026-12-29T06:20:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9J-",
+      "title": "Dinesh Kumar: Secure PostgreSQL against brute-force attacks with pgCurfew",
+      "link": "https://postgr.es/p/9J-",
+      "summary": "Secure your PostgreSQL database: pgCurfew is free and open source, reads the PostgreSQL and PgBouncer logs, and blocks an IP address after 6 failed logins.",
+      "author": null,
+      "publishedAt": "2026-12-29T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 625
+  "totalIndexed": 629
 }
