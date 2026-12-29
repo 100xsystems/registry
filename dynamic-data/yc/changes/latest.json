@@ -1,37 +1,46 @@
 {
   "date": "2026-12-29",
-  "fetchedAt": "2026-12-29T19:39:20.100Z",
+  "fetchedAt": "2026-12-29T22:58:06.202Z",
   "previousCount": 6429,
   "currentCount": 6429,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 29735,
-      "name": "FINNY AI",
-      "slug": "finny-ai",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/finny-ai",
+      "id": 12040,
+      "name": "Superorder",
+      "slug": "superorder",
+      "batch": "Summer 2019",
+      "url": "https://www.ycombinator.com/companies/superorder",
       "changes": [
         {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
         }
       ]
     },
     {
-      "id": 29792,
-      "name": "Sonatoria",
-      "slug": "sonatoria",
-      "batch": "Summer 2024",
-      "url": "https://www.ycombinator.com/companies/sonatoria",
+      "id": 24529,
+      "name": "The Breakaway",
+      "slug": "the-breakaway",
+      "batch": "Summer 2021",
+      "url": "https://www.ycombinator.com/companies/the-breakaway",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
-        },
+          "field": "status",
+          "before": "Active",
+          "after": "Acquired"
+        }
+      ]
+    },
+    {
+      "id": 29745,
+      "name": "Sharpe",
+      "slug": "sharpe",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/sharpe",
+      "changes": [
         {
           "field": "status",
           "before": "Active",
@@ -40,58 +49,30 @@
       ]
     },
     {
-      "id": 30637,
-      "name": "Intelligence",
-      "slug": "intelligence",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/intelligence",
-      "changes": [
-        {
-          "field": "stage",
-          "before": "Growth",
-          "after": "Early"
-        }
-      ]
-    },
-    {
-      "id": 30696,
-      "name": "GhostEye",
-      "slug": "ghosteye",
-      "batch": "Summer 2025",
-      "url": "https://www.ycombinator.com/companies/ghosteye",
-      "changes": [
-        {
-          "field": "website",
-          "before": "https://ghosteye.ai",
-          "after": "https://ghosteye.com"
-        }
-      ]
-    },
-    {
-      "id": 31181,
-      "name": "Synthetic Sciences",
-      "slug": "synthetic-sciences",
+      "id": 31214,
+      "name": "Pocket",
+      "slug": "pocket",
       "batch": "Winter 2026",
-      "url": "https://www.ycombinator.com/companies/synthetic-sciences",
+      "url": "https://www.ycombinator.com/companies/pocket",
       "changes": [
         {
-          "field": "team_size",
-          "before": 4,
-          "after": 8
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/e7b4a695b429eabb8374b32ddca5ea66043822a7.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/561ccc50382f35faf34c917fe776f46105f6702b.png"
         }
       ]
     },
     {
-      "id": 35261,
-      "name": "Asakana",
-      "slug": "asakana",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/asakana",
+      "id": 31414,
+      "name": "Dreach",
+      "slug": "dreach",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/dreach",
       "changes": [
         {
-          "field": "isHiring",
-          "before": false,
-          "after": true
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png"
         }
       ]
     }

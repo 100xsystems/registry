@@ -4,32 +4,27 @@
 - Current total: 6429
 - Added: 0
 - Removed: 0
-- Updated: 6
+- Updated: 5
 
 
 ## Updated Companies
 
-### [FINNY AI](https://www.ycombinator.com/companies/finny-ai)
+### [Superorder](https://www.ycombinator.com/companies/superorder)
 
-- `stage`: Growth → Early
+- `status`: Active → Acquired
 
-### [Sonatoria](https://www.ycombinator.com/companies/sonatoria)
+### [The Breakaway](https://www.ycombinator.com/companies/the-breakaway)
 
-- `isHiring`: true → false
+- `status`: Active → Acquired
+
+### [Sharpe](https://www.ycombinator.com/companies/sharpe)
+
 - `status`: Active → Inactive
 
-### [Intelligence](https://www.ycombinator.com/companies/intelligence)
+### [Pocket](https://www.ycombinator.com/companies/pocket)
 
-- `stage`: Growth → Early
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/e7b4a695b429eabb8374b32ddca5ea66043822a7.png → https://bookface-images.s3.amazonaws.com/small_logos/561ccc50382f35faf34c917fe776f46105f6702b.png
 
-### [GhostEye](https://www.ycombinator.com/companies/ghosteye)
+### [Dreach](https://www.ycombinator.com/companies/dreach)
 
-- `website`: https://ghosteye.ai → https://ghosteye.com
-
-### [Synthetic Sciences](https://www.ycombinator.com/companies/synthetic-sciences)
-
-- `team_size`: 4 → 8
-
-### [Asakana](https://www.ycombinator.com/companies/asakana)
-
-- `isHiring`: false → true
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png → https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png
