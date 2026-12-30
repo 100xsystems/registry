@@ -8,7 +8,7 @@
     "architecture",
     "aws"
   ],
-  "updatedAt": "2026-12-24T05:02:57.775Z",
+  "updatedAt": "2026-12-30T19:05:00.612Z",
   "items": [
     {
       "guid": "79195fa586925a9b62c134acc83bb06b7b67a778",
@@ -633,7 +633,31 @@
       "summary": "Build one CDK or Terraform codebase and one pipeline that deploy the same workload to AWS Regions and to the AWS European Sovereign Cloud. This post covers four principles for partition-aware infrastructure as code and introduces esc-preflight, an open source CLI that scans your templates, CDK…",
       "author": "Jonas Bürkel",
       "publishedAt": "2026-12-23T21:49:43.000Z"
+    },
+    {
+      "guid": "649835d013afbed1210f2a79a19808d91d907756",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+      "summary": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing…",
+      "author": "Ishan Gaur",
+      "publishedAt": "2026-12-30T18:16:58.000Z"
+    },
+    {
+      "guid": "e7fcaa8301822cf25eb23fb27371a5832da29577",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+      "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.",
+      "author": "Ishan Gaur",
+      "publishedAt": "2026-12-30T18:16:43.000Z"
+    },
+    {
+      "guid": "d604d8d65e3e7713cbc4505326118626d60d4b75",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+      "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization…",
+      "author": "Ishan Gaur",
+      "publishedAt": "2026-12-30T18:16:26.000Z"
     }
   ],
-  "totalIndexed": 78
+  "totalIndexed": 81
 }

@@ -1,97 +1,41 @@
 # YC Company Changes for 2026-12-30
 
 - Previous total: 6429
-- Current total: 6429
-- Added: 0
+- Current total: 6430
+- Added: 1
 - Removed: 0
-- Updated: 20
+- Updated: 6
 
+
+## Added Companies
+
+- [Paradigm Machines](https://www.ycombinator.com/companies/paradigm-machines) (Winter 2027) — Foundation models of human instinct.
 
 ## Updated Companies
 
-### [Mino Games](https://www.ycombinator.com/companies/mino-games)
+### [Elevate](https://www.ycombinator.com/companies/elevate-2)
 
-- `regions`: United States of America,Canada,America / Canada → United States of America,Canada,America / Canada,America / Canada
+- `all_locations`: New York City, NY, USA → New York City, NY, USA; Remote
+- `one_liner`: Automated AI data integrations for roll-ups → The execution layer for services businesses
+- `team_size`: 10 → 12
+- `regions`: United States of America,America / Canada,Remote,Partly Remote → United States of America,America / Canada,Remote,Fully Remote
 
-### [Strikingly](https://www.ycombinator.com/companies/strikingly)
-
-- `all_locations`: Shanghai, Shanghai, China; Shanghai, China → Taipei, Taiwan; Shanghai, China
-- `regions`: China,East Asia,Remote,Partly Remote → Taiwan,China,East Asia,Remote,Partly Remote
-
-### [Easol](https://www.ycombinator.com/companies/easol)
-
-- `regions`: United Kingdom,Portugal,United States of America,Europe,America / Canada,Remote,Partly Remote → United Kingdom,Portugal,United States of America,Europe,Europe,America / Canada,Remote,Partly Remote
-
-### [In The Room](https://www.ycombinator.com/companies/in-the-room)
-
-- `all_locations`: Miami, FL, USA; Remote → Blythewood, SC, USA; Remote
-
-### [Yoneda Labs](https://www.ycombinator.com/companies/yoneda-labs)
-
-- `isHiring`: false → true
-
-### [FINNY AI](https://www.ycombinator.com/companies/finny-ai)
-
-- `stage`: Early → Growth
-
-### [Kaelio](https://www.ycombinator.com/companies/kaelio)
-
-- `all_locations`:  → San Francisco, CA, USA
-- `regions`: Unspecified → United States of America,America / Canada
-
-### [Klavis AI](https://www.ycombinator.com/companies/klavis-ai)
-
-- `team_size`: 5 → 6
-
-### [Wye Power](https://www.ycombinator.com/companies/wye-power)
-
-- `one_liner`: AI-Enabled Power Equipment Manufacturer → The Modern Power Equipment Supplier
-- `tags`: Hardware,Robotics,Supply Chain,Infrastructure,AI → Hardware,Supply Chain,Energy,Infrastructure,AI
-
-### [Intelligence](https://www.ycombinator.com/companies/intelligence)
-
-- `stage`: Early → Growth
-
-### [Bravi](https://www.ycombinator.com/companies/bravi)
+### [Moonset Health](https://www.ycombinator.com/companies/moonset-health)
 
 - `isHiring`: true → false
 
-### [microsandbox](https://www.ycombinator.com/companies/microsandbox)
+### [Ambral](https://www.ycombinator.com/companies/ambral)
 
-- `one_liner`: MicroVMs for AI agents on desktop, mobile, and our hosted cloud. → a computer for every AI agent, anywhere
+- `website`: https://www.ambral.com/ → https://measuredintelligence.ai/
 
-### [tday.com](https://www.ycombinator.com/companies/tdaycom)
+### [chrt](https://www.ycombinator.com/companies/chrt)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b4b5e86be0cbbe6fd31d16f9ca5b932c2d12ae5f.png → https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png
+- `one_liner`: chrt is a logistics platform for time-critical shipping → a platform for time-critical logistics operated by AI agents
 
-### [Rote](https://www.ycombinator.com/companies/rote)
+### [Prox](https://www.ycombinator.com/companies/prox)
 
-- `website`: https://tryrote.com/ → 
+- `one_liner`: Robotics deployment for critical industries. → We're building US-made actuators for robots.
 
-### [Callbook AI](https://www.ycombinator.com/companies/callbook-ai)
+### [Cova](https://www.ycombinator.com/companies/cova)
 
-- `all_locations`: San Francisco, CA, USA; Remote → Bogotá, Bogota, Colombia; Remote
-- `regions`: United States of America,America / Canada,Remote,Fully Remote → Colombia,Latin America,Remote,Fully Remote
-
-### [Hilstart](https://www.ycombinator.com/companies/hilstart)
-
-- `all_locations`: San Francisco, CA, USA → Auckland, New Zealand
-- `regions`: United States of America,America / Canada → New Zealand,Oceania
-
-### [Lamb Labs](https://www.ycombinator.com/companies/lamb-labs)
-
-- `all_locations`: San Francisco, CA, USA → London, England, United Kingdom
-- `regions`: United States of America,America / Canada → United Kingdom,Europe
-
-### [Skymerse](https://www.ycombinator.com/companies/skymerse)
-
-- `all_locations`: San Francisco, CA, USA → Warsaw, Masovian Voivodeship, Poland
-- `regions`: United States of America,America / Canada → Poland,Europe
-
-### [Perit.AI](https://www.ycombinator.com/companies/peritai)
-
-- `isHiring`: false → true
-
-### [Spine](https://www.ycombinator.com/companies/spine)
-
-- `all_locations`: San Francisco, CA, USA → Los Angeles, CA, USA
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/f5957b2978f1b449f3a1df378e82a5b36cad3c98.png → https://bookface-images.s3.amazonaws.com/small_logos/bb5a605eaf2d1a651a7e23d35802abc7834b3439.png
