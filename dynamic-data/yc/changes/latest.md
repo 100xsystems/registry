@@ -1,4 +1,4 @@
-# YC Company Changes for 2026-12-29
+# YC Company Changes for 2026-12-30
 
 - Previous total: 6429
 - Current total: 6429
@@ -9,22 +9,23 @@
 
 ## Updated Companies
 
-### [Superorder](https://www.ycombinator.com/companies/superorder)
+### [DataNitro](https://www.ycombinator.com/companies/datanitro)
 
-- `status`: Active → Acquired
+- `small_logo_thumb_url`: /company/thumb/missing.png → https://bookface-images.s3.amazonaws.com/small_logos/c5201311350410fce9dda0c7f63c95c8421858c5.png
 
-### [The Breakaway](https://www.ycombinator.com/companies/the-breakaway)
+### [microsandbox](https://www.ycombinator.com/companies/microsandbox)
 
-- `status`: Active → Acquired
+- `one_liner`: a computer for AI agents, wherever you need it. → MicroVMs for AI agents on desktop, mobile, and our hosted cloud.
+- `tags`: Developer Tools,Open Source,Infrastructure → Developer Tools,B2B,Open Source,Cloud Computing,Infrastructure
 
-### [Sharpe](https://www.ycombinator.com/companies/sharpe)
+### [Probe](https://www.ycombinator.com/companies/probe)
 
-- `status`: Active → Inactive
+- `one_liner`: The Research Platform for the Agentic Era → Agent-Native Experiment Tracker
 
-### [Pocket](https://www.ycombinator.com/companies/pocket)
+### [Gradon](https://www.ycombinator.com/companies/gradon)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/e7b4a695b429eabb8374b32ddca5ea66043822a7.png → https://bookface-images.s3.amazonaws.com/small_logos/561ccc50382f35faf34c917fe776f46105f6702b.png
+- `website`: https://heygradon.com/ → https://gradon.ai/
 
-### [Dreach](https://www.ycombinator.com/companies/dreach)
+### [Latent](https://www.ycombinator.com/companies/trylatent)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/8eec4067ada1ceb62324834a6da7831196618472.png → https://bookface-images.s3.amazonaws.com/small_logos/204bd26382d65720227c58c1ecb1d71ebadd2cbe.png
+- `isHiring`: false → true
