@@ -1,22 +1,231 @@
 {
   "date": "2026-12-30",
-  "fetchedAt": "2026-12-30T05:09:29.956Z",
+  "fetchedAt": "2026-12-30T13:55:39.826Z",
   "previousCount": 6429,
   "currentCount": 6429,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 411,
-      "name": "DataNitro",
-      "slug": "datanitro",
-      "batch": "Summer 2012",
-      "url": "https://www.ycombinator.com/companies/datanitro",
+      "id": 164,
+      "name": "Mino Games",
+      "slug": "mino-games",
+      "batch": "Winter 2011",
+      "url": "https://www.ycombinator.com/companies/mino-games",
       "changes": [
         {
-          "field": "small_logo_thumb_url",
-          "before": "/company/thumb/missing.png",
-          "after": "https://bookface-images.s3.amazonaws.com/small_logos/c5201311350410fce9dda0c7f63c95c8421858c5.png"
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "Canada",
+            "America / Canada"
+          ],
+          "after": [
+            "United States of America",
+            "Canada",
+            "America / Canada",
+            "America / Canada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 491,
+      "name": "Strikingly",
+      "slug": "strikingly",
+      "batch": "Winter 2013",
+      "url": "https://www.ycombinator.com/companies/strikingly",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Shanghai, Shanghai, China; Shanghai, China",
+          "after": "Taipei, Taiwan; Shanghai, China"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "China",
+            "East Asia",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "Taiwan",
+            "China",
+            "East Asia",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1946,
+      "name": "Easol",
+      "slug": "easol",
+      "batch": "Summer 2018",
+      "url": "https://www.ycombinator.com/companies/easol",
+      "changes": [
+        {
+          "field": "regions",
+          "before": [
+            "United Kingdom",
+            "Portugal",
+            "United States of America",
+            "Europe",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ],
+          "after": [
+            "United Kingdom",
+            "Portugal",
+            "United States of America",
+            "Europe",
+            "Europe",
+            "America / Canada",
+            "Remote",
+            "Partly Remote"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12062,
+      "name": "In The Room",
+      "slug": "in-the-room",
+      "batch": "Winter 2019",
+      "url": "https://www.ycombinator.com/companies/in-the-room",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "Miami, FL, USA; Remote",
+          "after": "Blythewood, SC, USA; Remote"
+        }
+      ]
+    },
+    {
+      "id": 29304,
+      "name": "Yoneda Labs",
+      "slug": "yoneda-labs",
+      "batch": "Winter 2024",
+      "url": "https://www.ycombinator.com/companies/yoneda-labs",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": false,
+          "after": true
+        }
+      ]
+    },
+    {
+      "id": 29735,
+      "name": "FINNY AI",
+      "slug": "finny-ai",
+      "batch": "Summer 2024",
+      "url": "https://www.ycombinator.com/companies/finny-ai",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 30437,
+      "name": "Kaelio",
+      "slug": "kaelio",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/kaelio",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "",
+          "after": "San Francisco, CA, USA"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "Unspecified"
+          ],
+          "after": [
+            "United States of America",
+            "America / Canada"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30506,
+      "name": "Klavis AI",
+      "slug": "klavis-ai",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/klavis-ai",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 5,
+          "after": 6
+        }
+      ]
+    },
+    {
+      "id": 30620,
+      "name": "Wye Power",
+      "slug": "wye-power",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/wye-power",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "AI-Enabled Power Equipment Manufacturer",
+          "after": "The Modern Power Equipment Supplier"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "Hardware",
+            "Robotics",
+            "Supply Chain",
+            "Infrastructure",
+            "AI"
+          ],
+          "after": [
+            "Hardware",
+            "Supply Chain",
+            "Energy",
+            "Infrastructure",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30637,
+      "name": "Intelligence",
+      "slug": "intelligence",
+      "batch": "Summer 2025",
+      "url": "https://www.ycombinator.com/companies/intelligence",
+      "changes": [
+        {
+          "field": "stage",
+          "before": "Early",
+          "after": "Growth"
+        }
+      ]
+    },
+    {
+      "id": 30917,
+      "name": "Bravi",
+      "slug": "bravi",
+      "batch": "Fall 2025",
+      "url": "https://www.ycombinator.com/companies/bravi",
+      "changes": [
+        {
+          "field": "isHiring",
+          "before": true,
+          "after": false
         }
       ]
     },
@@ -29,65 +238,168 @@
       "changes": [
         {
           "field": "one_liner",
-          "before": "a computer for AI agents, wherever you need it.",
-          "after": "MicroVMs for AI agents on desktop, mobile, and our hosted cloud."
+          "before": "MicroVMs for AI agents on desktop, mobile, and our hosted cloud.",
+          "after": "a computer for every AI agent, anywhere"
+        }
+      ]
+    },
+    {
+      "id": 31455,
+      "name": "tday.com",
+      "slug": "tdaycom",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/tdaycom",
+      "changes": [
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/b4b5e86be0cbbe6fd31d16f9ca5b932c2d12ae5f.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png"
+        }
+      ]
+    },
+    {
+      "id": 32165,
+      "name": "Rote",
+      "slug": "rote",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/rote",
+      "changes": [
+        {
+          "field": "website",
+          "before": "https://tryrote.com/",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "id": 32288,
+      "name": "Callbook AI",
+      "slug": "callbook-ai",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/callbook-ai",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA; Remote",
+          "after": "Bogotá, Bogota, Colombia; Remote"
         },
         {
-          "field": "tags",
+          "field": "regions",
           "before": [
-            "Developer Tools",
-            "Open Source",
-            "Infrastructure"
+            "United States of America",
+            "America / Canada",
+            "Remote",
+            "Fully Remote"
           ],
           "after": [
-            "Developer Tools",
-            "B2B",
-            "Open Source",
-            "Cloud Computing",
-            "Infrastructure"
+            "Colombia",
+            "Latin America",
+            "Remote",
+            "Fully Remote"
           ]
         }
       ]
     },
     {
-      "id": 31515,
-      "name": "Probe",
-      "slug": "probe",
-      "batch": "Spring 2026",
-      "url": "https://www.ycombinator.com/companies/probe",
+      "id": 32585,
+      "name": "Hilstart",
+      "slug": "hilstart",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/hilstart",
       "changes": [
         {
-          "field": "one_liner",
-          "before": "The Research Platform for the Agentic Era",
-          "after": "Agent-Native Experiment Tracker"
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Auckland, New Zealand"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "New Zealand",
+            "Oceania"
+          ]
         }
       ]
     },
     {
-      "id": 32620,
-      "name": "Gradon",
-      "slug": "gradon",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/gradon",
+      "id": 33054,
+      "name": "Lamb Labs",
+      "slug": "lamb-labs",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/lamb-labs",
       "changes": [
         {
-          "field": "website",
-          "before": "https://heygradon.com/",
-          "after": "https://gradon.ai/"
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "London, England, United Kingdom"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "United Kingdom",
+            "Europe"
+          ]
         }
       ]
     },
     {
-      "id": 36347,
-      "name": "Latent",
-      "slug": "trylatent",
+      "id": 33111,
+      "name": "Skymerse",
+      "slug": "skymerse",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/skymerse",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Warsaw, Masovian Voivodeship, Poland"
+        },
+        {
+          "field": "regions",
+          "before": [
+            "United States of America",
+            "America / Canada"
+          ],
+          "after": [
+            "Poland",
+            "Europe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36741,
+      "name": "Perit.AI",
+      "slug": "peritai",
       "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/trylatent",
+      "url": "https://www.ycombinator.com/companies/peritai",
       "changes": [
         {
           "field": "isHiring",
           "before": false,
           "after": true
+        }
+      ]
+    },
+    {
+      "id": 37236,
+      "name": "Spine",
+      "slug": "spine",
+      "batch": "Fall 2026",
+      "url": "https://www.ycombinator.com/companies/spine",
+      "changes": [
+        {
+          "field": "all_locations",
+          "before": "San Francisco, CA, USA",
+          "after": "Los Angeles, CA, USA"
         }
       ]
     }

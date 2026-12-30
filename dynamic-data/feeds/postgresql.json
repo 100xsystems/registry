@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-30T05:09:13.447Z",
+  "updatedAt": "2026-12-30T13:55:24.857Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -5057,7 +5057,15 @@
       "summary": "This is the second part of my 2026 summary. The first part was about the numbers.\nNew distribution: Amazon Linux 2023\nThe PostgreSQL RPM repositories now support Amazon Linux 2023, on both x86_64 and aarch64 (Graviton).\nI opened the issue on 6 August, just to evaluate it. The first commit of the…",
       "author": null,
       "publishedAt": "2026-12-30T02:27:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9K9",
+      "title": "Gabriele Bartolini: Klio in numbers: backing up a 3 TB PostgreSQL database on Kubernetes",
+      "link": "https://postgr.es/p/9K9",
+      "summary": "Klio is a new backup and recovery plugin for CloudNativePG. It keeps recent\nbackups on a volume in the same Kubernetes cluster and copies them to an object\nstore in the background. I tested it on Amazon EKS with a 3 TB PostgreSQL\ndatabase: the first backup took 50 minutes, the second, after a…",
+      "author": null,
+      "publishedAt": "2026-12-30T11:21:01.000Z"
     }
   ],
-  "totalIndexed": 631
+  "totalIndexed": 632
 }
