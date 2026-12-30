@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-22T18:47:51.100Z",
+  "updatedAt": "2026-12-30T23:08:49.151Z",
   "items": [
     {
       "guid": "https://8thlight.com/insights/teaching-the-agent-our-craft-structured-agentic-development-on-a-real-codebase",
@@ -247,7 +247,15 @@
       "summary": "This year, we helped millions of fans hold their place in line, gave a sales team back an estimated 1,700 hours, and made a few engineers' on-call rotations considerably quieter.\nWe also spent a lot of time thinking about how software gets built.\nAt 8th Light, 2026 was a year of putting new ideas…",
       "author": "8th Light",
       "publishedAt": "2026-12-22T06:00:00.000Z"
+    },
+    {
+      "guid": "https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work",
+      "title": "The right guardrails for agentic infrastructure work",
+      "link": "https://8thlight.com/insights/the-right-guardrails-for-agentic-infrastructure-work",
+      "summary": "In April 2026, a Cursor agent deleted the production database of a startup called PocketOS. The agent was doing a routine task in staging when it hit a credential mismatch. It then found a Railway API token on the developer’s machine. With one API call, it deleted the production volume. The founder…",
+      "author": "Sal Komanduri",
+      "publishedAt": "2026-12-30T21:54:00.000Z"
     }
   ],
-  "totalIndexed": 30
+  "totalIndexed": 31
 }
