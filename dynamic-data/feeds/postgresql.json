@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2026-12-30T13:55:24.857Z",
+  "updatedAt": "2026-12-31T14:09:49.793Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -5065,7 +5065,23 @@
       "summary": "Klio is a new backup and recovery plugin for CloudNativePG. It keeps recent\nbackups on a volume in the same Kubernetes cluster and copies them to an object\nstore in the background. I tested it on Amazon EKS with a 3 TB PostgreSQL\ndatabase: the first backup took 50 minutes, the second, after a…",
       "author": null,
       "publishedAt": "2026-12-30T11:21:01.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Kk",
+      "title": "Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT",
+      "link": "https://postgr.es/p/9Kk",
+      "summary": "Two people click Enroll at almost the same time. PostgreSQL prevents a duplicate enrollment, but the second request gets zero rows from RETURNING. The row exists. How can the application get its ID without changing the original enrollment?\nIn my previous example, we ran the requests one after…",
+      "author": null,
+      "publishedAt": "2026-12-31T10:38:41.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ka",
+      "title": "Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem",
+      "link": "https://postgr.es/p/9Ka",
+      "summary": "In 2026 CloudNativePG became a CNCF Incubating project and grew well beyond\nthe operator itself. We shipped three minor releases (1.29, 1.30 and 1.31),\nbrought Klio to 0.1 and the Headlamp plugin to 1.0, and proposed a Steering\nCommittee based on balanced voting. This is a look back at the year, a…",
+      "author": null,
+      "publishedAt": "2026-12-31T08:20:28.000Z"
     }
   ],
-  "totalIndexed": 632
+  "totalIndexed": 634
 }

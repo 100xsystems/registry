@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-26T17:22:55.539Z",
+  "updatedAt": "2026-12-31T14:09:59.288Z",
   "items": [
     {
       "guid": "https://upcoder.com/22/the-alignment-trap-ai-safety-as-path-to-power",
@@ -71,7 +71,15 @@
       "summary": "This post builds on two others in a series where I work\nthrough and try to understand the mechanisms behind SLH-DSA.\nSLH-DSA is a standard for digital signatures whose security rests entirely on hash functions.\nIt should hold up even if AI or quantum computers break the signatures most\nof us rely…",
       "author": null,
       "publishedAt": "2026-12-26T13:55:35.000Z"
+    },
+    {
+      "guid": "https://upcoder.com/26/surviving-key-reuse-with-a-forest-of-secrets",
+      "title": "Surviving Key Reuse with a Forest of Secrets",
+      "link": "https://upcoder.com/26/surviving-key-reuse-with-a-forest-of-secrets",
+      "summary": "The hash-based signatures we've seen so far in this series all depend on\none strict rule: a key must never sign two different things.\nThis time we'll look at a kind of key that can sign more than once, because each signature gives away so\nlittle of it. It's called FORS, and it's one of the building…",
+      "author": null,
+      "publishedAt": "2026-12-31T11:59:32.000Z"
     }
   ],
-  "totalIndexed": 8
+  "totalIndexed": 9
 }

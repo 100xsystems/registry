@@ -9,7 +9,7 @@
     "edge-computing",
     "nextjs"
   ],
-  "updatedAt": "2026-12-27T17:48:56.257Z",
+  "updatedAt": "2026-12-31T14:09:58.365Z",
   "items": [
     {
       "guid": "vercel-blog::https://vercel.com/changelog/ai-gateway-now-supports-streaming-transcription",
@@ -6154,7 +6154,15 @@
       "summary": "is now available in public beta on . Auto RoutingAI Gateway\nAuto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.…",
       "author": "Rohan Taneja",
       "publishedAt": "2026-12-26T23:44:00.000Z"
+    },
+    {
+      "guid": "vercel-blog::https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "title": "Kimi K3.2 Flash now available on Audited ZDR in AI Gateway",
+      "link": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway",
+      "summary": "from Moonshot AI is now available on   tier.Kimi K3.2 FlashAI Gateway'sAudited ZDR\nTeams with Audited ZDR enabled can call  in both  and  modes, and requests will be routed through an audited provider. Requests route and fail over only to providers within the audited tier, with no fallback to…",
+      "author": "Zachary Chen",
+      "publishedAt": "2026-12-30T23:23:00.000Z"
     }
   ],
-  "totalIndexed": 768
+  "totalIndexed": 769
 }
