@@ -1,14 +1,18 @@
-# YC Company Changes for 2026-12-30
+# YC Company Changes for 2026-12-31
 
 - Previous total: 6430
 - Current total: 6430
 - Added: 0
 - Removed: 0
-- Updated: 1
+- Updated: 2
 
 
 ## Updated Companies
 
-### [Trident](https://www.ycombinator.com/companies/trident)
+### [Zuddl](https://www.ycombinator.com/companies/zuddl)
 
-- `one_liner`: Autonomous offensive security agents. The best defense is offense → Autonomous security agents
+- `isHiring`: true → false
+
+### [Dill](https://www.ycombinator.com/companies/dill)
+
+- `isHiring`: true → false
