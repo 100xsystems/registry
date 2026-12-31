@@ -6,7 +6,7 @@
   "tags": [
     "engineering"
   ],
-  "updatedAt": "2026-12-25T22:21:04.288Z",
+  "updatedAt": "2026-12-31T22:59:58.490Z",
   "items": [
     {
       "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/05/05/coding-with-ai-agents-is-now-a-baseline-expectation-for-managers.html",
@@ -287,7 +287,15 @@
       "summary": "Every weekend a LaunchAgent updates dependencies and (this is new) another one improves CI across a couple hundred projects I am involved in while I sleep. The new one runs on Sundays, finds what a pull request waits on, and opens PRs that shorten the wait.\nI picked Sunday because my weekly token…",
       "author": "Daniel Doubrovkine",
       "publishedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "guid": "daniel-doubrovkine-db::https://code.dblock.org/2026/12/31/github-merge-squash-rebase-and-commit-signing.html",
+      "title": "GitHub Merge, Squash, Rebase and Commit Signing",
+      "link": "https://code.dblock.org/2026/12/31/github-merge-squash-rebase-and-commit-signing.html",
+      "summary": "I’ve been signing my commits with GPG since 2021. Every commit I push gets a green “Verified” badge. Then I merge my own pull request, and the badge is gone. How does it work?\ntl;dr The merge button you press decides what’s signed, and by whom.\nCreate a merge commit: your commits keep your…",
+      "author": "Daniel Doubrovkine",
+      "publishedAt": "2026-12-31T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 35
+  "totalIndexed": 36
 }

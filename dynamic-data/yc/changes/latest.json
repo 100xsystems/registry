@@ -1,66 +1,55 @@
 {
   "date": "2026-12-31",
-  "fetchedAt": "2026-12-31T19:32:57.262Z",
-  "previousCount": 6430,
+  "fetchedAt": "2026-12-31T23:00:13.558Z",
+  "previousCount": 6431,
   "currentCount": 6431,
-  "added": [
-    {
-      "id": 41757,
-      "name": "Loandock",
-      "slug": "loandock",
-      "former_names": [],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/c44d7e5d034857f3555c24c7795ec80817447438.png",
-      "website": "https://loandock.com/",
-      "all_locations": "Miami, FL, USA",
-      "long_description": "Loandock builds Clara, an AI loan processor for mortgage brokers and lenders. Clara works on each loan from contract to close, 24/7, inside the systems the lender already uses.\r\n\r\nShe prepares the file, collects and verifies documents, submits the loan to the lender and works through the conditions that come back. She coordinates with borrowers, loan officers, title and insurance by text and email, and has her own phone number and email address. The lender makes the final credit decision.\r\n\r\nWe are Dhruv Sekhawat and Arnav Jha, engineers and licensed loan officers. We spent about two years embedded at multiple mortgage companies as processors and loan officers, and built Clara to do the work we did by hand.",
-      "one_liner": "Loandock is an AI mortgage processor",
-      "team_size": 3,
-      "highlight_black": false,
-      "highlight_latinx": false,
-      "highlight_women": false,
-      "industry": "Fintech",
-      "subindustry": "Fintech -> Credit and Lending",
-      "launched_at": 1798745495,
-      "tags": [
-        "AIOps",
-        "Fintech",
-        "SaaS"
-      ],
-      "tags_highlighted": [],
-      "top_company": false,
-      "isHiring": false,
-      "nonprofit": false,
-      "batch": "Winter 2027",
-      "status": "Active",
-      "industries": [
-        "Fintech",
-        "Credit and Lending"
-      ],
-      "regions": [
-        "United States of America",
-        "America / Canada"
-      ],
-      "stage": "Early",
-      "app_video_public": false,
-      "demo_day_video_public": false,
-      "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/loandock"
-    }
-  ],
+  "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 37274,
-      "name": "Decent",
-      "slug": "decent-com",
-      "batch": "Fall 2026",
-      "url": "https://www.ycombinator.com/companies/decent-com",
+      "id": 13519,
+      "name": "Recall.ai",
+      "slug": "recall-ai",
+      "batch": "Winter 2020",
+      "url": "https://www.ycombinator.com/companies/recall-ai",
       "changes": [
         {
           "field": "one_liner",
-          "before": "Your health plan should get better year-round. Not just once a year.",
-          "after": "Health insurance broker for startups and small businesses"
+          "before": "The API to get recordings, transcripts, and metadata from meetings",
+          "after": "API that turns human conversation into data AI can use"
+        },
+        {
+          "field": "team_size",
+          "before": 30,
+          "after": 40
+        }
+      ]
+    },
+    {
+      "id": 30430,
+      "name": "Almond",
+      "slug": "almond-2",
+      "batch": "Spring 2025",
+      "url": "https://www.ycombinator.com/companies/almond-2",
+      "changes": [
+        {
+          "field": "team_size",
+          "before": 6,
+          "after": 9
+        }
+      ]
+    },
+    {
+      "id": 44067,
+      "name": "Before Health",
+      "slug": "before-health",
+      "batch": "Winter 2027",
+      "url": "https://www.ycombinator.com/companies/before-health",
+      "changes": [
+        {
+          "field": "one_liner",
+          "before": "Building the last wearable.",
+          "after": "Building the last wearable you'll ever need."
         }
       ]
     }
