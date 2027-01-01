@@ -4,11 +4,23 @@
 - Current total: 6430
 - Added: 0
 - Removed: 0
-- Updated: 1
+- Updated: 4
 
 
 ## Updated Companies
 
-### [tday.com](https://www.ycombinator.com/companies/tdaycom)
+### [Mino Games](https://www.ycombinator.com/companies/mino-games)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png → https://bookface-images.s3.amazonaws.com/small_logos/3186438cbd33f4d36357bb737175581472ad3007.png
+- `regions`: United States of America,Canada,America / Canada,America / Canada → United States of America,Canada,America / Canada
+
+### [Easol](https://www.ycombinator.com/companies/easol)
+
+- `regions`: United Kingdom,Portugal,United States of America,Europe,Europe,America / Canada,Remote,Partly Remote → United Kingdom,Portugal,United States of America,Europe,America / Canada,Remote,Partly Remote
+
+### [Whalesync](https://www.ycombinator.com/companies/whalesync)
+
+- `isHiring`: true → false
+
+### [EdotEnv](https://www.ycombinator.com/companies/edotenv)
+
+- `isHiring`: false → true
