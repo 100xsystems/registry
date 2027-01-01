@@ -1,88 +1,152 @@
 {
   "date": "2027-01-01",
-  "fetchedAt": "2027-01-01T19:29:34.354Z",
+  "fetchedAt": "2027-01-01T23:04:32.648Z",
   "previousCount": 6430,
   "currentCount": 6430,
   "added": [],
   "removed": [],
   "updated": [
     {
-      "id": 164,
-      "name": "Mino Games",
-      "slug": "mino-games",
-      "batch": "Winter 2011",
-      "url": "https://www.ycombinator.com/companies/mino-games",
+      "id": 30018,
+      "name": "Galini",
+      "slug": "galini",
+      "batch": "Fall 2024",
+      "url": "https://www.ycombinator.com/companies/galini",
       "changes": [
         {
-          "field": "regions",
+          "field": "one_liner",
+          "before": "Compliance guardrails-as-a-service for AI applications",
+          "after": "AI transformation partner for PE-backed companies"
+        },
+        {
+          "field": "tags",
           "before": [
-            "United States of America",
-            "Canada",
-            "America / Canada",
-            "America / Canada"
+            "SaaS",
+            "B2B",
+            "Compliance",
+            "Enterprise",
+            "AI"
           ],
           "after": [
-            "United States of America",
-            "Canada",
-            "America / Canada"
+            "B2B",
+            "Workflow Automation",
+            "Enterprise",
+            "Automation",
+            "AI"
           ]
         }
       ]
     },
     {
-      "id": 1946,
-      "name": "Easol",
-      "slug": "easol",
-      "batch": "Summer 2018",
-      "url": "https://www.ycombinator.com/companies/easol",
+      "id": 31440,
+      "name": "AGI Deployment Company",
+      "slug": "agi-deployment-company",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/agi-deployment-company",
       "changes": [
         {
-          "field": "regions",
-          "before": [
-            "United Kingdom",
-            "Portugal",
-            "United States of America",
-            "Europe",
-            "Europe",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ],
-          "after": [
-            "United Kingdom",
-            "Portugal",
-            "United States of America",
-            "Europe",
-            "America / Canada",
-            "Remote",
-            "Partly Remote"
-          ]
+          "field": "team_size",
+          "before": 3,
+          "after": 6
         }
       ]
     },
     {
-      "id": 24384,
-      "name": "Whalesync",
-      "slug": "whalesync",
-      "batch": "Summer 2021",
-      "url": "https://www.ycombinator.com/companies/whalesync",
+      "id": 31572,
+      "name": "GBrain",
+      "slug": "gbrain",
+      "batch": "Spring 2026",
+      "url": "https://www.ycombinator.com/companies/gbrain",
       "changes": [
         {
-          "field": "isHiring",
-          "before": true,
-          "after": false
+          "field": "one_liner",
+          "before": "A personal or team assistant that works while you sleep",
+          "after": "Shared memory for your agents and your team"
         }
       ]
     },
     {
-      "id": 32484,
-      "name": "EdotEnv",
-      "slug": "edotenv",
+      "id": 33248,
+      "name": "Dock",
+      "slug": "dock",
       "batch": "Summer 2026",
-      "url": "https://www.ycombinator.com/companies/edotenv",
+      "url": "https://www.ycombinator.com/companies/dock",
       "changes": [
         {
-          "field": "isHiring",
+          "field": "tags",
+          "before": [
+            "B2B",
+            "AI"
+          ],
+          "after": [
+            "Swarm AI",
+            "B2B",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33738,
+      "name": "OffWire",
+      "slug": "offwire",
+      "batch": "Summer 2026",
+      "url": "https://www.ycombinator.com/companies/offwire",
+      "changes": [
+        {
+          "field": "name",
+          "before": "CoArena",
+          "after": "OffWire"
+        },
+        {
+          "field": "slug",
+          "before": "coarena",
+          "after": "offwire"
+        },
+        {
+          "field": "former_names",
+          "before": [
+            "Coasty"
+          ],
+          "after": [
+            "Coasty",
+            "CoArena"
+          ]
+        },
+        {
+          "field": "small_logo_thumb_url",
+          "before": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
+          "after": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png"
+        },
+        {
+          "field": "website",
+          "before": "http://coarena.ai",
+          "after": "https://offwire.ai"
+        },
+        {
+          "field": "one_liner",
+          "before": "The biggest crowdsourced benchmark for Computer-Use",
+          "after": "Private inference API for uncensored open models"
+        },
+        {
+          "field": "tags",
+          "before": [
+            "AIOps",
+            "Machine Learning",
+            "Reinforcement Learning",
+            "Data Labeling",
+            "AI"
+          ],
+          "after": [
+            "Developer Tools",
+            "Machine Learning",
+            "API",
+            "Infrastructure",
+            "AI"
+          ]
+        },
+        {
+          "field": "question_answers",
           "before": false,
           "after": true
         }

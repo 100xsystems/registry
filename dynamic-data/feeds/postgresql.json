@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2027-01-01T14:45:23.708Z",
+  "updatedAt": "2027-01-01T23:04:15.325Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -5089,7 +5089,15 @@
       "summary": "In recent years, AWS re:Invent has given us some interesting talks. This year is no exception: the Data & AI Keynote and the DuckDB demonstration in particular offered some quite curious food for thought. I was hooked by a phrase Hannes Mühleisen dropped during the live demo, while running one of…",
       "author": null,
       "publishedAt": "2027-01-01T11:59:49.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Km",
+      "title": "Rafia Sabih: Can I drop this index?",
+      "link": "https://postgr.es/p/9Km",
+      "summary": "You are cleaning up a database. The orders table has four indexes, and every one of them takes disk space and adds work to writes. So you ask PostgreSQL which ones are really used:\nSELECT indexrelname, idx_scan,\n pg_size_pretty(pg_relation_size(indexrelid)) AS size\nFROM pg_stat_user_indexes\nWHERE…",
+      "author": null,
+      "publishedAt": "2027-01-01T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 635
+  "totalIndexed": 636
 }

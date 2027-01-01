@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T19:29:34.355Z",
+  "fetchedAt": "2027-01-01T23:04:32.658Z",
   "count": 6430,
   "companies": [
     {
@@ -10887,16 +10887,17 @@
     },
     {
       "id": 33738,
-      "name": "CoArena",
-      "slug": "coarena",
+      "name": "OffWire",
+      "slug": "offwire",
       "former_names": [
-        "Coasty"
+        "Coasty",
+        "CoArena"
       ],
-      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
-      "website": "http://coarena.ai",
+      "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png",
+      "website": "https://offwire.ai",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "CoArena is a live arena where anyone can use the world's top computer-use models racing two of them on the same real computer task and judging which one did it better. Every battle becomes something the AI labs can't build themselves, an honest test of their agents on real work, and the data to make them better.",
-      "one_liner": "The biggest crowdsourced benchmark for Computer-Use",
+      "long_description": "OffWire lets developers run uncensored versions of GLM, DeepSeek, Kimi and Qwen through one API. We don’t add a topic filter. On routes with zero data retention, we process prompts and replies in memory and never save them or use them for training.\r\n\r\nUse the OpenAI or Anthropic SDK, or connect tools like Claude Code, Codex and Cline. Pay per token with no subscription required.",
+      "one_liner": "Private inference API for uncensored open models",
       "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -10905,10 +10906,10 @@
       "subindustry": "B2B -> Engineering, Product and Design",
       "launched_at": 1782294083,
       "tags": [
-        "AIOps",
+        "Developer Tools",
         "Machine Learning",
-        "Reinforcement Learning",
-        "Data Labeling",
+        "API",
+        "Infrastructure",
         "AI"
       ],
       "tags_highlighted": [],
@@ -10929,8 +10930,8 @@
       "app_video_public": false,
       "demo_day_video_public": false,
       "app_answers": null,
-      "question_answers": false,
-      "url": "https://www.ycombinator.com/companies/coarena"
+      "question_answers": true,
+      "url": "https://www.ycombinator.com/companies/offwire"
     },
     {
       "id": 33705,
@@ -12577,6 +12578,7 @@
       "subindustry": "B2B",
       "launched_at": 1785286566,
       "tags": [
+        "Swarm AI",
         "B2B",
         "AI"
       ],
@@ -20211,8 +20213,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/f7bf7b8a84de5df5cb99d1a5f1024ec159e9c14d.png",
       "website": "https://gbrain.io",
       "all_locations": "San Francisco, CA, USA",
-      "long_description": "Like ChatGPT or Claude, but it runs in the cloud, remembers everything you give it, and comes loaded with skills. Hand it a job tonight and read the answer in the morning. Use it on your own, or with your whole team.",
-      "one_liner": "A personal or team assistant that works while you sleep",
+      "long_description": "GBrain gives Claude, ChatGPT, Grok and your other AI agents one shared, up-to-date memory, whether it's just you or your whole team.\n\nYou can try to build this yourself, but it breaks fast. Every agent saves things differently, so you get contradictions, duplicate pages and answers that are out of date. We handle the hard parts:\n\n- Getting everything in: we bring in your email, meetings and docs without burning through tokens.\n- Enforcing the rules: every agent follows the same guidelines, so one of them can't make a mess of everyone's memory.\n- Hosting: we run it and keep it running, so you're not the one fixing it when something breaks.\n- Team permissions: your agents can work across everyone's connected tools, like email and calendar, and you control who can access what.\n- Easy rollout: one person sets it up, and the rest of the team just connects the AI they already use.",
+      "one_liner": "Shared memory for your agents and your team",
       "team_size": 3,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -24417,7 +24419,7 @@
       "all_locations": "San Francisco, CA, USA",
       "long_description": "We rebuild the companies that are most critical to our economy and hardest to displace around general intelligence.",
       "one_liner": "Diffusing AI into healthcare",
-      "team_size": 3,
+      "team_size": 6,
       "highlight_black": false,
       "highlight_latinx": false,
       "highlight_women": false,
@@ -69597,8 +69599,8 @@
       "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
       "website": "https://www.galini.ai/",
       "all_locations": "San Francisco, CA, USA; Remote",
-      "long_description": "Galini guardrails-as-a-service filter harmful inputs and outputs based on company policies and industry regulations. We make it easy for enterprises to create, test, deploy and refine guardrails.\r\nWith Galini, product and engineering leaders enjoy peace of mind knowing their AI apps are compliant at run-time, and save $1-10M in costs from avoiding in-house build",
-      "one_liner": "Compliance guardrails-as-a-service for AI applications",
+      "long_description": "Galini is an AI transformation partner for PE-backed companies with $150M to $1B in revenue. We work with the CEO, COO and sponsor to find where AI will move revenue or EBITDA, build it inside the company's own environment, run it in production, and stay until the value is realized.\r\n\r\nEach engagement is run by a pod of two, one business lead and one engineering lead, working with teams of agents. A working version is in front of users in about two weeks and in production in about a quarter. The company owns everything we build, and part of our fee is tied to the agreed outcome.\r\n\r\nIn 2026 we:\r\n- Re-imagined go-to-market for a B2B software sales organization, unlocking 20%+ sales capacity. Account-specific sales decks that took 28 hours now take 5 minutes.\r\n- Automated ~70% of the product logistics function at an FDA-regulated healthcare company, at 99%+ accuracy.\r\n\r\nBoth started as scoped pilots and expanded into multi-quarter programs.",
+      "one_liner": "AI transformation partner for PE-backed companies",
       "team_size": 2,
       "highlight_black": false,
       "highlight_latinx": false,
@@ -69607,10 +69609,10 @@
       "subindustry": "B2B",
       "launched_at": 1730260242,
       "tags": [
-        "SaaS",
         "B2B",
-        "Compliance",
+        "Workflow Automation",
         "Enterprise",
+        "Automation",
         "AI"
       ],
       "tags_highlighted": [],

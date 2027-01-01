@@ -4,23 +4,35 @@
 - Current total: 6430
 - Added: 0
 - Removed: 0
-- Updated: 4
+- Updated: 5
 
 
 ## Updated Companies
 
-### [Mino Games](https://www.ycombinator.com/companies/mino-games)
+### [Galini](https://www.ycombinator.com/companies/galini)
 
-- `regions`: United States of America,Canada,America / Canada,America / Canada → United States of America,Canada,America / Canada
+- `one_liner`: Compliance guardrails-as-a-service for AI applications → AI transformation partner for PE-backed companies
+- `tags`: SaaS,B2B,Compliance,Enterprise,AI → B2B,Workflow Automation,Enterprise,Automation,AI
 
-### [Easol](https://www.ycombinator.com/companies/easol)
+### [AGI Deployment Company](https://www.ycombinator.com/companies/agi-deployment-company)
 
-- `regions`: United Kingdom,Portugal,United States of America,Europe,Europe,America / Canada,Remote,Partly Remote → United Kingdom,Portugal,United States of America,Europe,America / Canada,Remote,Partly Remote
+- `team_size`: 3 → 6
 
-### [Whalesync](https://www.ycombinator.com/companies/whalesync)
+### [GBrain](https://www.ycombinator.com/companies/gbrain)
 
-- `isHiring`: true → false
+- `one_liner`: A personal or team assistant that works while you sleep → Shared memory for your agents and your team
 
-### [EdotEnv](https://www.ycombinator.com/companies/edotenv)
+### [Dock](https://www.ycombinator.com/companies/dock)
 
-- `isHiring`: false → true
+- `tags`: B2B,AI → Swarm AI,B2B,AI
+
+### [OffWire](https://www.ycombinator.com/companies/offwire)
+
+- `name`: CoArena → OffWire
+- `slug`: coarena → offwire
+- `former_names`: Coasty → Coasty,CoArena
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png → https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png
+- `website`: http://coarena.ai → https://offwire.ai
+- `one_liner`: The biggest crowdsourced benchmark for Computer-Use → Private inference API for uncensored open models
+- `tags`: AIOps,Machine Learning,Reinforcement Learning,Data Labeling,AI → Developer Tools,Machine Learning,API,Infrastructure,AI
+- `question_answers`: false → true
