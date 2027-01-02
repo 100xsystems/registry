@@ -1,38 +1,26 @@
-# YC Company Changes for 2027-01-01
+# YC Company Changes for 2027-01-02
 
 - Previous total: 6430
-- Current total: 6430
+- Current total: 6429
 - Added: 0
-- Removed: 0
-- Updated: 5
+- Removed: 1
+- Updated: 3
 
+
+## Removed Companies
+
+- Wingman Law (Fall 2026)
 
 ## Updated Companies
 
 ### [Galini](https://www.ycombinator.com/companies/galini)
 
-- `one_liner`: Compliance guardrails-as-a-service for AI applications → AI transformation partner for PE-backed companies
-- `tags`: SaaS,B2B,Compliance,Enterprise,AI → B2B,Workflow Automation,Enterprise,Automation,AI
+- `one_liner`: AI transformation partner for PE-backed companies → We build AI systems that grow revenue and EBITDA at PE-backed…
 
-### [AGI Deployment Company](https://www.ycombinator.com/companies/agi-deployment-company)
+### [YouArt](https://www.ycombinator.com/companies/youart)
 
-- `team_size`: 3 → 6
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b7bf5ef49531e304338226fa7947782386f95b91.png → https://bookface-images.s3.amazonaws.com/small_logos/715c73590ea49927522335dc18e274d2f4cde64a.png
 
-### [GBrain](https://www.ycombinator.com/companies/gbrain)
+### [Torque](https://www.ycombinator.com/companies/torque)
 
-- `one_liner`: A personal or team assistant that works while you sleep → Shared memory for your agents and your team
-
-### [Dock](https://www.ycombinator.com/companies/dock)
-
-- `tags`: B2B,AI → Swarm AI,B2B,AI
-
-### [OffWire](https://www.ycombinator.com/companies/offwire)
-
-- `name`: CoArena → OffWire
-- `slug`: coarena → offwire
-- `former_names`: Coasty → Coasty,CoArena
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png → https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png
-- `website`: http://coarena.ai → https://offwire.ai
-- `one_liner`: The biggest crowdsourced benchmark for Computer-Use → Private inference API for uncensored open models
-- `tags`: AIOps,Machine Learning,Reinforcement Learning,Data Labeling,AI → Developer Tools,Machine Learning,API,Infrastructure,AI
-- `question_answers`: false → true
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png → https://bookface-images.s3.amazonaws.com/small_logos/43f6609b59bdb8cb813addadcb8cbe954c90bdd6.png
