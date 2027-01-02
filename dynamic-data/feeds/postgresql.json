@@ -8,7 +8,7 @@
     "sql",
     "open-source"
   ],
-  "updatedAt": "2027-01-01T23:04:15.325Z",
+  "updatedAt": "2027-01-02T13:19:45.491Z",
   "items": [
     {
       "guid": "https://postgr.es/p/9qj",
@@ -5097,7 +5097,39 @@
       "summary": "You are cleaning up a database. The orders table has four indexes, and every one of them takes disk space and adds work to writes. So you ask PostgreSQL which ones are really used:\nSELECT indexrelname, idx_scan,\n pg_size_pretty(pg_relation_size(indexrelid)) AS size\nFROM pg_stat_user_indexes\nWHERE…",
       "author": null,
       "publishedAt": "2027-01-01T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9KA",
+      "title": "Artur Ścigajło: Spring AI RAG — When the Best Match Can’t Answer the Question",
+      "link": "https://postgr.es/p/9KA",
+      "summary": "I asked TrainingHub how many pages were in the course workbook. The first search result mentioned the workbook, the learner portal and the number 30.\nTrainingHub learning materials policy\n\nParticipants can download the workbook from the learner portal during the 30 days following the course.\nThe…",
+      "author": null,
+      "publishedAt": "2027-01-02T10:01:13.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9KB",
+      "title": "Dinesh Kumar: PostgreSQL: the right password in the wrong hands",
+      "link": "https://postgr.es/p/9KB",
+      "summary": "An attacker with a stolen PostgreSQL password tries COPY FROM PROGRAM and pg_authid next. See the errors in your log, and block the address with pgCurfew.",
+      "author": null,
+      "publishedAt": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Ky",
+      "title": "Kiran Sabne: What Supabase's Built-in Security & Performance Advisors Miss in Production",
+      "link": "https://postgr.es/p/9Ky",
+      "summary": "Short answer: Supabase's Security and Performance Advisors catch common baseline problems, such as tables with RLS disabled and foreign keys without an index. They can't tell whether a policy matches your business rules, how a policy changes the plan of a real query, or whether your app will run…",
+      "author": null,
+      "publishedAt": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "guid": "https://postgr.es/p/9Kx",
+      "title": "Kiran Sabne: Is Your Supabase App Ready for Production? A Database Checklist Before Launch",
+      "link": "https://postgr.es/p/9Kx",
+      "summary": "How do I know if my Supabase application is ready for production?\nYour Supabase app is ready when you have tested that each user sees only the data they should, important queries meet your targets with realistic data, peak connections fit your limits, and you can recover from a failed migration or…",
+      "author": null,
+      "publishedAt": "2027-01-02T00:00:00.000Z"
     }
   ],
-  "totalIndexed": 636
+  "totalIndexed": 640
 }

@@ -1,26 +1,23 @@
 # YC Company Changes for 2027-01-02
 
-- Previous total: 6430
+- Previous total: 6429
 - Current total: 6429
 - Added: 0
-- Removed: 1
+- Removed: 0
 - Updated: 3
 
 
-## Removed Companies
-
-- Wingman Law (Fall 2026)
-
 ## Updated Companies
 
-### [Galini](https://www.ycombinator.com/companies/galini)
+### [tday.com](https://www.ycombinator.com/companies/tdaycom)
 
-- `one_liner`: AI transformation partner for PE-backed companies → We build AI systems that grow revenue and EBITDA at PE-backed…
+- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/3186438cbd33f4d36357bb737175581472ad3007.png → https://bookface-images.s3.amazonaws.com/small_logos/d8c8ee5038cbac15252381de33655b55e4ae7422.png
 
-### [YouArt](https://www.ycombinator.com/companies/youart)
+### [Runtime](https://www.ycombinator.com/companies/runtime)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/b7bf5ef49531e304338226fa7947782386f95b91.png → https://bookface-images.s3.amazonaws.com/small_logos/715c73590ea49927522335dc18e274d2f4cde64a.png
+- `one_liner`: The AI agent harness for payment teams → AI employees for payment teams
 
-### [Torque](https://www.ycombinator.com/companies/torque)
+### [Eightsend](https://www.ycombinator.com/companies/eightsend)
 
-- `small_logo_thumb_url`: https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png → https://bookface-images.s3.amazonaws.com/small_logos/43f6609b59bdb8cb813addadcb8cbe954c90bdd6.png
+- `name`: Eightsend (formerly CentralComs) → Eightsend
+- `former_names`: CentralComs,Eightsend (formerly Centralcoms) → CentralComs,Eightsend (formerly Centralcoms),Eightsend (formerly CentralComs)
